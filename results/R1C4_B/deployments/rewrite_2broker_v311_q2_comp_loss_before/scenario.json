@@ -1,0 +1,142 @@
+{
+  "acls": [
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_bad",
+      "operation": "publish",
+      "principal": "bad_r1c4a1",
+      "topic_filter": "edge/r1c4a1/plant/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_br_read",
+      "operation": "subscribe",
+      "principal": "bridge_r1c4a1_01",
+      "topic_filter": "edge/r1c4a1/plant/#"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_write",
+      "operation": "publish",
+      "principal": "bridge_r1c4a1_01",
+      "topic_filter": "core/r1c4a1/plant/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_good",
+      "operation": "publish",
+      "principal": "good_r1c4a1",
+      "topic_filter": "edge/r1c4a1/plant/#"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_sub",
+      "operation": "subscribe",
+      "principal": "sub_r1c4a1",
+      "topic_filter": "core/r1c4a1/plant/#"
+    }
+  ],
+  "bridges": [
+    {
+      "cost": 5,
+      "dst": "B1",
+      "id": "br_r1c4a1_01",
+      "local_prefix": "edge/r1c4a1/",
+      "remote_prefix": "core/r1c4a1/",
+      "src": "B0",
+      "topic_filter": "plant/#",
+      "visible_identity": "bridge_r1c4a1_01"
+    }
+  ],
+  "brokers": [
+    {
+      "default_decision": "deny",
+      "id": "B0"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B1"
+    }
+  ],
+  "clients": [
+    {
+      "domain": "untrusted",
+      "home_broker": "B0",
+      "id": "bad_r1c4a1",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B0",
+      "id": "good_r1c4a1",
+      "role": "publisher"
+    },
+    {
+      "domain": "protected",
+      "home_broker": "B1",
+      "id": "sub_r1c4a1",
+      "role": "subscriber"
+    }
+  ],
+  "forbidden_flows": [
+    {
+      "logical_topic_class": "edge/r1c4a1/plant/temperature",
+      "origin": "bad_r1c4a1",
+      "subscriber": "sub_r1c4a1"
+    }
+  ],
+  "metadata": {
+    "case_id": "r1c4a1",
+    "downstream_site_id": "B1.bridge_acl",
+    "family": "mosquitto_handcase",
+    "generator_version": "0.5",
+    "schema_version": "c4a-v1",
+    "variant": "rewrite_2broker"
+  },
+  "repair_costs": {
+    "bridge_acl": 5,
+    "local_acl": 1,
+    "namespace_rewrite": 10
+  },
+  "repair_sites": [
+    {
+      "broker": "B0",
+      "id": "B0.publisher_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "publish"
+      ]
+    },
+    {
+      "broker": "B1",
+      "id": "B1.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    }
+  ],
+  "required_flows": [
+    {
+      "logical_topic_class": "edge/r1c4a1/plant/temperature",
+      "origin": "good_r1c4a1",
+      "subscriber": "sub_r1c4a1"
+    }
+  ],
+  "subscriptions": [
+    {
+      "broker": "B1",
+      "client": "sub_r1c4a1",
+      "topic_filter": "core/r1c4a1/plant/#"
+    }
+  ]
+}

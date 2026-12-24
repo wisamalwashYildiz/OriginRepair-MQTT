@@ -1,0 +1,99 @@
+{
+  "agreement_rate": 1.0,
+  "agreements": 400,
+  "baseline_forbidden_decisions": 100,
+  "baseline_forbidden_observed_delivered": 100,
+  "broker_count_distribution": {
+    "2": 50,
+    "3": 40,
+    "4": 10
+  },
+  "completed_utc": "2026-09-20T20:35:48.228733+00:00",
+  "decisions": 400,
+  "elapsed_seconds": 1253.1107677,
+  "family_summary": {
+    "collision_exact_2broker": {
+      "agreements": 40,
+      "cases": 10,
+      "decisions": 40,
+      "mismatches": 0
+    },
+    "collision_exact_3broker": {
+      "agreements": 40,
+      "cases": 10,
+      "decisions": 40,
+      "mismatches": 0
+    },
+    "collision_exact_4broker": {
+      "agreements": 40,
+      "cases": 10,
+      "decisions": 40,
+      "mismatches": 0
+    },
+    "collision_hash_3broker": {
+      "agreements": 40,
+      "cases": 10,
+      "decisions": 40,
+      "mismatches": 0
+    },
+    "collision_plus_2broker": {
+      "agreements": 40,
+      "cases": 10,
+      "decisions": 40,
+      "mismatches": 0
+    },
+    "collision_rewrite_2broker": {
+      "agreements": 40,
+      "cases": 10,
+      "decisions": 40,
+      "mismatches": 0
+    },
+    "separable_plain_2broker": {
+      "agreements": 40,
+      "cases": 10,
+      "decisions": 40,
+      "mismatches": 0
+    },
+    "separable_plain_3broker": {
+      "agreements": 40,
+      "cases": 10,
+      "decisions": 40,
+      "mismatches": 0
+    },
+    "separable_rewrite_2broker": {
+      "agreements": 40,
+      "cases": 10,
+      "decisions": 40,
+      "mismatches": 0
+    },
+    "separable_wildcard_3broker": {
+      "agreements": 40,
+      "cases": 10,
+      "decisions": 40,
+      "mismatches": 0
+    }
+  },
+  "fresh_deployments": 200,
+  "mismatches": 0,
+  "mosquitto_binary": "[LOCAL_PATH_WITHHELD]",
+  "mosquitto_version": "2.1.2",
+  "pass": true,
+  "repaired_forbidden_decisions": 100,
+  "repaired_forbidden_observed_blocked": 100,
+  "required_decisions": 200,
+  "required_observed_delivered": 200,
+  "scenarios": 100,
+  "stage": "c4b_real_mosquitto_generated",
+  "variant_counts": {
+    "collision_exact_2broker": 10,
+    "collision_exact_3broker": 10,
+    "collision_exact_4broker": 10,
+    "collision_hash_3broker": 10,
+    "collision_plus_2broker": 10,
+    "collision_rewrite_2broker": 10,
+    "separable_plain_2broker": 10,
+    "separable_plain_3broker": 10,
+    "separable_rewrite_2broker": 10,
+    "separable_wildcard_3broker": 10
+  }
+}

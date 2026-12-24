@@ -1,0 +1,28 @@
+{
+  "allowed_site_ids": [
+    "B2.bridge_acl"
+  ],
+  "candidates": [
+    {
+      "broker": "B2",
+      "cost": 5,
+      "id": "deny__B2_bridge_acl__B2__bridge_B1_B2__publish__plant_temperature",
+      "operation": "publish",
+      "principal": "bridge_B1_B2",
+      "site_id": "B2.bridge_acl",
+      "topic_filter": "plant/temperature"
+    }
+  ],
+  "edit_count": null,
+  "mode": "pruned",
+  "path_counts": {
+    "forbidden:pub_bad|sub_ops|plant/temperature": 1,
+    "required:pub_good|sub_ops|plant/temperature": 1
+  },
+  "selected": [],
+  "status": "unsat",
+  "verification": null,
+  "weighted_cost": null,
+  "z3_constraints": 2,
+  "z3_variables": 1
+}

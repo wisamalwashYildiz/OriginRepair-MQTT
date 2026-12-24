@@ -1,0 +1,13 @@
+metric,value
+scenarios_passed,40/40
+max_publishers,500
+max_brokers,32
+unique_topology_signatures,40
+path_count_range,6..32
+median_candidate_reduction_fraction,0.4728279247119909
+median_proposed_runtime_ms,5859.632799999986
+median_b4_runtime_ms,9941.076449999982
+max_proposed_runtime_ms,21084.900299999957
+max_b4_runtime_ms,34202.56610000001
+median_proposed_peak_rss_mb,317.39453125
+median_b4_peak_rss_mb,451.1953125

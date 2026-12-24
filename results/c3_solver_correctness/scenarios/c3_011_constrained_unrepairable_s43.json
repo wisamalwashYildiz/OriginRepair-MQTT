@@ -1,0 +1,216 @@
+{
+  "acls": [
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_bad_0",
+      "operation": "publish",
+      "principal": "bad0_constrained_unrepairable_43",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_bad_1",
+      "operation": "publish",
+      "principal": "bad1_constrained_unrepairable_43",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_bad_2",
+      "operation": "publish",
+      "principal": "bad2_constrained_unrepairable_43",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_br_read_0",
+      "operation": "subscribe",
+      "principal": "c3_bridge_constrained_unrepairable_43_0_1",
+      "topic_filter": "plant/zone5/pressure"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_read_1",
+      "operation": "subscribe",
+      "principal": "c3_bridge_constrained_unrepairable_43_1_2",
+      "topic_filter": "plant/zone5/pressure"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_write_0",
+      "operation": "publish",
+      "principal": "c3_bridge_constrained_unrepairable_43_0_1",
+      "topic_filter": "plant/zone5/pressure"
+    },
+    {
+      "broker": "B2",
+      "decision": "allow",
+      "id": "a_br_write_1",
+      "operation": "publish",
+      "principal": "c3_bridge_constrained_unrepairable_43_1_2",
+      "topic_filter": "plant/zone5/pressure"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_good",
+      "operation": "publish",
+      "principal": "good_constrained_unrepairable_43",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B2",
+      "decision": "allow",
+      "id": "a_sub",
+      "operation": "subscribe",
+      "principal": "sub_constrained_unrepairable_43",
+      "topic_filter": "plant/#"
+    }
+  ],
+  "bridges": [
+    {
+      "cost": 5,
+      "dst": "B1",
+      "id": "c3_br_constrained_unrepairable_43_0_1",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B0",
+      "topic_filter": "plant/#",
+      "visible_identity": "c3_bridge_constrained_unrepairable_43_0_1"
+    },
+    {
+      "cost": 5,
+      "dst": "B2",
+      "id": "c3_br_constrained_unrepairable_43_1_2",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B1",
+      "topic_filter": "plant/#",
+      "visible_identity": "c3_bridge_constrained_unrepairable_43_1_2"
+    }
+  ],
+  "brokers": [
+    {
+      "default_decision": "deny",
+      "id": "B0"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B1"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B2"
+    }
+  ],
+  "clients": [
+    {
+      "domain": "untrusted",
+      "home_broker": "B0",
+      "id": "bad0_constrained_unrepairable_43",
+      "role": "publisher"
+    },
+    {
+      "domain": "untrusted",
+      "home_broker": "B0",
+      "id": "bad1_constrained_unrepairable_43",
+      "role": "publisher"
+    },
+    {
+      "domain": "untrusted",
+      "home_broker": "B0",
+      "id": "bad2_constrained_unrepairable_43",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B0",
+      "id": "good_constrained_unrepairable_43",
+      "role": "publisher"
+    },
+    {
+      "domain": "protected",
+      "home_broker": "B2",
+      "id": "sub_constrained_unrepairable_43",
+      "role": "subscriber"
+    }
+  ],
+  "forbidden_flows": [
+    {
+      "logical_topic_class": "plant/zone5/pressure",
+      "origin": "bad0_constrained_unrepairable_43",
+      "subscriber": "sub_constrained_unrepairable_43"
+    },
+    {
+      "logical_topic_class": "plant/zone5/pressure",
+      "origin": "bad1_constrained_unrepairable_43",
+      "subscriber": "sub_constrained_unrepairable_43"
+    },
+    {
+      "logical_topic_class": "plant/zone5/pressure",
+      "origin": "bad2_constrained_unrepairable_43",
+      "subscriber": "sub_constrained_unrepairable_43"
+    }
+  ],
+  "metadata": {
+    "bad_publishers": 3,
+    "downstream_site_id": "B2.bridge_acl",
+    "expected_optimum_cost": null,
+    "expected_optimum_edits": null,
+    "expected_status": "unsat",
+    "family": "constrained_unrepairable",
+    "generator_version": "0.4",
+    "relaxed_source_site": {
+      "broker": "B0",
+      "cost": 1,
+      "id": "B0.publisher_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "publish"
+      ]
+    },
+    "schema_version": "c3-v1",
+    "seed": 43,
+    "source_site_id": "B0.publisher_acl"
+  },
+  "repair_costs": {
+    "bridge_acl": 5,
+    "local_acl": 1,
+    "namespace_rewrite": 10
+  },
+  "repair_sites": [
+    {
+      "broker": "B2",
+      "cost": 5,
+      "id": "B2.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    }
+  ],
+  "required_flows": [
+    {
+      "logical_topic_class": "plant/zone5/pressure",
+      "origin": "good_constrained_unrepairable_43",
+      "subscriber": "sub_constrained_unrepairable_43"
+    }
+  ],
+  "subscriptions": [
+    {
+      "broker": "B2",
+      "client": "sub_constrained_unrepairable_43",
+      "topic_filter": "plant/#"
+    }
+  ]
+}

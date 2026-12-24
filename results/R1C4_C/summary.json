@@ -1,0 +1,51 @@
+{
+  "agreements": 128,
+  "by_label": {
+    "cleared": {
+      "observed": 0,
+      "passed": 16,
+      "probes": 16
+    },
+    "denied_overwrite": {
+      "observed": 16,
+      "passed": 16,
+      "probes": 16
+    },
+    "final_control": {
+      "observed": 16,
+      "passed": 16,
+      "probes": 16
+    },
+    "fresh_forbidden": {
+      "observed": 0,
+      "passed": 16,
+      "probes": 16
+    },
+    "fresh_required": {
+      "observed": 16,
+      "passed": 16,
+      "probes": 16
+    },
+    "restored": {
+      "observed": 16,
+      "passed": 16,
+      "probes": 16
+    },
+    "seeded": {
+      "observed": 16,
+      "passed": 16,
+      "probes": 16
+    },
+    "stale_after_repair": {
+      "observed": 16,
+      "passed": 16,
+      "probes": 16
+    }
+  },
+  "campaigns": 16,
+  "mosquitto_version": "2.1.2",
+  "passed": 16,
+  "probes": 128,
+  "retained_writes": 64,
+  "source_restarts": 16
+}

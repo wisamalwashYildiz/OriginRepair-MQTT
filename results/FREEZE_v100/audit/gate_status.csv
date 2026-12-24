@@ -1,0 +1,8 @@
+gate,name,status,evidence
+G1,Semantic fidelity,PASS,"C4B: 400/400 real Mosquitto decisions, zero mismatches"
+G2,Repair soundness,PASS,C3/C5A/C5B/C5C independent post-repair verification
+G3,UNSAT credibility,PASS,C3 constrained-UNSAT instances relax to verified SAT counterparts
+G4,Origin value,PASS,C2 advantage>=30; collision B1 failures in C5A/C5B
+G5,Exactness/pruning value,PASS,B4 optimum parity plus reduced candidate space and C5C runtime
+G6,Practical scale,PASS,C5C reaches 32 brokers/500 publishers with zero timeouts
+G7,Submission-time literature delta,PENDING,Must be checked immediately before submission; not an experimental gate

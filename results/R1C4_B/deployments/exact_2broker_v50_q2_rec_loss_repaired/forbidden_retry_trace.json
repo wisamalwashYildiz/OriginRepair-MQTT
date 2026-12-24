@@ -1,0 +1,58 @@
+[
+  {
+    "event": "CONNECT",
+    "wire_hex": null
+  },
+  {
+    "body_hex": "00000b22000a27001e8480210014",
+    "event": "CONNACK",
+    "header": 32
+  },
+  {
+    "event": "SESSION_PRESENT",
+    "value": 0
+  },
+  {
+    "event": "PUBLISH",
+    "wire_hex": "34430018706c616e742f7231633461302f74656d706572617475726500250052314334427c3237653333386133643234333437616338613064366137316130396435343139"
+  },
+  {
+    "body_hex": "002587",
+    "event": "PUBREC",
+    "header": 80
+  },
+  {
+    "event": "DISCARD_PUBREC"
+  },
+  {
+    "event": "CONNECT",
+    "wire_hex": null
+  },
+  {
+    "body_hex": "01000b22000a27001e8480210014",
+    "event": "CONNACK",
+    "header": 32
+  },
+  {
+    "event": "SESSION_PRESENT",
+    "value": 1
+  },
+  {
+    "event": "DUP_PUBLISH",
+    "wire_hex": "3c430018706c616e742f7231633461302f74656d706572617475726500250052314334427c3237653333386133643234333437616338613064366137316130396435343139"
+  },
+  {
+    "body_hex": "002587",
+    "event": "PUBREC",
+    "header": 80
+  },
+  {
+    "event": "TERMINAL",
+    "negative_pubrec": true,
+    "reason": 135
+  },
+  {
+    "event": "DISCONNECT",
+    "wire_hex": "e000"
+  }
+]

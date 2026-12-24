@@ -1,0 +1,208 @@
+{
+  "acls": [
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_bad",
+      "operation": "publish",
+      "principal": "b_g033",
+      "topic_filter": "plant/z3/temperature"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_br_0_read",
+      "operation": "subscribe",
+      "principal": "br_g033_01",
+      "topic_filter": "plant/z3/temperature"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_0_write",
+      "operation": "publish",
+      "principal": "br_g033_01",
+      "topic_filter": "plant/z3/temperature"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_1_read",
+      "operation": "subscribe",
+      "principal": "br_g033_12",
+      "topic_filter": "plant/z3/temperature"
+    },
+    {
+      "broker": "B2",
+      "decision": "allow",
+      "id": "a_br_1_write",
+      "operation": "publish",
+      "principal": "br_g033_12",
+      "topic_filter": "plant/z3/temperature"
+    },
+    {
+      "broker": "B2",
+      "decision": "allow",
+      "id": "a_br_2_read",
+      "operation": "subscribe",
+      "principal": "br_g033_23",
+      "topic_filter": "plant/z3/temperature"
+    },
+    {
+      "broker": "B3",
+      "decision": "allow",
+      "id": "a_br_2_write",
+      "operation": "publish",
+      "principal": "br_g033_23",
+      "topic_filter": "plant/z3/temperature"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_good",
+      "operation": "publish",
+      "principal": "g_g033",
+      "topic_filter": "plant/z3/temperature"
+    },
+    {
+      "broker": "B3",
+      "decision": "allow",
+      "id": "a_sub",
+      "operation": "subscribe",
+      "principal": "s_g033",
+      "topic_filter": "plant/z3/temperature"
+    }
+  ],
+  "bridges": [
+    {
+      "cost": 5,
+      "dst": "B1",
+      "id": "bridge_g033_01",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B0",
+      "topic_filter": "plant/z3/temperature",
+      "visible_identity": "br_g033_01"
+    },
+    {
+      "cost": 5,
+      "dst": "B2",
+      "id": "bridge_g033_12",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B1",
+      "topic_filter": "plant/z3/temperature",
+      "visible_identity": "br_g033_12"
+    },
+    {
+      "cost": 5,
+      "dst": "B3",
+      "id": "bridge_g033_23",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B2",
+      "topic_filter": "plant/z3/temperature",
+      "visible_identity": "br_g033_23"
+    }
+  ],
+  "brokers": [
+    {
+      "default_decision": "deny",
+      "id": "B0"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B1"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B2"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B3"
+    }
+  ],
+  "clients": [
+    {
+      "domain": "untrusted",
+      "home_broker": "B0",
+      "id": "b_g033",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B0",
+      "id": "g_g033",
+      "role": "publisher"
+    },
+    {
+      "domain": "protected",
+      "home_broker": "B3",
+      "id": "s_g033",
+      "role": "subscriber"
+    }
+  ],
+  "forbidden_flows": [
+    {
+      "logical_topic_class": "plant/z3/temperature",
+      "origin": "b_g033",
+      "subscriber": "s_g033"
+    }
+  ],
+  "metadata": {
+    "broker_count": 4,
+    "case_id": "g033",
+    "collision_expected": true,
+    "downstream_site_id": "B3.bridge_acl",
+    "family": "mosquitto_generated",
+    "generator_version": "0.6",
+    "rewrite": false,
+    "schema_version": "c4b-v1",
+    "seed": 45,
+    "variant": "collision_exact_4broker",
+    "wildcard_hash": false,
+    "wildcard_plus": false
+  },
+  "repair_costs": {
+    "bridge_acl": 5,
+    "local_acl": 1,
+    "namespace_rewrite": 10
+  },
+  "repair_sites": [
+    {
+      "broker": "B0",
+      "id": "B0.publisher_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "publish"
+      ]
+    },
+    {
+      "broker": "B3",
+      "id": "B3.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    }
+  ],
+  "required_flows": [
+    {
+      "logical_topic_class": "plant/z3/temperature",
+      "origin": "g_g033",
+      "subscriber": "s_g033"
+    }
+  ],
+  "subscriptions": [
+    {
+      "broker": "B3",
+      "client": "s_g033",
+      "topic_filter": "plant/z3/temperature"
+    }
+  ]
+}

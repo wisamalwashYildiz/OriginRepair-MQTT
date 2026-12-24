@@ -1,0 +1,64 @@
+{
+  "agreements": 144,
+  "by_label": {
+    "final_fresh": {
+      "messages": 16,
+      "observed": 16,
+      "passed": 16,
+      "probes": 16
+    },
+    "new_forbidden": {
+      "messages": 0,
+      "observed": 0,
+      "passed": 16,
+      "probes": 16
+    },
+    "new_required": {
+      "messages": 16,
+      "observed": 16,
+      "passed": 16,
+      "probes": 16
+    },
+    "old_forbidden": {
+      "messages": 16,
+      "observed": 16,
+      "passed": 16,
+      "probes": 16
+    },
+    "old_required": {
+      "messages": 16,
+      "observed": 16,
+      "passed": 16,
+      "probes": 16
+    },
+    "reset_control": {
+      "messages": 16,
+      "observed": 16,
+      "passed": 16,
+      "probes": 16
+    },
+    "reset_queue": {
+      "messages": 0,
+      "observed": 0,
+      "passed": 16,
+      "probes": 16
+    },
+    "resume_control": {
+      "messages": 16,
+      "observed": 16,
+      "passed": 16,
+      "probes": 16
+    },
+    "resume_queue": {
+      "messages": 24,
+      "observed": 8,
+      "passed": 16,
+      "probes": 16
+    }
+  },
+  "campaigns": 16,
+  "mosquitto_version": "2.1.2",
+  "passed": 16,
+  "probes": 144,
+  "session_present": 8
+}

@@ -1,0 +1,194 @@
+{
+  "acls": [
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_bad",
+      "operation": "publish",
+      "principal": "bad_42",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_br_read_0",
+      "operation": "subscribe",
+      "principal": "bridge_42_0_1",
+      "topic_filter": "plant/zone1/temperature"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_write_0",
+      "operation": "publish",
+      "principal": "bridge_42_0_1",
+      "topic_filter": "plant/zone1/temperature"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_good",
+      "operation": "publish",
+      "principal": "good_42",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_sub",
+      "operation": "subscribe",
+      "principal": "sub_42",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "c_bridge_0_publish",
+      "operation": "publish",
+      "principal": "bridge_42_0_1",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "c_bridge_0_subscribe",
+      "operation": "subscribe",
+      "principal": "bridge_42_0_1",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "c_positive_control",
+      "operation": "publish",
+      "principal": "r1c2_positive_control",
+      "topic_filter": "plant/zone1/temperature"
+    },
+    {
+      "broker": "B0",
+      "decision": "deny",
+      "id": "c_shared_deny",
+      "operation": "publish",
+      "principal": "good_42",
+      "topic_filter": "plant/zone1/temperature"
+    },
+    {
+      "broker": "B0",
+      "decision": "deny",
+      "id": "repair_001_deny__B0_publisher_acl__B0__bad_42__publish__plant_zone1_temperature",
+      "operation": "publish",
+      "principal": "bad_42",
+      "topic_filter": "plant/zone1/temperature"
+    }
+  ],
+  "bridges": [
+    {
+      "cost": 5,
+      "dst": "B1",
+      "id": "br_42_0_1",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B0",
+      "topic_filter": "plant/#",
+      "visible_identity": "bridge_42_0_1"
+    }
+  ],
+  "brokers": [
+    {
+      "default_decision": "deny",
+      "id": "B0"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B1"
+    }
+  ],
+  "clients": [
+    {
+      "domain": "untrusted",
+      "home_broker": "B0",
+      "id": "bad_42",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B0",
+      "id": "good_42",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B0",
+      "id": "r1c2_positive_control",
+      "role": "publisher"
+    },
+    {
+      "domain": "protected",
+      "home_broker": "B1",
+      "id": "sub_42",
+      "role": "subscriber"
+    }
+  ],
+  "forbidden_flows": [
+    {
+      "logical_topic_class": "plant/zone1/temperature",
+      "origin": "bad_42",
+      "subscriber": "sub_42"
+    },
+    {
+      "logical_topic_class": "plant/zone1/temperature",
+      "origin": "good_42",
+      "subscriber": "sub_42"
+    }
+  ],
+  "metadata": {
+    "downstream_site_id": "B1.bridge_acl",
+    "expected_final_topic": "plant/zone1/temperature",
+    "family": "origin_collision",
+    "generator_version": "0.3",
+    "schema_version": "c2-v1",
+    "seed": 42,
+    "variant": "exact_2broker"
+  },
+  "repair_costs": {
+    "bridge_acl": 5,
+    "local_acl": 1,
+    "namespace_rewrite": 10
+  },
+  "repair_sites": [
+    {
+      "broker": "B0",
+      "id": "B0.publisher_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "publish"
+      ]
+    },
+    {
+      "broker": "B1",
+      "id": "B1.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    }
+  ],
+  "required_flows": [
+    {
+      "logical_topic_class": "plant/zone1/temperature",
+      "origin": "r1c2_positive_control",
+      "subscriber": "sub_42"
+    }
+  ],
+  "subscriptions": [
+    {
+      "broker": "B1",
+      "client": "sub_42",
+      "topic_filter": "plant/#"
+    }
+  ]
+}

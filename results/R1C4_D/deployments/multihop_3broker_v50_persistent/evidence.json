@@ -1,0 +1,592 @@
+{
+  "before_hash": "c874d813b909b111ff08076ba8ed7ff05ac7dbda5cb90e3572248b4e82046c02",
+  "campaign": "multihop_3broker_v50_persistent",
+  "downstream_pids_after": {
+    "B1": 31056,
+    "B2": 31364
+  },
+  "downstream_pids_before": {
+    "B1": 31056,
+    "B2": 31364
+  },
+  "initial_subscriptions": [
+    {
+      "client_id": "r4dead5951362f44f22",
+      "disconnect_confirmed": true,
+      "session_present": false,
+      "suback": [
+        1
+      ]
+    },
+    {
+      "client_id": "r4dbb2138788c4c4c4d",
+      "disconnect_confirmed": true,
+      "session_present": false,
+      "suback": [
+        1
+      ]
+    }
+  ],
+  "mode": "persistent",
+  "passed": true,
+  "probes": [
+    {
+      "client_protocol_log": [
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4sb9b79f9958bc42ca' properties=None",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, Success) properties=[ReceiveMaximum : 20, TopicAliasMaximum : 10, MaximumPacketSize : 2000000]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending SUBSCRIBE (d0, m1) [(b'plant/#', {QoS=1, noLocal=False, retainAsPublished=False, retainHandling=0})]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received SUBACK",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4pf6c35017789948ce' properties=None",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, Success) properties=[ReceiveMaximum : 20, TopicAliasMaximum : 10, MaximumPacketSize : 2000000]",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBLISH (d0, q1, r0, m1), 'b'plant/r1c4c3/vibration'', properties=None, ... (38 bytes)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBACK (Mid: 1)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBLISH (d0, q1, r0, m1), 'plant/r1c4c3/vibration', properties=[], ...  (38 bytes)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBACK (Mid: 1)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT reasonCode=None properties=None",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT reasonCode=None properties=None",
+          "role": "subscriber"
+        }
+      ],
+      "elapsed_ms": 15.0,
+      "expected_final_topic": "plant/r1c4c3/vibration",
+      "label": "old_required",
+      "marker": "R1C4A|1f2fca51a5c54ca6b4f0017286f8e9ae",
+      "messages": [
+        {
+          "dup": false,
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4c3/vibration"
+        }
+      ],
+      "observed": true,
+      "origin": "good_r1c4c3",
+      "passed": true,
+      "predicted": true,
+      "publish_callback": [
+        {
+          "code": 0,
+          "mid": 1,
+          "reason": "Success"
+        }
+      ],
+      "suback": [
+        1
+      ],
+      "subscriber": "sub_r1c4c3",
+      "topic": "plant/r1c4c3/vibration"
+    },
+    {
+      "client_protocol_log": [
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4s0fb87b21917549bb' properties=None",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, Success) properties=[ReceiveMaximum : 20, TopicAliasMaximum : 10, MaximumPacketSize : 2000000]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending SUBSCRIBE (d0, m1) [(b'plant/#', {QoS=1, noLocal=False, retainAsPublished=False, retainHandling=0})]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received SUBACK",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4p845f3907e5114623' properties=None",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, Success) properties=[ReceiveMaximum : 20, TopicAliasMaximum : 10, MaximumPacketSize : 2000000]",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBLISH (d0, q1, r0, m1), 'b'plant/r1c4c3/vibration'', properties=None, ... (38 bytes)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBACK (Mid: 1)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBLISH (d0, q1, r0, m1), 'plant/r1c4c3/vibration', properties=[], ...  (38 bytes)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBACK (Mid: 1)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT reasonCode=None properties=None",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT reasonCode=None properties=None",
+          "role": "subscriber"
+        }
+      ],
+      "elapsed_ms": 32.0,
+      "expected_final_topic": "plant/r1c4c3/vibration",
+      "label": "old_forbidden",
+      "marker": "R1C4A|832d90479817440ea24a5f2310d21696",
+      "messages": [
+        {
+          "dup": false,
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4c3/vibration"
+        }
+      ],
+      "observed": true,
+      "origin": "bad_r1c4c3",
+      "passed": true,
+      "predicted": true,
+      "publish_callback": [
+        {
+          "code": 0,
+          "mid": 1,
+          "reason": "Success"
+        }
+      ],
+      "suback": [
+        1
+      ],
+      "subscriber": "sub_r1c4c3",
+      "topic": "plant/r1c4c3/vibration"
+    },
+    {
+      "client_protocol_log": [
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4s89afd785d20041b0' properties=None",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, Success) properties=[ReceiveMaximum : 20, TopicAliasMaximum : 10, MaximumPacketSize : 2000000]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending SUBSCRIBE (d0, m1) [(b'plant/#', {QoS=1, noLocal=False, retainAsPublished=False, retainHandling=0})]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received SUBACK",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4pf83eebb22e944964' properties=None",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, Success) properties=[ReceiveMaximum : 20, TopicAliasMaximum : 10, MaximumPacketSize : 2000000]",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBLISH (d0, q1, r0, m1), 'b'plant/r1c4c3/vibration'', properties=None, ... (38 bytes)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBACK (Mid: 1)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBLISH (d0, q1, r0, m1), 'plant/r1c4c3/vibration', properties=[], ...  (38 bytes)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBACK (Mid: 1)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT reasonCode=None properties=None",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT reasonCode=None properties=None",
+          "role": "subscriber"
+        }
+      ],
+      "elapsed_ms": 47.0,
+      "expected_final_topic": "plant/r1c4c3/vibration",
+      "label": "new_required",
+      "marker": "R1C4A|169cd4f54e6f4da696775100a28d06af",
+      "messages": [
+        {
+          "dup": false,
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4c3/vibration"
+        }
+      ],
+      "observed": true,
+      "origin": "good_r1c4c3",
+      "passed": true,
+      "predicted": true,
+      "publish_callback": [
+        {
+          "code": 0,
+          "mid": 1,
+          "reason": "Success"
+        }
+      ],
+      "suback": [
+        1
+      ],
+      "subscriber": "sub_r1c4c3",
+      "topic": "plant/r1c4c3/vibration"
+    },
+    {
+      "client_protocol_log": [
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4s99d67424e6484521' properties=None",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, Success) properties=[ReceiveMaximum : 20, TopicAliasMaximum : 10, MaximumPacketSize : 2000000]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending SUBSCRIBE (d0, m1) [(b'plant/#', {QoS=1, noLocal=False, retainAsPublished=False, retainHandling=0})]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received SUBACK",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4p404941fe0c4f4d1f' properties=None",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, Success) properties=[ReceiveMaximum : 20, TopicAliasMaximum : 10, MaximumPacketSize : 2000000]",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBLISH (d0, q1, r0, m1), 'b'plant/r1c4c3/vibration'', properties=None, ... (38 bytes)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBACK (Mid: 1)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT reasonCode=None properties=None",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT reasonCode=None properties=None",
+          "role": "subscriber"
+        }
+      ],
+      "elapsed_ms": 3047.0,
+      "expected_final_topic": null,
+      "label": "new_forbidden",
+      "marker": "R1C4A|67366a8f8d74441aa03bddf17c33c1ab",
+      "messages": [],
+      "observed": false,
+      "origin": "bad_r1c4c3",
+      "passed": true,
+      "predicted": false,
+      "publish_callback": [
+        {
+          "code": 135,
+          "mid": 1,
+          "reason": "Not authorized"
+        }
+      ],
+      "suback": [
+        1
+      ],
+      "subscriber": "sub_r1c4c3",
+      "topic": "plant/r1c4c3/vibration"
+    },
+    {
+      "client_id": "r4dead5951362f44f22",
+      "expected_messages": [
+        {
+          "marker": "R1C4A|1f2fca51a5c54ca6b4f0017286f8e9ae",
+          "origin": "good_r1c4c3"
+        },
+        {
+          "marker": "R1C4A|832d90479817440ea24a5f2310d21696",
+          "origin": "bad_r1c4c3"
+        },
+        {
+          "marker": "R1C4A|169cd4f54e6f4da696775100a28d06af",
+          "origin": "good_r1c4c3"
+        }
+      ],
+      "expected_session_present": true,
+      "kind": "queue",
+      "label": "resume_queue",
+      "messages": [
+        {
+          "dup": false,
+          "payload": "R1C4A|1f2fca51a5c54ca6b4f0017286f8e9ae",
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "dup": false,
+          "payload": "R1C4A|832d90479817440ea24a5f2310d21696",
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "dup": false,
+          "payload": "R1C4A|169cd4f54e6f4da696775100a28d06af",
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4c3/vibration"
+        }
+      ],
+      "passed": true,
+      "session_present": true
+    },
+    {
+      "client_id": "r4dbb2138788c4c4c4d",
+      "expected_messages": [],
+      "expected_session_present": false,
+      "kind": "queue",
+      "label": "reset_queue",
+      "messages": [],
+      "passed": true,
+      "session_present": false
+    },
+    {
+      "client_protocol_log": [
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4sa8738175790c47fd' properties=None",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, Success) properties=[ReceiveMaximum : 20, TopicAliasMaximum : 10, MaximumPacketSize : 2000000]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending SUBSCRIBE (d0, m1) [(b'plant/#', {QoS=1, noLocal=False, retainAsPublished=False, retainHandling=0})]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received SUBACK",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4pf5cd0ada1c854f6f' properties=None",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, Success) properties=[ReceiveMaximum : 20, TopicAliasMaximum : 10, MaximumPacketSize : 2000000]",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBLISH (d0, q1, r0, m1), 'b'plant/r1c4c3/vibration'', properties=None, ... (38 bytes)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBACK (Mid: 1)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBLISH (d0, q1, r0, m1), 'plant/r1c4c3/vibration', properties=[], ...  (38 bytes)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBACK (Mid: 1)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT reasonCode=None properties=None",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT reasonCode=None properties=None",
+          "role": "subscriber"
+        }
+      ],
+      "elapsed_ms": 62.0,
+      "expected_final_topic": "plant/r1c4c3/vibration",
+      "label": "final_fresh",
+      "marker": "R1C4A|624c0b86602f4a3388f9e147eb41b243",
+      "messages": [
+        {
+          "dup": false,
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4c3/vibration"
+        }
+      ],
+      "observed": true,
+      "origin": "good_r1c4c3",
+      "passed": true,
+      "predicted": true,
+      "publish_callback": [
+        {
+          "code": 0,
+          "mid": 1,
+          "reason": "Success"
+        }
+      ],
+      "suback": [
+        1
+      ],
+      "subscriber": "sub_r1c4c3",
+      "topic": "plant/r1c4c3/vibration"
+    },
+    {
+      "client_id": "r4dead5951362f44f22",
+      "kind": "resubscribed_control",
+      "label": "resume_control",
+      "marker": "R1C4A|624c0b86602f4a3388f9e147eb41b243",
+      "messages": [
+        {
+          "dup": false,
+          "payload": "R1C4A|624c0b86602f4a3388f9e147eb41b243",
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4c3/vibration"
+        }
+      ],
+      "passed": true,
+      "suback": [
+        1
+      ]
+    },
+    {
+      "client_id": "r4dbb2138788c4c4c4d",
+      "kind": "resubscribed_control",
+      "label": "reset_control",
+      "marker": "R1C4A|624c0b86602f4a3388f9e147eb41b243",
+      "messages": [
+        {
+          "dup": false,
+          "payload": "R1C4A|624c0b86602f4a3388f9e147eb41b243",
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4c3/vibration"
+        }
+      ],
+      "passed": true,
+      "suback": [
+        1
+      ]
+    }
+  ],
+  "repaired_hash": "97fe2029f4aac27006326b55dd2965431d2c5f4d59656cf1486e1ab24bccd6da",
+  "route": [
+    [
+      "B0",
+      "plant/r1c4c3/vibration"
+    ],
+    [
+      "B1",
+      "plant/r1c4c3/vibration"
+    ],
+    [
+      "B2",
+      "plant/r1c4c3/vibration"
+    ]
+  ],
+  "session_ids": [
+    "r4dead5951362f44f22",
+    "r4dbb2138788c4c4c4d"
+  ],
+  "source": "B0",
+  "variant": "multihop_3broker",
+  "version": "50"
+}

@@ -1,0 +1,125 @@
+{
+  "allowed_site_ids": null,
+  "candidates": [
+    {
+      "broker": "B1",
+      "cost": 1,
+      "id": "deny__B1_publisher_acl__B1__pub_bad__publish__plant_temperature",
+      "operation": "publish",
+      "principal": "pub_bad",
+      "site_id": "B1.publisher_acl",
+      "topic_filter": "plant/temperature"
+    }
+  ],
+  "edit_count": 1,
+  "generated_candidate_count": 2,
+  "mode": "pruned",
+  "path_counts": {
+    "forbidden:pub_bad|sub_ops|plant/temperature": 1,
+    "required:pub_good|sub_ops|plant/temperature": 1
+  },
+  "pruned_candidate_count": 1,
+  "pruned_candidates": [
+    {
+      "candidate": {
+        "broker": "B2",
+        "cost": 5,
+        "id": "deny__B2_bridge_acl__B2__bridge_B1_B2__publish__plant_temperature",
+        "operation": "publish",
+        "principal": "bridge_B1_B2",
+        "site_id": "B2.bridge_acl",
+        "topic_filter": "plant/temperature"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "pub_good|sub_ops|plant/temperature"
+      ]
+    }
+  ],
+  "selected": [
+    {
+      "broker": "B1",
+      "cost": 1,
+      "id": "deny__B1_publisher_acl__B1__pub_bad__publish__plant_temperature",
+      "operation": "publish",
+      "principal": "pub_bad",
+      "site_id": "B1.publisher_acl",
+      "topic_filter": "plant/temperature"
+    }
+  ],
+  "status": "sat",
+  "verification": {
+    "forbidden": [
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "plant/temperature",
+          "origin": "pub_bad",
+          "subscriber": "sub_ops"
+        },
+        "path": []
+      }
+    ],
+    "forbidden_violations": 0,
+    "required": [
+      {
+        "delivered": true,
+        "final_topic": "plant/temperature",
+        "flow": {
+          "logical_topic_class": "plant/temperature",
+          "origin": "pub_good",
+          "subscriber": "sub_ops"
+        },
+        "path": [
+          {
+            "bridge_id": null,
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "publish",
+            "rule_id": "a01_good_publish",
+            "topic": "plant/temperature",
+            "visible_principal": "pub_good"
+          },
+          {
+            "bridge_id": "br_B1_B2",
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a03_bridge_read",
+            "topic": "plant/temperature",
+            "visible_principal": "bridge_B1_B2"
+          },
+          {
+            "bridge_id": "br_B1_B2",
+            "broker": "B2",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a04_bridge_write",
+            "topic": "plant/temperature",
+            "visible_principal": "bridge_B1_B2"
+          },
+          {
+            "bridge_id": null,
+            "broker": "B2",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "deliver",
+            "rule_id": "a05_sub_read",
+            "topic": "plant/temperature",
+            "visible_principal": "sub_ops"
+          }
+        ]
+      }
+    ],
+    "required_violations": 0,
+    "scenario_hash": "0f4b672974c417db2e58fc49eaf3d777650f5b5ae1339c3e7c1f8d06acbb7653",
+    "specification_holds": true
+  },
+  "weighted_cost": 1,
+  "z3_constraints": 2,
+  "z3_variables": 1
+}

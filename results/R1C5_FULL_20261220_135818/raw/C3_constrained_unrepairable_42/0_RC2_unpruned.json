@@ -1,0 +1,31 @@
+{
+  "candidate_count": 1,
+  "candidate_ids": [
+    "deny__B1_bridge_acl__B1__c3_bridge_constrained_unrepairable_42_0_1__publish__plant_zone1_temperature"
+  ],
+  "edit_count": null,
+  "encoding_hard_constraints": 4,
+  "encoding_soft_constraints": 1,
+  "encoding_variables": 2,
+  "engine": "RC2",
+  "generated_candidate_count": 1,
+  "independent_verification": false,
+  "initial_rss_mb": 33.33984375,
+  "locality_score": null,
+  "mode": "unpruned",
+  "path_counts": {
+    "forbidden:bad0_constrained_unrepairable_42|sub_constrained_unrepairable_42|plant/zone1/temperature": 1,
+    "forbidden:bad1_constrained_unrepairable_42|sub_constrained_unrepairable_42|plant/zone1/temperature": 1,
+    "required:good_constrained_unrepairable_42|sub_constrained_unrepairable_42|plant/zone1/temperature": 1
+  },
+  "peak_rss_delta_mb": 0.20703125,
+  "peak_rss_mb": 33.546875,
+  "pruned_candidate_count": 0,
+  "rss_samples": 3,
+  "runtime_ms": 0.7476999999198597,
+  "scenario_hash": "9ecb70fbe8b6c733088d39d2fefedc911364841a112d043d89d8cc9b68ba2403",
+  "selected": [],
+  "status": "unsat",
+  "verification": null,
+  "weighted_cost": null
+}

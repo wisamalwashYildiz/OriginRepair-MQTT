@@ -1,0 +1,286 @@
+{
+  "deployment": "exact_2broker_v50_q2_comp_loss_repaired",
+  "mode": "q2_comp_loss",
+  "passed": true,
+  "phase": "repaired",
+  "probes": [
+    {
+      "label": "required_retry",
+      "marker": "R1C4B|4c2b405e5d0940f4827749ff377bd299",
+      "messages": [
+        {
+          "dup": false,
+          "elapsed_ms": 16.0,
+          "qos": 2,
+          "retain": false,
+          "topic": "plant/r1c4a0/temperature"
+        }
+      ],
+      "observed": true,
+      "oracle": {
+        "delivery_max": 1,
+        "delivery_min": 1,
+        "reconnects": 1,
+        "states": [
+          "PUBLISH",
+          "PUBREC",
+          "PUBREL",
+          "WAIT_PUBCOMP",
+          "COMP_DISCARDED",
+          "RESUME",
+          "REPEAT_PUBREL",
+          "PUBCOMP",
+          "DONE"
+        ],
+        "terminal_rejection": false
+      },
+      "origin": "good_r1c4a0",
+      "passed": true,
+      "predicted": true,
+      "suback": [
+        2
+      ],
+      "subscriber": "sub_r1c4a0",
+      "trace": [
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "00000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 0
+        },
+        {
+          "event": "PUBLISH",
+          "wire_hex": "34430018706c616e742f7231633461302f74656d706572617475726500250052314334427c3463326234303565356430393430663438323737343966663337376264323939"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBREC",
+          "header": 80
+        },
+        {
+          "event": "PUBREL",
+          "wire_hex": "62020025"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBCOMP",
+          "header": 112
+        },
+        {
+          "event": "DISCARD_PUBCOMP"
+        },
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "01000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 1
+        },
+        {
+          "event": "REPEAT_PUBREL",
+          "wire_hex": "62020025"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBCOMP",
+          "header": 112
+        },
+        {
+          "event": "TERMINAL",
+          "negative_pubrec": false,
+          "reason": 0
+        },
+        {
+          "event": "DISCONNECT",
+          "wire_hex": "e000"
+        }
+      ]
+    },
+    {
+      "label": "forbidden_retry",
+      "marker": "R1C4B|ebaf1ed62b2847d99566d9ae25218db2",
+      "messages": [],
+      "observed": false,
+      "oracle": {
+        "delivery_max": 0,
+        "delivery_min": 0,
+        "reconnects": 0,
+        "states": [
+          "PUBLISH",
+          "NEGATIVE_PUBREC",
+          "REJECTED"
+        ],
+        "terminal_rejection": true
+      },
+      "origin": "bad_r1c4a0",
+      "passed": true,
+      "predicted": false,
+      "suback": [
+        2
+      ],
+      "subscriber": "sub_r1c4a0",
+      "trace": [
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "00000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 0
+        },
+        {
+          "event": "PUBLISH",
+          "wire_hex": "34430018706c616e742f7231633461302f74656d706572617475726500250052314334427c6562616631656436326232383437643939353636643961653235323138646232"
+        },
+        {
+          "body_hex": "002587",
+          "event": "PUBREC",
+          "header": 80
+        },
+        {
+          "event": "TERMINAL",
+          "negative_pubrec": true,
+          "reason": 135
+        },
+        {
+          "event": "DISCONNECT",
+          "wire_hex": "e000"
+        }
+      ]
+    },
+    {
+      "client_protocol_log": [
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4s66dd6c3d2a1a49d1' properties=None",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, Success) properties=[ReceiveMaximum : 20, TopicAliasMaximum : 10, MaximumPacketSize : 2000000]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending SUBSCRIBE (d0, m1) [(b'plant/#', {QoS=2, noLocal=False, retainAsPublished=False, retainHandling=0})]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received SUBACK",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4p84d743c361a14039' properties=None",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, Success) properties=[ReceiveMaximum : 20, TopicAliasMaximum : 10, MaximumPacketSize : 2000000]",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBLISH (d0, q2, r0, m1), 'b'plant/r1c4a0/temperature'', properties=None, ... (38 bytes)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBREC (Mid: 1)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBREL (Mid: 1)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBCOMP (Mid: 1)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBLISH (d0, q2, r0, m1), 'plant/r1c4a0/temperature', properties=[], ...  (38 bytes)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBREC (Mid: 1)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBREL (Mid: 1)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBCOMP (Mid: 1)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT reasonCode=None properties=None",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT reasonCode=None properties=None",
+          "role": "subscriber"
+        }
+      ],
+      "elapsed_ms": 79.0,
+      "expected_final_topic": "plant/r1c4a0/temperature",
+      "label": "required_fresh",
+      "marker": "R1C4A|478b4b1e34204ab088dc5641232e586d",
+      "messages": [
+        {
+          "dup": false,
+          "qos": 2,
+          "retain": false,
+          "topic": "plant/r1c4a0/temperature"
+        }
+      ],
+      "observed": true,
+      "origin": "good_r1c4a0",
+      "passed": true,
+      "predicted": true,
+      "publish_callback": [
+        {
+          "code": 0,
+          "mid": 1,
+          "reason": "Success"
+        }
+      ],
+      "suback": [
+        2
+      ],
+      "subscriber": "sub_r1c4a0",
+      "topic": "plant/r1c4a0/temperature"
+    }
+  ],
+  "qos": 2,
+  "scenario_hash": "76764df2069389150916491906d0edde3286f05735c8bfdc13a6a192a098011e",
+  "variant": "exact_2broker",
+  "version": "50"
+}

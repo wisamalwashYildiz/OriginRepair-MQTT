@@ -1,0 +1,26 @@
+{
+  "already_indistinguishable": 0,
+  "c2": {
+    "frontier_detected": 40,
+    "no_collapse_on_aligned_path": 10,
+    "pairs": 50
+  },
+  "c3": {
+    "frontier_detected": 110,
+    "no_collapse_on_aligned_path": 10,
+    "pairs": 120
+  },
+  "c5b": {
+    "expected_collision_pairs": 540,
+    "frontier_detected": 540,
+    "pairs": 540
+  },
+  "frontier_detected": 690,
+  "no_collapse_on_aligned_path": 20,
+  "pairs_analyzed": 710,
+  "repairability_slack_distribution": {
+    "0": 25,
+    "1": 675,
+    "2": 10
+  }
+}

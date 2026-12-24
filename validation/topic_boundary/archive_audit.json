@@ -1,0 +1,35 @@
+[
+  {
+    "archive": "OriginRepair-MQTT-project.zip",
+    "scenarios": 950,
+    "bridges": 7937,
+    "susceptible_bridges": 124,
+    "flow_seeds": 17050,
+    "states": 264240,
+    "boundary_hits": [],
+    "unsupported": [],
+    "checked_susceptible_scenarios": 90
+  },
+  {
+    "archive": "R1C3_FULL_Evidence_20261219_234624.zip",
+    "scenarios": 195,
+    "bridges": 4944,
+    "susceptible_bridges": 0,
+    "flow_seeds": 0,
+    "states": 0,
+    "boundary_hits": [],
+    "unsupported": [],
+    "checked_susceptible_scenarios": 0
+  },
+  {
+    "archive": "R1C5_FULL_Evidence_20261220_135818.zip",
+    "scenarios": 63,
+    "bridges": 1518,
+    "susceptible_bridges": 6,
+    "flow_seeds": 276,
+    "states": 3616,
+    "boundary_hits": [],
+    "unsupported": [],
+    "checked_susceptible_scenarios": 4
+  }
+]

@@ -1,0 +1,83 @@
+{
+  "b4_minus_proposed_peak_rss_mb": {
+    "delta_mean_bootstrap": {
+      "bootstrap_reps": 4000,
+      "ci95_high": 0.01572265625,
+      "ci95_low": -0.00126953125,
+      "estimate": 0.0056640625,
+      "n": 40,
+      "statistic": "mean"
+    },
+    "delta_median_bootstrap": {
+      "bootstrap_reps": 4000,
+      "ci95_high": 0.00390625,
+      "ci95_low": -0.00390625,
+      "estimate": 0.0,
+      "n": 40,
+      "statistic": "median"
+    },
+    "label": "B4 - Proposed peak RSS (MiB)",
+    "n": 40,
+    "positive_delta_fraction": 0.425,
+    "rank_biserial_effect": 0.0142602495543672,
+    "wilcoxon_p_two_sided": 0.9421791578724856,
+    "wilcoxon_statistic": 276.5
+  },
+  "b4_minus_proposed_runtime_ms": {
+    "delta_mean_bootstrap": {
+      "bootstrap_reps": 4000,
+      "ci95_high": 6939.957908249583,
+      "ci95_low": 4259.250563687674,
+      "estimate": 5556.502875000024,
+      "n": 40,
+      "statistic": "mean"
+    },
+    "delta_median_bootstrap": {
+      "bootstrap_reps": 4000,
+      "ci95_high": 5907.639699999891,
+      "ci95_low": 2835.201249999045,
+      "estimate": 3983.7596000015765,
+      "n": 40,
+      "statistic": "median"
+    },
+    "label": "B4 - Proposed runtime (ms)",
+    "n": 40,
+    "positive_delta_fraction": 1.0,
+    "rank_biserial_effect": 1.0,
+    "wilcoxon_p_two_sided": 1.8189894035458565e-12,
+    "wilcoxon_statistic": 0.0
+  },
+  "b4_peak_rss_mb": {
+    "bootstrap_reps": 4000,
+    "ci95_high": 4.3125,
+    "ci95_low": 4.30859375,
+    "estimate": 4.30859375,
+    "n": 40,
+    "statistic": "median"
+  },
+  "b4_runtime_ms": {
+    "bootstrap_reps": 4000,
+    "ci95_high": 16000.101850000647,
+    "ci95_low": 6977.94574999989,
+    "estimate": 10460.177050000311,
+    "n": 40,
+    "statistic": "median"
+  },
+  "generated_utc": "2026-09-20T21:51:21.964759+00:00",
+  "proposed_peak_rss_mb": {
+    "bootstrap_reps": 4000,
+    "ci95_high": 4.3125,
+    "ci95_low": 4.30859375,
+    "estimate": 4.3125,
+    "n": 40,
+    "statistic": "median"
+  },
+  "proposed_runtime_ms": {
+    "bootstrap_reps": 4000,
+    "ci95_high": 9601.605000000745,
+    "ci95_low": 4007.5843500007977,
+    "estimate": 6054.048449998845,
+    "n": 40,
+    "statistic": "median"
+  }
+}

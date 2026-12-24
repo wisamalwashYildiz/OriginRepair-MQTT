@@ -1,0 +1,334 @@
+{
+  "deployment": "multihop_3broker_v50_q2_rec_loss_before",
+  "mode": "q2_rec_loss",
+  "passed": true,
+  "phase": "before",
+  "probes": [
+    {
+      "label": "required_retry",
+      "marker": "R1C4B|4f681455d55644b58e7ced245f714248",
+      "messages": [
+        {
+          "dup": false,
+          "elapsed_ms": 188.0,
+          "qos": 2,
+          "retain": false,
+          "topic": "plant/r1c4a3/vibration"
+        }
+      ],
+      "observed": true,
+      "oracle": {
+        "delivery_max": 1,
+        "delivery_min": 1,
+        "reconnects": 1,
+        "states": [
+          "PUBLISH",
+          "WAIT_PUBREC",
+          "REC_DISCARDED",
+          "RESUME",
+          "DUP_PUBLISH",
+          "PUBREC",
+          "PUBREL",
+          "PUBCOMP",
+          "DONE"
+        ],
+        "terminal_rejection": false
+      },
+      "origin": "good_r1c4a3",
+      "passed": true,
+      "predicted": true,
+      "suback": [
+        2
+      ],
+      "subscriber": "sub_r1c4a3",
+      "trace": [
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "00000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 0
+        },
+        {
+          "event": "PUBLISH",
+          "wire_hex": "34410016706c616e742f7231633461332f766962726174696f6e00250052314334427c3466363831343535643535363434623538653763656432343566373134323438"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBREC",
+          "header": 80
+        },
+        {
+          "event": "DISCARD_PUBREC"
+        },
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "01000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 1
+        },
+        {
+          "event": "DUP_PUBLISH",
+          "wire_hex": "3c410016706c616e742f7231633461332f766962726174696f6e00250052314334427c3466363831343535643535363434623538653763656432343566373134323438"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBREC",
+          "header": 80
+        },
+        {
+          "event": "PUBREL",
+          "wire_hex": "62020025"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBCOMP",
+          "header": 112
+        },
+        {
+          "event": "TERMINAL",
+          "negative_pubrec": false,
+          "reason": 0
+        },
+        {
+          "event": "DISCONNECT",
+          "wire_hex": "e000"
+        }
+      ]
+    },
+    {
+      "label": "forbidden_retry",
+      "marker": "R1C4B|4418aead954646b1a50c22db88c38c33",
+      "messages": [
+        {
+          "dup": false,
+          "elapsed_ms": 187.0,
+          "qos": 2,
+          "retain": false,
+          "topic": "plant/r1c4a3/vibration"
+        }
+      ],
+      "observed": true,
+      "oracle": {
+        "delivery_max": 1,
+        "delivery_min": 1,
+        "reconnects": 1,
+        "states": [
+          "PUBLISH",
+          "WAIT_PUBREC",
+          "REC_DISCARDED",
+          "RESUME",
+          "DUP_PUBLISH",
+          "PUBREC",
+          "PUBREL",
+          "PUBCOMP",
+          "DONE"
+        ],
+        "terminal_rejection": false
+      },
+      "origin": "bad_r1c4a3",
+      "passed": true,
+      "predicted": true,
+      "suback": [
+        2
+      ],
+      "subscriber": "sub_r1c4a3",
+      "trace": [
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "00000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 0
+        },
+        {
+          "event": "PUBLISH",
+          "wire_hex": "34410016706c616e742f7231633461332f766962726174696f6e00250052314334427c3434313861656164393534363436623161353063323264623838633338633333"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBREC",
+          "header": 80
+        },
+        {
+          "event": "DISCARD_PUBREC"
+        },
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "01000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 1
+        },
+        {
+          "event": "DUP_PUBLISH",
+          "wire_hex": "3c410016706c616e742f7231633461332f766962726174696f6e00250052314334427c3434313861656164393534363436623161353063323264623838633338633333"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBREC",
+          "header": 80
+        },
+        {
+          "event": "PUBREL",
+          "wire_hex": "62020025"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBCOMP",
+          "header": 112
+        },
+        {
+          "event": "TERMINAL",
+          "negative_pubrec": false,
+          "reason": 0
+        },
+        {
+          "event": "DISCONNECT",
+          "wire_hex": "e000"
+        }
+      ]
+    },
+    {
+      "client_protocol_log": [
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4s2818f13150b04252' properties=None",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, Success) properties=[ReceiveMaximum : 20, TopicAliasMaximum : 10, MaximumPacketSize : 2000000]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending SUBSCRIBE (d0, m1) [(b'plant/#', {QoS=2, noLocal=False, retainAsPublished=False, retainHandling=0})]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received SUBACK",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4pc053643e5c2e47da' properties=None",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, Success) properties=[ReceiveMaximum : 20, TopicAliasMaximum : 10, MaximumPacketSize : 2000000]",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBLISH (d0, q2, r0, m1), 'b'plant/r1c4a3/vibration'', properties=None, ... (38 bytes)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBREC (Mid: 1)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBREL (Mid: 1)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBCOMP (Mid: 1)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBLISH (d0, q2, r0, m1), 'plant/r1c4a3/vibration', properties=[], ...  (38 bytes)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBREC (Mid: 1)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBREL (Mid: 1)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBCOMP (Mid: 1)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT reasonCode=None properties=None",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT reasonCode=None properties=None",
+          "role": "subscriber"
+        }
+      ],
+      "elapsed_ms": 47.0,
+      "expected_final_topic": "plant/r1c4a3/vibration",
+      "label": "required_fresh",
+      "marker": "R1C4A|1d74fed661384d708a1fafe2d69752e3",
+      "messages": [
+        {
+          "dup": false,
+          "qos": 2,
+          "retain": false,
+          "topic": "plant/r1c4a3/vibration"
+        }
+      ],
+      "observed": true,
+      "origin": "good_r1c4a3",
+      "passed": true,
+      "predicted": true,
+      "publish_callback": [
+        {
+          "code": 0,
+          "mid": 1,
+          "reason": "Success"
+        }
+      ],
+      "suback": [
+        2
+      ],
+      "subscriber": "sub_r1c4a3",
+      "topic": "plant/r1c4a3/vibration"
+    }
+  ],
+  "qos": 2,
+  "scenario_hash": "837624a7cd5d3b1ad7444cdb9448bf4be975dbfda97cbaa7b1d752f151fc1c76",
+  "variant": "multihop_3broker",
+  "version": "50"
+}

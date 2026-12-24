@@ -1,0 +1,21 @@
+{
+  "brokers": {
+    "B0": {
+      "acl": "results\\R1C4_C\\deployments\\wildcard_2broker_v50_check0\\repaired_source\\acl.txt",
+      "config": "results\\R1C4_C\\deployments\\wildcard_2broker_v50_check0\\repaired_source\\mosquitto.conf",
+      "log": "results\\R1C4_C\\deployments\\wildcard_2broker_v50_check0\\repaired_source\\broker.log",
+      "password": "results\\R1C4_C\\deployments\\wildcard_2broker_v50_check0\\repaired_source\\passwd.txt"
+    },
+    "B1": {
+      "acl": "results\\R1C4_C\\deployments\\wildcard_2broker_v50_check0\\initial\\B1\\acl.txt",
+      "config": "results\\R1C4_C\\deployments\\wildcard_2broker_v50_check0\\initial\\B1\\mosquitto.conf",
+      "log": "results\\R1C4_C\\deployments\\wildcard_2broker_v50_check0\\initial\\B1\\broker.log",
+      "password": "results\\R1C4_C\\deployments\\wildcard_2broker_v50_check0\\initial\\B1\\passwd.txt"
+    }
+  },
+  "mosquitto_version": "2.1.2",
+  "ports": {
+    "B0": 53123,
+    "B1": 53124
+  }
+}

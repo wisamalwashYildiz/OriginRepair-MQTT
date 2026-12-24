@@ -1,0 +1,93 @@
+{
+  "bridge_configurations_checked": 60,
+  "broker_artifact_files_checked": 432,
+  "by_phase": {
+    "before": {
+      "agreements": 72,
+      "delivered": 72,
+      "not_observed": 0,
+      "probes": 72
+    },
+    "repaired": {
+      "agreements": 72,
+      "delivered": 48,
+      "not_observed": 24,
+      "probes": 72
+    }
+  },
+  "by_qos": {
+    "0": {
+      "agreements": 48,
+      "delivered": 40,
+      "not_observed": 8,
+      "probes": 48
+    },
+    "1": {
+      "agreements": 48,
+      "delivered": 40,
+      "not_observed": 8,
+      "probes": 48
+    },
+    "2": {
+      "agreements": 48,
+      "delivered": 40,
+      "not_observed": 8,
+      "probes": 48
+    }
+  },
+  "by_variant": {
+    "exact_2broker": {
+      "agreements": 36,
+      "delivered": 30,
+      "not_observed": 6,
+      "probes": 36
+    },
+    "multihop_3broker": {
+      "agreements": 36,
+      "delivered": 30,
+      "not_observed": 6,
+      "probes": 36
+    },
+    "rewrite_2broker": {
+      "agreements": 36,
+      "delivered": 30,
+      "not_observed": 6,
+      "probes": 36
+    },
+    "wildcard_2broker": {
+      "agreements": 36,
+      "delivered": 30,
+      "not_observed": 6,
+      "probes": 36
+    }
+  },
+  "by_version": {
+    "311": {
+      "agreements": 72,
+      "delivered": 60,
+      "not_observed": 12,
+      "probes": 72
+    },
+    "50": {
+      "agreements": 72,
+      "delivered": 60,
+      "not_observed": 12,
+      "probes": 72
+    }
+  },
+  "mosquitto_version": "2.1.2",
+  "paho_version": "2.1.0",
+  "status": "PASS",
+  "timeout_s": 3.0,
+  "totals": {
+    "agreements": 144,
+    "delivered": 120,
+    "deployments": 48,
+    "forbidden_delivered": 24,
+    "forbidden_not_observed": 24,
+    "not_observed": 24,
+    "probes": 144,
+    "required_delivered": 96
+  },
+  "unique_markers": 144
+}

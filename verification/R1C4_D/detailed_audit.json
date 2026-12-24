@@ -1,0 +1,137 @@
+{
+  "broker_artifacts_checked": 208,
+  "by_label": {
+    "final_fresh": {
+      "agreements": 16,
+      "messages": 16,
+      "observed": 16,
+      "probes": 16
+    },
+    "new_forbidden": {
+      "agreements": 16,
+      "messages": 0,
+      "observed": 0,
+      "probes": 16
+    },
+    "new_required": {
+      "agreements": 16,
+      "messages": 16,
+      "observed": 16,
+      "probes": 16
+    },
+    "old_forbidden": {
+      "agreements": 16,
+      "messages": 16,
+      "observed": 16,
+      "probes": 16
+    },
+    "old_required": {
+      "agreements": 16,
+      "messages": 16,
+      "observed": 16,
+      "probes": 16
+    },
+    "reset_control": {
+      "agreements": 16,
+      "messages": 16,
+      "observed": 16,
+      "probes": 16
+    },
+    "reset_queue": {
+      "agreements": 16,
+      "messages": 0,
+      "observed": 0,
+      "probes": 16
+    },
+    "resume_control": {
+      "agreements": 16,
+      "messages": 16,
+      "observed": 16,
+      "probes": 16
+    },
+    "resume_queue": {
+      "agreements": 16,
+      "messages": 24,
+      "observed": 8,
+      "probes": 16
+    }
+  },
+  "by_session_mode": {
+    "clean": {
+      "agreements": 72,
+      "messages": 48,
+      "observed": 48,
+      "probes": 72
+    },
+    "persistent": {
+      "agreements": 72,
+      "messages": 72,
+      "observed": 56,
+      "probes": 72
+    }
+  },
+  "by_variant": {
+    "exact_2broker": {
+      "agreements": 36,
+      "messages": 30,
+      "observed": 26,
+      "probes": 36
+    },
+    "multihop_3broker": {
+      "agreements": 36,
+      "messages": 30,
+      "observed": 26,
+      "probes": 36
+    },
+    "rewrite_2broker": {
+      "agreements": 36,
+      "messages": 30,
+      "observed": 26,
+      "probes": 36
+    },
+    "wildcard_2broker": {
+      "agreements": 36,
+      "messages": 30,
+      "observed": 26,
+      "probes": 36
+    }
+  },
+  "by_version": {
+    "311": {
+      "agreements": 72,
+      "messages": 60,
+      "observed": 52,
+      "probes": 72
+    },
+    "50": {
+      "agreements": 72,
+      "messages": 60,
+      "observed": 52,
+      "probes": 72
+    }
+  },
+  "evidence_sha256": "e691d68c8f7f8fdb81cf0b95a908f82f922bc1f20597b67ef2da09dbf3e2658a",
+  "mosquitto_version": "2.1.2",
+  "queued_message_provenance": {
+    "new_required": 8,
+    "old_forbidden": 8,
+    "old_required": 8
+  },
+  "status": "PASS",
+  "totals": {
+    "agreements": 144,
+    "campaigns": 16,
+    "clean_resume_empty": 8,
+    "messages": 120,
+    "observed": 104,
+    "persistent_resume_successes": 8,
+    "post_resubscription_controls": 32,
+    "preserved_downstream_processes": 20,
+    "probes": 144,
+    "reset_queue_empty": 16,
+    "session_present": 8,
+    "source_restarts": 16
+  },
+  "unique_publication_markers": 80,
+  "unique_session_ids": 32
+}

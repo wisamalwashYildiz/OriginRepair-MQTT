@@ -1,0 +1,43 @@
+{
+  "all_b4_independently_verified": true,
+  "all_constrained_unsat_relax_to_sat": true,
+  "all_expected_optima_match": true,
+  "all_greedy_not_better_than_exact": true,
+  "all_greedy_sound_when_sat": true,
+  "all_optimum_parity": true,
+  "all_proposed_independently_verified": true,
+  "all_status_parity": true,
+  "c3_passed": true,
+  "design_version": "c3-v1",
+  "family_summary": {
+    "constrained_unrepairable": {
+      "cases": 10,
+      "passed": 10
+    },
+    "cycle_stress": {
+      "cases": 10,
+      "passed": 10
+    },
+    "multiflow_collision": {
+      "cases": 10,
+      "passed": 10
+    },
+    "parallel_paths": {
+      "cases": 10,
+      "passed": 10
+    },
+    "rewrite_multiflow": {
+      "cases": 10,
+      "passed": 10
+    },
+    "wildcard_multiflow": {
+      "cases": 10,
+      "passed": 10
+    }
+  },
+  "max_b4_candidates": 5,
+  "max_total_baseline_paths": 4,
+  "passed_cases": 60,
+  "stage": "c3_solver_correctness",
+  "total_cases": 60
+}

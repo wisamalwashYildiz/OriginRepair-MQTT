@@ -1,0 +1,132 @@
+{
+  "allowed_site_ids": null,
+  "candidate_count": 1,
+  "candidate_ids": [
+    "deny__B0_publisher_acl__B0__cycle_bad_43__publish__plant_cycle4_pressure"
+  ],
+  "edit_count": 1,
+  "encoding_hard_constraints": 2,
+  "encoding_variables": 1,
+  "engine": "Z3",
+  "generated_candidate_count": 2,
+  "independent_verification": true,
+  "initial_rss_mb": 30.73828125,
+  "locality_score": 0,
+  "mode": "pruned",
+  "path_counts": {
+    "forbidden:cycle_bad_43|cycle_sub_43|plant/cycle4/pressure": 1,
+    "required:cycle_good_43|cycle_sub_43|plant/cycle4/pressure": 1
+  },
+  "peak_rss_delta_mb": 20.296875,
+  "peak_rss_mb": 51.03515625,
+  "pruned_candidate_count": 1,
+  "rss_samples": 3,
+  "runtime_ms": 5.645900000217807,
+  "scenario_hash": "a3bf7f15a48386c649f261467ab9ecb56e305dcf1427838ad92120a08718f137",
+  "selected": [
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__cycle_bad_43__publish__plant_cycle4_pressure",
+      "operation": "publish",
+      "principal": "cycle_bad_43",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/cycle4/pressure"
+    }
+  ],
+  "status": "sat",
+  "verification": {
+    "forbidden": [
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "plant/cycle4/pressure",
+          "origin": "cycle_bad_43",
+          "subscriber": "cycle_sub_43"
+        },
+        "path": []
+      }
+    ],
+    "forbidden_violations": 0,
+    "required": [
+      {
+        "delivered": true,
+        "final_topic": "plant/cycle4/pressure",
+        "flow": {
+          "logical_topic_class": "plant/cycle4/pressure",
+          "origin": "cycle_good_43",
+          "subscriber": "cycle_sub_43"
+        },
+        "path": [
+          {
+            "bridge_id": null,
+            "broker": "B0",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "publish",
+            "rule_id": "a_good",
+            "topic": "plant/cycle4/pressure",
+            "visible_principal": "cycle_good_43"
+          },
+          {
+            "bridge_id": "cy_43_01",
+            "broker": "B0",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a_cr_0",
+            "topic": "plant/cycle4/pressure",
+            "visible_principal": "cybridge_43_01"
+          },
+          {
+            "bridge_id": "cy_43_01",
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a_cw_0",
+            "topic": "plant/cycle4/pressure",
+            "visible_principal": "cybridge_43_01"
+          },
+          {
+            "bridge_id": "cy_43_12",
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a_cr_2",
+            "topic": "plant/cycle4/pressure",
+            "visible_principal": "cybridge_43_12"
+          },
+          {
+            "bridge_id": "cy_43_12",
+            "broker": "B2",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a_cw_2",
+            "topic": "plant/cycle4/pressure",
+            "visible_principal": "cybridge_43_12"
+          },
+          {
+            "bridge_id": null,
+            "broker": "B2",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "deliver",
+            "rule_id": "a_sub",
+            "topic": "plant/cycle4/pressure",
+            "visible_principal": "cycle_sub_43"
+          }
+        ]
+      }
+    ],
+    "required_violations": 0,
+    "scenario_hash": "5108a2c62f075dd7670524896fc2e35f8251d74451b7b42b0f09ddb0253a2844",
+    "specification_holds": true
+  },
+  "weighted_cost": 1,
+  "z3_constraints": 2,
+  "z3_variables": 1
+}

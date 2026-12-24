@@ -1,0 +1,1022 @@
+{
+  "allowed_site_ids": null,
+  "candidates": [
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b000__publish__scale_real_n8_collision_42_required_0",
+      "operation": "publish",
+      "principal": "b000",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/real_n8_collision_42/required/0"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b001__publish__scale_real_n8_collision_42_required_1",
+      "operation": "publish",
+      "principal": "b001",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/real_n8_collision_42/required/1"
+    }
+  ],
+  "edit_count": 2,
+  "generated_candidate_count": 16,
+  "locality_score": 0,
+  "mode": "pruned",
+  "path_counts": {
+    "forbidden:b000|s0|scale/real_n8_collision_42/required/0": 1,
+    "forbidden:b000|s1|scale/real_n8_collision_42/required/0": 1,
+    "forbidden:b001|s0|scale/real_n8_collision_42/required/1": 1,
+    "forbidden:b001|s1|scale/real_n8_collision_42/required/1": 1,
+    "required:g000|s0|scale/real_n8_collision_42/required/0": 1,
+    "required:g000|s1|scale/real_n8_collision_42/required/0": 1,
+    "required:g001|s0|scale/real_n8_collision_42/required/1": 1,
+    "required:g001|s1|scale/real_n8_collision_42/required/1": 1
+  },
+  "pruned_candidate_count": 14,
+  "pruned_candidates": [
+    {
+      "candidate": {
+        "broker": "B01",
+        "cost": 2,
+        "id": "deny__B01_bridge_acl__B01__bridge000__publish__scale_real_n8_collision_42_required_0",
+        "operation": "publish",
+        "principal": "bridge000",
+        "site_id": "B01.bridge_acl",
+        "topic_filter": "scale/real_n8_collision_42/required/0"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "g000|s0|scale/real_n8_collision_42/required/0",
+        "g000|s1|scale/real_n8_collision_42/required/0"
+      ]
+    },
+    {
+      "candidate": {
+        "broker": "B01",
+        "cost": 2,
+        "id": "deny__B01_bridge_acl__B01__bridge000__publish__scale_real_n8_collision_42_required_1",
+        "operation": "publish",
+        "principal": "bridge000",
+        "site_id": "B01.bridge_acl",
+        "topic_filter": "scale/real_n8_collision_42/required/1"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "g001|s0|scale/real_n8_collision_42/required/1",
+        "g001|s1|scale/real_n8_collision_42/required/1"
+      ]
+    },
+    {
+      "candidate": {
+        "broker": "B02",
+        "cost": 2,
+        "id": "deny__B02_bridge_acl__B02__bridge001__publish__scale_real_n8_collision_42_required_0",
+        "operation": "publish",
+        "principal": "bridge001",
+        "site_id": "B02.bridge_acl",
+        "topic_filter": "scale/real_n8_collision_42/required/0"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "g000|s0|scale/real_n8_collision_42/required/0",
+        "g000|s1|scale/real_n8_collision_42/required/0"
+      ]
+    },
+    {
+      "candidate": {
+        "broker": "B02",
+        "cost": 2,
+        "id": "deny__B02_bridge_acl__B02__bridge001__publish__scale_real_n8_collision_42_required_1",
+        "operation": "publish",
+        "principal": "bridge001",
+        "site_id": "B02.bridge_acl",
+        "topic_filter": "scale/real_n8_collision_42/required/1"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "g001|s0|scale/real_n8_collision_42/required/1",
+        "g001|s1|scale/real_n8_collision_42/required/1"
+      ]
+    },
+    {
+      "candidate": {
+        "broker": "B03",
+        "cost": 4,
+        "id": "deny__B03_bridge_acl__B03__bridge002__publish__scale_real_n8_collision_42_required_0",
+        "operation": "publish",
+        "principal": "bridge002",
+        "site_id": "B03.bridge_acl",
+        "topic_filter": "scale/real_n8_collision_42/required/0"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "g000|s0|scale/real_n8_collision_42/required/0",
+        "g000|s1|scale/real_n8_collision_42/required/0"
+      ]
+    },
+    {
+      "candidate": {
+        "broker": "B03",
+        "cost": 4,
+        "id": "deny__B03_bridge_acl__B03__bridge002__publish__scale_real_n8_collision_42_required_1",
+        "operation": "publish",
+        "principal": "bridge002",
+        "site_id": "B03.bridge_acl",
+        "topic_filter": "scale/real_n8_collision_42/required/1"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "g001|s0|scale/real_n8_collision_42/required/1",
+        "g001|s1|scale/real_n8_collision_42/required/1"
+      ]
+    },
+    {
+      "candidate": {
+        "broker": "B04",
+        "cost": 3,
+        "id": "deny__B04_bridge_acl__B04__bridge003__publish__scale_real_n8_collision_42_required_0",
+        "operation": "publish",
+        "principal": "bridge003",
+        "site_id": "B04.bridge_acl",
+        "topic_filter": "scale/real_n8_collision_42/required/0"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "g000|s0|scale/real_n8_collision_42/required/0",
+        "g000|s1|scale/real_n8_collision_42/required/0"
+      ]
+    },
+    {
+      "candidate": {
+        "broker": "B04",
+        "cost": 3,
+        "id": "deny__B04_bridge_acl__B04__bridge003__publish__scale_real_n8_collision_42_required_1",
+        "operation": "publish",
+        "principal": "bridge003",
+        "site_id": "B04.bridge_acl",
+        "topic_filter": "scale/real_n8_collision_42/required/1"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "g001|s0|scale/real_n8_collision_42/required/1",
+        "g001|s1|scale/real_n8_collision_42/required/1"
+      ]
+    },
+    {
+      "candidate": {
+        "broker": "B05",
+        "cost": 3,
+        "id": "deny__B05_bridge_acl__B05__bridge004__publish__scale_real_n8_collision_42_required_0",
+        "operation": "publish",
+        "principal": "bridge004",
+        "site_id": "B05.bridge_acl",
+        "topic_filter": "scale/real_n8_collision_42/required/0"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "g000|s0|scale/real_n8_collision_42/required/0",
+        "g000|s1|scale/real_n8_collision_42/required/0"
+      ]
+    },
+    {
+      "candidate": {
+        "broker": "B05",
+        "cost": 3,
+        "id": "deny__B05_bridge_acl__B05__bridge004__publish__scale_real_n8_collision_42_required_1",
+        "operation": "publish",
+        "principal": "bridge004",
+        "site_id": "B05.bridge_acl",
+        "topic_filter": "scale/real_n8_collision_42/required/1"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "g001|s0|scale/real_n8_collision_42/required/1",
+        "g001|s1|scale/real_n8_collision_42/required/1"
+      ]
+    },
+    {
+      "candidate": {
+        "broker": "B06",
+        "cost": 3,
+        "id": "deny__B06_bridge_acl__B06__bridge005__publish__scale_real_n8_collision_42_required_0",
+        "operation": "publish",
+        "principal": "bridge005",
+        "site_id": "B06.bridge_acl",
+        "topic_filter": "scale/real_n8_collision_42/required/0"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "g000|s0|scale/real_n8_collision_42/required/0",
+        "g000|s1|scale/real_n8_collision_42/required/0"
+      ]
+    },
+    {
+      "candidate": {
+        "broker": "B06",
+        "cost": 3,
+        "id": "deny__B06_bridge_acl__B06__bridge005__publish__scale_real_n8_collision_42_required_1",
+        "operation": "publish",
+        "principal": "bridge005",
+        "site_id": "B06.bridge_acl",
+        "topic_filter": "scale/real_n8_collision_42/required/1"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "g001|s0|scale/real_n8_collision_42/required/1",
+        "g001|s1|scale/real_n8_collision_42/required/1"
+      ]
+    },
+    {
+      "candidate": {
+        "broker": "B07",
+        "cost": 2,
+        "id": "deny__B07_bridge_acl__B07__bridge006__publish__scale_real_n8_collision_42_required_0",
+        "operation": "publish",
+        "principal": "bridge006",
+        "site_id": "B07.bridge_acl",
+        "topic_filter": "scale/real_n8_collision_42/required/0"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "g000|s0|scale/real_n8_collision_42/required/0",
+        "g000|s1|scale/real_n8_collision_42/required/0"
+      ]
+    },
+    {
+      "candidate": {
+        "broker": "B07",
+        "cost": 2,
+        "id": "deny__B07_bridge_acl__B07__bridge006__publish__scale_real_n8_collision_42_required_1",
+        "operation": "publish",
+        "principal": "bridge006",
+        "site_id": "B07.bridge_acl",
+        "topic_filter": "scale/real_n8_collision_42/required/1"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "g001|s0|scale/real_n8_collision_42/required/1",
+        "g001|s1|scale/real_n8_collision_42/required/1"
+      ]
+    }
+  ],
+  "selected": [
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b000__publish__scale_real_n8_collision_42_required_0",
+      "operation": "publish",
+      "principal": "b000",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/real_n8_collision_42/required/0"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b001__publish__scale_real_n8_collision_42_required_1",
+      "operation": "publish",
+      "principal": "b001",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/real_n8_collision_42/required/1"
+    }
+  ],
+  "status": "sat",
+  "verification": {
+    "forbidden": [
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "scale/real_n8_collision_42/required/0",
+          "origin": "b000",
+          "subscriber": "s0"
+        },
+        "path": []
+      },
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "scale/real_n8_collision_42/required/0",
+          "origin": "b000",
+          "subscriber": "s1"
+        },
+        "path": []
+      },
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "scale/real_n8_collision_42/required/1",
+          "origin": "b001",
+          "subscriber": "s0"
+        },
+        "path": []
+      },
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "scale/real_n8_collision_42/required/1",
+          "origin": "b001",
+          "subscriber": "s1"
+        },
+        "path": []
+      }
+    ],
+    "forbidden_violations": 0,
+    "required": [
+      {
+        "delivered": true,
+        "final_topic": "scale/real_n8_collision_42/required/0",
+        "flow": {
+          "logical_topic_class": "scale/real_n8_collision_42/required/0",
+          "origin": "g000",
+          "subscriber": "s0"
+        },
+        "path": [
+          {
+            "bridge_id": null,
+            "broker": "B00",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "publish",
+            "rule_id": "a00016",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "g000"
+          },
+          {
+            "bridge_id": "br000",
+            "broker": "B00",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00000",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge000"
+          },
+          {
+            "bridge_id": "br000",
+            "broker": "B01",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00001",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge000"
+          },
+          {
+            "bridge_id": "br001",
+            "broker": "B01",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00002",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge001"
+          },
+          {
+            "bridge_id": "br001",
+            "broker": "B02",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00003",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge001"
+          },
+          {
+            "bridge_id": "br002",
+            "broker": "B02",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00004",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge002"
+          },
+          {
+            "bridge_id": "br002",
+            "broker": "B03",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00005",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge002"
+          },
+          {
+            "bridge_id": "br003",
+            "broker": "B03",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00006",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge003"
+          },
+          {
+            "bridge_id": "br003",
+            "broker": "B04",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00007",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge003"
+          },
+          {
+            "bridge_id": "br004",
+            "broker": "B04",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00008",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge004"
+          },
+          {
+            "bridge_id": "br004",
+            "broker": "B05",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00009",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge004"
+          },
+          {
+            "bridge_id": "br005",
+            "broker": "B05",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00010",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge005"
+          },
+          {
+            "bridge_id": "br005",
+            "broker": "B06",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00011",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge005"
+          },
+          {
+            "bridge_id": "br006",
+            "broker": "B06",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00012",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge006"
+          },
+          {
+            "bridge_id": "br006",
+            "broker": "B07",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00013",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge006"
+          },
+          {
+            "bridge_id": null,
+            "broker": "B07",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "deliver",
+            "rule_id": "a00014",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "s0"
+          }
+        ]
+      },
+      {
+        "delivered": true,
+        "final_topic": "scale/real_n8_collision_42/required/0",
+        "flow": {
+          "logical_topic_class": "scale/real_n8_collision_42/required/0",
+          "origin": "g000",
+          "subscriber": "s1"
+        },
+        "path": [
+          {
+            "bridge_id": null,
+            "broker": "B00",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "publish",
+            "rule_id": "a00016",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "g000"
+          },
+          {
+            "bridge_id": "br000",
+            "broker": "B00",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00000",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge000"
+          },
+          {
+            "bridge_id": "br000",
+            "broker": "B01",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00001",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge000"
+          },
+          {
+            "bridge_id": "br001",
+            "broker": "B01",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00002",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge001"
+          },
+          {
+            "bridge_id": "br001",
+            "broker": "B02",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00003",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge001"
+          },
+          {
+            "bridge_id": "br002",
+            "broker": "B02",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00004",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge002"
+          },
+          {
+            "bridge_id": "br002",
+            "broker": "B03",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00005",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge002"
+          },
+          {
+            "bridge_id": "br003",
+            "broker": "B03",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00006",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge003"
+          },
+          {
+            "bridge_id": "br003",
+            "broker": "B04",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00007",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge003"
+          },
+          {
+            "bridge_id": "br004",
+            "broker": "B04",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00008",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge004"
+          },
+          {
+            "bridge_id": "br004",
+            "broker": "B05",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00009",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge004"
+          },
+          {
+            "bridge_id": "br005",
+            "broker": "B05",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00010",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge005"
+          },
+          {
+            "bridge_id": "br005",
+            "broker": "B06",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00011",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge005"
+          },
+          {
+            "bridge_id": "br006",
+            "broker": "B06",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00012",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge006"
+          },
+          {
+            "bridge_id": "br006",
+            "broker": "B07",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00013",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "bridge006"
+          },
+          {
+            "bridge_id": null,
+            "broker": "B07",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "deliver",
+            "rule_id": "a00015",
+            "topic": "scale/real_n8_collision_42/required/0",
+            "visible_principal": "s1"
+          }
+        ]
+      },
+      {
+        "delivered": true,
+        "final_topic": "scale/real_n8_collision_42/required/1",
+        "flow": {
+          "logical_topic_class": "scale/real_n8_collision_42/required/1",
+          "origin": "g001",
+          "subscriber": "s0"
+        },
+        "path": [
+          {
+            "bridge_id": null,
+            "broker": "B00",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "publish",
+            "rule_id": "a00018",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "g001"
+          },
+          {
+            "bridge_id": "br000",
+            "broker": "B00",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00000",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge000"
+          },
+          {
+            "bridge_id": "br000",
+            "broker": "B01",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00001",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge000"
+          },
+          {
+            "bridge_id": "br001",
+            "broker": "B01",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00002",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge001"
+          },
+          {
+            "bridge_id": "br001",
+            "broker": "B02",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00003",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge001"
+          },
+          {
+            "bridge_id": "br002",
+            "broker": "B02",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00004",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge002"
+          },
+          {
+            "bridge_id": "br002",
+            "broker": "B03",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00005",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge002"
+          },
+          {
+            "bridge_id": "br003",
+            "broker": "B03",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00006",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge003"
+          },
+          {
+            "bridge_id": "br003",
+            "broker": "B04",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00007",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge003"
+          },
+          {
+            "bridge_id": "br004",
+            "broker": "B04",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00008",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge004"
+          },
+          {
+            "bridge_id": "br004",
+            "broker": "B05",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00009",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge004"
+          },
+          {
+            "bridge_id": "br005",
+            "broker": "B05",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00010",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge005"
+          },
+          {
+            "bridge_id": "br005",
+            "broker": "B06",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00011",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge005"
+          },
+          {
+            "bridge_id": "br006",
+            "broker": "B06",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00012",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge006"
+          },
+          {
+            "bridge_id": "br006",
+            "broker": "B07",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00013",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge006"
+          },
+          {
+            "bridge_id": null,
+            "broker": "B07",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "deliver",
+            "rule_id": "a00014",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "s0"
+          }
+        ]
+      },
+      {
+        "delivered": true,
+        "final_topic": "scale/real_n8_collision_42/required/1",
+        "flow": {
+          "logical_topic_class": "scale/real_n8_collision_42/required/1",
+          "origin": "g001",
+          "subscriber": "s1"
+        },
+        "path": [
+          {
+            "bridge_id": null,
+            "broker": "B00",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "publish",
+            "rule_id": "a00018",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "g001"
+          },
+          {
+            "bridge_id": "br000",
+            "broker": "B00",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00000",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge000"
+          },
+          {
+            "bridge_id": "br000",
+            "broker": "B01",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00001",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge000"
+          },
+          {
+            "bridge_id": "br001",
+            "broker": "B01",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00002",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge001"
+          },
+          {
+            "bridge_id": "br001",
+            "broker": "B02",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00003",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge001"
+          },
+          {
+            "bridge_id": "br002",
+            "broker": "B02",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00004",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge002"
+          },
+          {
+            "bridge_id": "br002",
+            "broker": "B03",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00005",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge002"
+          },
+          {
+            "bridge_id": "br003",
+            "broker": "B03",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00006",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge003"
+          },
+          {
+            "bridge_id": "br003",
+            "broker": "B04",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00007",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge003"
+          },
+          {
+            "bridge_id": "br004",
+            "broker": "B04",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00008",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge004"
+          },
+          {
+            "bridge_id": "br004",
+            "broker": "B05",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00009",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge004"
+          },
+          {
+            "bridge_id": "br005",
+            "broker": "B05",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00010",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge005"
+          },
+          {
+            "bridge_id": "br005",
+            "broker": "B06",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00011",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge005"
+          },
+          {
+            "bridge_id": "br006",
+            "broker": "B06",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a00012",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge006"
+          },
+          {
+            "bridge_id": "br006",
+            "broker": "B07",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a00013",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "bridge006"
+          },
+          {
+            "bridge_id": null,
+            "broker": "B07",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "deliver",
+            "rule_id": "a00015",
+            "topic": "scale/real_n8_collision_42/required/1",
+            "visible_principal": "s1"
+          }
+        ]
+      }
+    ],
+    "required_violations": 0,
+    "scenario_hash": "978d8924cfac57d5d23adfd7ef8e6ea24052882dbe2d239488a675aded89cb79",
+    "specification_holds": true
+  },
+  "weighted_cost": 2,
+  "z3_constraints": 8,
+  "z3_variables": 2
+}

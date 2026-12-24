@@ -1,0 +1,221 @@
+{
+  "deployment": "multihop_3broker_v311_q2_comp_loss_before",
+  "mode": "q2_comp_loss",
+  "phase": "before",
+  "probes": [
+    {
+      "label": "required_retry",
+      "marker": "R1C4B|910e904531914dd6b4c8103155a8e66e",
+      "messages": [
+        {
+          "dup": false,
+          "elapsed_ms": 31.0,
+          "qos": 2,
+          "retain": false,
+          "topic": "plant/r1c4a3/vibration"
+        }
+      ],
+      "observed": true,
+      "oracle": {
+        "delivery_max": 1,
+        "delivery_min": 1,
+        "reconnects": 1,
+        "states": [
+          "PUBLISH",
+          "PUBREC",
+          "PUBREL",
+          "WAIT_PUBCOMP",
+          "COMP_DISCARDED",
+          "RESUME",
+          "REPEAT_PUBREL",
+          "PUBCOMP",
+          "DONE"
+        ],
+        "terminal_rejection": false
+      },
+      "origin": "good_r1c4a3",
+      "passed": true,
+      "predicted": true,
+      "suback": [
+        2
+      ],
+      "subscriber": "sub_r1c4a3",
+      "trace": [
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "0000",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 0
+        },
+        {
+          "event": "PUBLISH",
+          "wire_hex": "34400016706c616e742f7231633461332f766962726174696f6e002552314334427c3931306539303435333139313464643662346338313033313535613865363665"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBREC",
+          "header": 80
+        },
+        {
+          "event": "PUBREL",
+          "wire_hex": "62020025"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBCOMP",
+          "header": 112
+        },
+        {
+          "event": "DISCARD_PUBCOMP"
+        },
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "0100",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 1
+        },
+        {
+          "event": "REPEAT_PUBREL",
+          "wire_hex": "62020025"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBCOMP",
+          "header": 112
+        },
+        {
+          "event": "TERMINAL",
+          "negative_pubrec": false,
+          "reason": 0
+        },
+        {
+          "event": "DISCONNECT",
+          "wire_hex": "e000"
+        }
+      ]
+    },
+    {
+      "label": "forbidden_retry",
+      "marker": "R1C4B|407b4d82caf84b62818c3659da756b7e",
+      "messages": [
+        {
+          "dup": false,
+          "elapsed_ms": 16.0,
+          "qos": 2,
+          "retain": false,
+          "topic": "plant/r1c4a3/vibration"
+        }
+      ],
+      "observed": true,
+      "oracle": {
+        "delivery_max": 1,
+        "delivery_min": 1,
+        "reconnects": 1,
+        "states": [
+          "PUBLISH",
+          "PUBREC",
+          "PUBREL",
+          "WAIT_PUBCOMP",
+          "COMP_DISCARDED",
+          "RESUME",
+          "REPEAT_PUBREL",
+          "PUBCOMP",
+          "DONE"
+        ],
+        "terminal_rejection": false
+      },
+      "origin": "bad_r1c4a3",
+      "passed": true,
+      "predicted": true,
+      "suback": [
+        2
+      ],
+      "subscriber": "sub_r1c4a3",
+      "trace": [
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "0000",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 0
+        },
+        {
+          "event": "PUBLISH",
+          "wire_hex": "34400016706c616e742f7231633461332f766962726174696f6e002552314334427c3430376234643832636166383462363238313863333635396461373536623765"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBREC",
+          "header": 80
+        },
+        {
+          "event": "PUBREL",
+          "wire_hex": "62020025"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBCOMP",
+          "header": 112
+        },
+        {
+          "event": "DISCARD_PUBCOMP"
+        },
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "0100",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 1
+        },
+        {
+          "event": "REPEAT_PUBREL",
+          "wire_hex": "62020025"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBCOMP",
+          "header": 112
+        },
+        {
+          "event": "TERMINAL",
+          "negative_pubrec": false,
+          "reason": 0
+        },
+        {
+          "event": "DISCONNECT",
+          "wire_hex": "e000"
+        }
+      ]
+    }
+  ],
+  "qos": 2,
+  "scenario_hash": "837624a7cd5d3b1ad7444cdb9448bf4be975dbfda97cbaa7b1d752f151fc1c76",
+  "variant": "multihop_3broker",
+  "version": "311"
+}

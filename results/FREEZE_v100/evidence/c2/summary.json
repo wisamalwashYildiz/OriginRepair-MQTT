@@ -1,0 +1,18 @@
+{
+  "all_b4_optimum_parity": true,
+  "all_exhaustive_optimum_parity": true,
+  "all_proposed_independently_verified": true,
+  "b2_definition": "terminal local-observation abstraction with original publisher erased; conceptual ablation",
+  "c2_passed": true,
+  "collision_cases": 40,
+  "collision_cases_passed": 40,
+  "control_cases_passed": 10,
+  "design_version": "c2-v1",
+  "minimum_advantage_cases_required": 30,
+  "origin_aware_advantage_cases": 40,
+  "separable_controls": 10,
+  "stage": "c2_hypothesis_pilot",
+  "total_cases": 50,
+  "total_generated_candidates_collision": 80,
+  "total_pruned_candidates_collision": 40
+}

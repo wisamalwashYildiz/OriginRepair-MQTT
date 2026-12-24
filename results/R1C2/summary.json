@@ -1,0 +1,12 @@
+{
+  "evaluations": 960,
+  "passed": 960,
+  "phases": {
+    "before": 160,
+    "refreshed": 160,
+    "repaired": 160,
+    "shared_allow": 160,
+    "shared_deny": 160,
+    "stale": 160
+  }
+}

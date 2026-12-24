@@ -1,0 +1,1156 @@
+{
+  "candidate_count": 3271,
+  "completed_utc": "2026-09-21T12:16:35.361527+00:00",
+  "design_version": "c5c-v1.1-rss-self",
+  "edit_count": 125,
+  "forbidden_violations": 0,
+  "generated_candidate_count": 3271,
+  "independent_verification": true,
+  "initial_rss_mb": 32.58203125,
+  "locality_score": 0,
+  "method": "Proposed",
+  "mode": "pruned",
+  "path_count_entries": 250,
+  "path_count_max": 32,
+  "path_count_total": 8000,
+  "peak_rss_delta_mb": 206.87890625,
+  "peak_rss_mb": 239.4609375,
+  "pruned_candidate_count": 0,
+  "required_violations": 0,
+  "rss_measurement": "self-process RSS sampled inside the solver worker",
+  "rss_sample_count": 193,
+  "scenario_hash": "da1b1e55b302dd1186b3d5d299cd0eaa527219bcb4fad9512e76df50502915cb",
+  "selected": [
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0000__publish__plant_s18_untrusted_z20_c000_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0000",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s18/untrusted/z20/c000/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0001__publish__plant_s17_untrusted_z03_c001_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0001",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s17/untrusted/z03/c001/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0002__publish__plant_s12_untrusted_z05_c002_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0002",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s12/untrusted/z05/c002/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0003__publish__plant_s07_untrusted_z07_c003_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0003",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s07/untrusted/z07/c003/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0004__publish__plant_s01_untrusted_z08_c004_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0004",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s01/untrusted/z08/c004/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0005__publish__plant_s07_untrusted_z21_c005_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0005",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s07/untrusted/z21/c005/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0006__publish__plant_s11_trusted_z09_c121_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0006",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s11/trusted/z09/c121/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0007__publish__plant_s00_untrusted_z05_c007_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0007",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s00/untrusted/z05/c007/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0008__publish__plant_s06_untrusted_z18_c008_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0008",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s06/untrusted/z18/c008/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0009__publish__plant_s17_untrusted_z13_c009_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0009",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s17/untrusted/z13/c009/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0010__publish__plant_s05_untrusted_z08_c010_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0010",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s05/untrusted/z08/c010/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0011__publish__plant_s08_trusted_z20_c077_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0011",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s08/trusted/z20/c077/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0012__publish__plant_s19_untrusted_z13_c012_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0012",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s19/untrusted/z13/c012/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0013__publish__plant_s04_untrusted_z05_c013_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0013",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s04/untrusted/z05/c013/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0014__publish__plant_s09_untrusted_z17_c014_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0014",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s09/untrusted/z17/c014/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0015__publish__plant_s03_untrusted_z18_c015_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0015",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s03/untrusted/z18/c015/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0016__publish__plant_s10_trusted_z14_c089_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0016",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s10/trusted/z14/c089/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0017__publish__plant_s04_trusted_z05_c059_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0017",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s04/trusted/z05/c059/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0018__publish__plant_s07_trusted_z22_c084_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0018",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s07/trusted/z22/c084/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0019__publish__plant_s07_untrusted_z04_c019_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0019",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s07/untrusted/z04/c019/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0020__publish__plant_s09_untrusted_z13_c020_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0020",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s09/untrusted/z13/c020/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0021__publish__plant_s16_untrusted_z04_c021_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0021",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s16/untrusted/z04/c021/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0022__publish__plant_s03_untrusted_z21_c022_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0022",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s03/untrusted/z21/c022/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0023__publish__plant_s19_untrusted_z21_c023_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0023",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s19/untrusted/z21/c023/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0024__publish__plant_s09_trusted_z21_c031_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0024",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s09/trusted/z21/c031/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0025__publish__plant_s03_untrusted_z19_c025_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0025",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s03/untrusted/z19/c025/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0026__publish__plant_s14_untrusted_z14_c026_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0026",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s14/untrusted/z14/c026/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0027__publish__plant_s11_untrusted_z18_c027_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0027",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s11/untrusted/z18/c027/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0028__publish__plant_s14_untrusted_z05_c028_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0028",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s14/untrusted/z05/c028/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0029__publish__plant_s03_trusted_z06_c102_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0029",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s03/trusted/z06/c102/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0030__publish__plant_s17_untrusted_z22_c030_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0030",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s17/untrusted/z22/c030/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0031__publish__plant_s09_untrusted_z21_c031_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0031",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s09/untrusted/z21/c031/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0032__publish__plant_s09_untrusted_z05_c032_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0032",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s09/untrusted/z05/c032/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0033__publish__plant_s04_untrusted_z07_c033_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0033",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s04/untrusted/z07/c033/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0034__publish__plant_s11_untrusted_z21_c034_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0034",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s11/untrusted/z21/c034/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0035__publish__plant_s07_trusted_z06_c039_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0035",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s07/trusted/z06/c039/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0036__publish__plant_s06_untrusted_z07_c036_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0036",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s06/untrusted/z07/c036/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0037__publish__plant_s06_untrusted_z14_c037_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0037",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s06/untrusted/z14/c037/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0038__publish__plant_s01_untrusted_z16_c038_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0038",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s01/untrusted/z16/c038/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0039__publish__plant_s06_untrusted_z05_c039_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0039",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s06/untrusted/z05/c039/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0040__publish__plant_s06_untrusted_z12_c040_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0040",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s06/untrusted/z12/c040/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0041__publish__plant_s01_untrusted_z14_c041_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0041",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s01/untrusted/z14/c041/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0042__publish__plant_s12_untrusted_z09_c042_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0042",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s12/untrusted/z09/c042/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0043__publish__plant_s04_trusted_z13_c093_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0043",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s04/trusted/z13/c093/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0044__publish__plant_s09_untrusted_z20_c044_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0044",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s09/untrusted/z20/c044/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0045__publish__plant_s17_untrusted_z12_c045_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0045",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s17/untrusted/z12/c045/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0046__publish__plant_s06_untrusted_z08_c046_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0046",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s06/untrusted/z08/c046/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0047__publish__plant_s16_untrusted_z02_c047_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0047",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s16/untrusted/z02/c047/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0048__publish__plant_s10_trusted_z14_c089_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0048",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s10/trusted/z14/c089/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0049__publish__plant_s03_untrusted_z03_c049_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0049",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s03/untrusted/z03/c049/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0050__publish__plant_s01_untrusted_z08_c050_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0050",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s01/untrusted/z08/c050/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0051__publish__plant_s12_trusted_z02_c064_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0051",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s12/trusted/z02/c064/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0052__publish__plant_s15_untrusted_z13_c052_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0052",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s15/untrusted/z13/c052/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0053__publish__plant_s02_trusted_z06_c066_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0053",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s02/trusted/z06/c066/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0054__publish__plant_s00_untrusted_z12_c054_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0054",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s00/untrusted/z12/c054/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0055__publish__plant_s07_trusted_z18_c044_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0055",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s07/trusted/z18/c044/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0056__publish__plant_s17_untrusted_z20_c056_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0056",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s17/untrusted/z20/c056/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0057__publish__plant_s01_untrusted_z11_c057_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0057",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s01/untrusted/z11/c057/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0058__publish__plant_s00_untrusted_z17_c058_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0058",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s00/untrusted/z17/c058/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0059__publish__plant_s08_untrusted_z09_c059_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0059",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s08/untrusted/z09/c059/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0060__publish__plant_s12_trusted_z03_c028_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0060",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s12/trusted/z03/c028/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0061__publish__plant_s12_untrusted_z04_c061_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0061",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s12/untrusted/z04/c061/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0062__publish__plant_s10_untrusted_z09_c062_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0062",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s10/untrusted/z09/c062/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0063__publish__plant_s18_untrusted_z01_c063_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0063",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s18/untrusted/z01/c063/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0064__publish__plant_s07_untrusted_z20_c064_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0064",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s07/untrusted/z20/c064/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0065__publish__plant_s00_untrusted_z20_c065_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0065",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s00/untrusted/z20/c065/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0066__publish__plant_s11_untrusted_z15_c066_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0066",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s11/untrusted/z15/c066/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0067__publish__plant_s18_untrusted_z06_c067_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0067",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s18/untrusted/z06/c067/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0068__publish__plant_s03_untrusted_z21_c068_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0068",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s03/untrusted/z21/c068/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0069__publish__plant_s12_untrusted_z14_c069_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0069",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s12/untrusted/z14/c069/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0070__publish__plant_s17_untrusted_z03_c070_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0070",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s17/untrusted/z03/c070/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0071__publish__plant_s12_trusted_z07_c045_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0071",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s12/trusted/z07/c045/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0072__publish__plant_s11_untrusted_z11_c072_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0072",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s11/untrusted/z11/c072/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0073__publish__plant_s01_untrusted_z08_c073_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0073",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s01/untrusted/z08/c073/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0074__publish__plant_s11_untrusted_z02_c074_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0074",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s11/untrusted/z02/c074/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0075__publish__plant_s02_untrusted_z23_c075_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0075",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s02/untrusted/z23/c075/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0076__publish__plant_s12_trusted_z13_c105_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0076",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s12/trusted/z13/c105/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0077__publish__plant_s05_trusted_z14_c047_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0077",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s05/trusted/z14/c047/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0078__publish__plant_s14_untrusted_z10_c078_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0078",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s14/untrusted/z10/c078/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0079__publish__plant_s03_untrusted_z06_c079_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0079",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s03/untrusted/z06/c079/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0080__publish__plant_s14_untrusted_z01_c080_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0080",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s14/untrusted/z01/c080/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0081__publish__plant_s01_untrusted_z18_c081_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0081",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s01/untrusted/z18/c081/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0082__publish__plant_s16_untrusted_z17_c082_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0082",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s16/untrusted/z17/c082/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0083__publish__plant_s04_untrusted_z12_c083_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0083",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s04/untrusted/z12/c083/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0084__publish__plant_s04_untrusted_z19_c084_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0084",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s04/untrusted/z19/c084/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0085__publish__plant_s18_untrusted_z17_c085_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0085",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s18/untrusted/z17/c085/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0086__publish__plant_s11_untrusted_z17_c086_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0086",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s11/untrusted/z17/c086/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0087__publish__plant_s14_untrusted_z04_c087_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0087",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s14/untrusted/z04/c087/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0088__publish__plant_s14_trusted_z10_c124_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0088",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s14/trusted/z10/c124/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0089__publish__plant_s12_untrusted_z16_c089_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0089",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s12/untrusted/z16/c089/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0090__publish__plant_s11_trusted_z13_c046_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0090",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s11/trusted/z13/c046/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0091__publish__plant_s11_untrusted_z06_c091_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0091",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s11/untrusted/z06/c091/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0092__publish__plant_s09_trusted_z04_c022_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0092",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s09/trusted/z04/c022/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0093__publish__plant_s07_untrusted_z16_c093_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0093",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s07/untrusted/z16/c093/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0094__publish__plant_s09_untrusted_z02_c094_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0094",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s09/untrusted/z02/c094/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0095__publish__plant_s05_trusted_z14_c047_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0095",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s05/trusted/z14/c047/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0096__publish__plant_s18_untrusted_z02_c096_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0096",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s18/untrusted/z02/c096/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0097__publish__plant_s12_untrusted_z03_c097_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0097",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s12/untrusted/z03/c097/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0098__publish__plant_s06_untrusted_z04_c098_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0098",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s06/untrusted/z04/c098/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0099__publish__plant_s14_trusted_z22_c083_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0099",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s14/trusted/z22/c083/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0100__publish__plant_s19_untrusted_z08_c100_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0100",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s19/untrusted/z08/c100/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0101__publish__plant_s18_trusted_z20_c023_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0101",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s18/trusted/z20/c023/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0102__publish__plant_s01_untrusted_z04_c102_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0102",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s01/untrusted/z04/c102/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0103__publish__plant_s18_untrusted_z05_c103_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0103",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s18/untrusted/z05/c103/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0104__publish__plant_s09_untrusted_z03_c104_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0104",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s09/untrusted/z03/c104/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0105__publish__plant_s00_untrusted_z01_c105_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0105",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s00/untrusted/z01/c105/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0106__publish__plant_s06_untrusted_z14_c106_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0106",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s06/untrusted/z14/c106/vibration"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0107__publish__plant_s12_untrusted_z04_c107_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0107",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s12/untrusted/z04/c107/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0108__publish__plant_s13_trusted_z14_c036_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0108",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s13/trusted/z14/c036/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0109__publish__plant_s18_trusted_z07_c054_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0109",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s18/trusted/z07/c054/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0110__publish__plant_s04_trusted_z15_c113_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0110",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s04/trusted/z15/c113/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0111__publish__plant_s04_trusted_z15_c113_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0111",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s04/trusted/z15/c113/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0112__publish__plant_s03_untrusted_z07_c112_rpm",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0112",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s03/untrusted/z07/c112/rpm"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0113__publish__plant_s11_trusted_z23_c008_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0113",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s11/trusted/z23/c008/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0114__publish__plant_s03_untrusted_z21_c114_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0114",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s03/untrusted/z21/c114/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0115__publish__plant_s08_trusted_z10_c115_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0115",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s08/trusted/z10/c115/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0116__publish__plant_s08_trusted_z20_c077_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0116",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s08/trusted/z20/c077/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0117__publish__plant_s06_trusted_z22_c002_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0117",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s06/trusted/z22/c002/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0118__publish__plant_s05_untrusted_z05_c118_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0118",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s05/untrusted/z05/c118/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0119__publish__plant_s09_untrusted_z16_c119_flow",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0119",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s09/untrusted/z16/c119/flow"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0120__publish__plant_s00_untrusted_z14_c120_temperature",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0120",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s00/untrusted/z14/c120/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0121__publish__plant_s14_untrusted_z12_c121_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0121",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s14/untrusted/z12/c121/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0122__publish__plant_s11_untrusted_z16_c122_humidity",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0122",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s11/untrusted/z16/c122/humidity"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0123__publish__plant_s10_untrusted_z22_c123_pressure",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0123",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s10/untrusted/z22/c123/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__b_s2_b16_p250_dense_hash_c25_weighted_44_0124__publish__plant_s18_untrusted_z14_c124_vibration",
+      "operation": "publish",
+      "principal": "b_s2_b16_p250_dense_hash_c25_weighted_44_0124",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/s18/untrusted/z14/c124/vibration"
+    }
+  ],
+  "solver_runtime_ms": 3499.8595999999793,
+  "stage": "c5c_scale_stress",
+  "status": "sat",
+  "weighted_cost": 125,
+  "z3_constraints": 4125,
+  "z3_variables": 3271
+}

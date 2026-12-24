@@ -1,0 +1,17 @@
+{
+  "agreements": 144,
+  "by_label": {
+    "forbidden_retry": 48,
+    "required_fresh": 48,
+    "required_retry": 48
+  },
+  "deployments": 48,
+  "interrupted_probes": 96,
+  "mosquitto_version": "2.1.2",
+  "negative_pubrec": 8,
+  "not_observed": 24,
+  "observed": 120,
+  "passed": 48,
+  "probes": 144,
+  "resumed_sessions": 92
+}

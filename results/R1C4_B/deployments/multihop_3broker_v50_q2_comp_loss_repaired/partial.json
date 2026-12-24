@@ -1,0 +1,173 @@
+{
+  "deployment": "multihop_3broker_v50_q2_comp_loss_repaired",
+  "mode": "q2_comp_loss",
+  "phase": "repaired",
+  "probes": [
+    {
+      "label": "required_retry",
+      "marker": "R1C4B|2e2ee2ea19f24a5ca52b5ff83176507b",
+      "messages": [
+        {
+          "dup": false,
+          "elapsed_ms": 16.0,
+          "qos": 2,
+          "retain": false,
+          "topic": "plant/r1c4a3/vibration"
+        }
+      ],
+      "observed": true,
+      "oracle": {
+        "delivery_max": 1,
+        "delivery_min": 1,
+        "reconnects": 1,
+        "states": [
+          "PUBLISH",
+          "PUBREC",
+          "PUBREL",
+          "WAIT_PUBCOMP",
+          "COMP_DISCARDED",
+          "RESUME",
+          "REPEAT_PUBREL",
+          "PUBCOMP",
+          "DONE"
+        ],
+        "terminal_rejection": false
+      },
+      "origin": "good_r1c4a3",
+      "passed": true,
+      "predicted": true,
+      "suback": [
+        2
+      ],
+      "subscriber": "sub_r1c4a3",
+      "trace": [
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "00000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 0
+        },
+        {
+          "event": "PUBLISH",
+          "wire_hex": "34410016706c616e742f7231633461332f766962726174696f6e00250052314334427c3265326565326561313966323461356361353262356666383331373635303762"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBREC",
+          "header": 80
+        },
+        {
+          "event": "PUBREL",
+          "wire_hex": "62020025"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBCOMP",
+          "header": 112
+        },
+        {
+          "event": "DISCARD_PUBCOMP"
+        },
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "01000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 1
+        },
+        {
+          "event": "REPEAT_PUBREL",
+          "wire_hex": "62020025"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBCOMP",
+          "header": 112
+        },
+        {
+          "event": "TERMINAL",
+          "negative_pubrec": false,
+          "reason": 0
+        },
+        {
+          "event": "DISCONNECT",
+          "wire_hex": "e000"
+        }
+      ]
+    },
+    {
+      "label": "forbidden_retry",
+      "marker": "R1C4B|0ca710040c85444096e4c7363890133a",
+      "messages": [],
+      "observed": false,
+      "oracle": {
+        "delivery_max": 0,
+        "delivery_min": 0,
+        "reconnects": 0,
+        "states": [
+          "PUBLISH",
+          "NEGATIVE_PUBREC",
+          "REJECTED"
+        ],
+        "terminal_rejection": true
+      },
+      "origin": "bad_r1c4a3",
+      "passed": true,
+      "predicted": false,
+      "suback": [
+        2
+      ],
+      "subscriber": "sub_r1c4a3",
+      "trace": [
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "00000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 0
+        },
+        {
+          "event": "PUBLISH",
+          "wire_hex": "34410016706c616e742f7231633461332f766962726174696f6e00250052314334427c3063613731303034306338353434343039366534633733363338393031333361"
+        },
+        {
+          "body_hex": "002587",
+          "event": "PUBREC",
+          "header": 80
+        },
+        {
+          "event": "TERMINAL",
+          "negative_pubrec": true,
+          "reason": 135
+        },
+        {
+          "event": "DISCONNECT",
+          "wire_hex": "e000"
+        }
+      ]
+    }
+  ],
+  "qos": 2,
+  "scenario_hash": "6e7f1785ca80cbab883bbd862016b0542fe3d49da791da312a4aa569a14b6ffe",
+  "variant": "multihop_3broker",
+  "version": "50"
+}

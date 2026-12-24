@@ -1,0 +1,28 @@
+{
+  "brokers": {
+    "B0": {
+      "acl": "results\\R1C4_D\\deployments\\multihop_3broker_v311_persistent\\initial\\B0\\acl.txt",
+      "config": "results\\R1C4_D\\deployments\\multihop_3broker_v311_persistent\\initial\\B0\\mosquitto.conf",
+      "log": "results\\R1C4_D\\deployments\\multihop_3broker_v311_persistent\\initial\\B0\\broker.log",
+      "password": "results\\R1C4_D\\deployments\\multihop_3broker_v311_persistent\\initial\\B0\\passwd.txt"
+    },
+    "B1": {
+      "acl": "results\\R1C4_D\\deployments\\multihop_3broker_v311_persistent\\initial\\B1\\acl.txt",
+      "config": "results\\R1C4_D\\deployments\\multihop_3broker_v311_persistent\\initial\\B1\\mosquitto.conf",
+      "log": "results\\R1C4_D\\deployments\\multihop_3broker_v311_persistent\\initial\\B1\\broker.log",
+      "password": "results\\R1C4_D\\deployments\\multihop_3broker_v311_persistent\\initial\\B1\\passwd.txt"
+    },
+    "B2": {
+      "acl": "results\\R1C4_D\\deployments\\multihop_3broker_v311_persistent\\initial\\B2\\acl.txt",
+      "config": "results\\R1C4_D\\deployments\\multihop_3broker_v311_persistent\\initial\\B2\\mosquitto.conf",
+      "log": "results\\R1C4_D\\deployments\\multihop_3broker_v311_persistent\\initial\\B2\\broker.log",
+      "password": "results\\R1C4_D\\deployments\\multihop_3broker_v311_persistent\\initial\\B2\\passwd.txt"
+    }
+  },
+  "mosquitto_version": "2.1.2",
+  "ports": {
+    "B0": 51283,
+    "B1": 51284,
+    "B2": 51285
+  }
+}

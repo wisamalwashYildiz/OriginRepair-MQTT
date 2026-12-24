@@ -1,0 +1,21 @@
+{
+  "certificate_agreements": 1656,
+  "counts": {
+    "joint_conflict_relaxed_sat": 10,
+    "joint_conflict_unsat": 10,
+    "mqtt_sat": 100,
+    "mqtt_unsat": 20,
+    "redundancy_controls": 30,
+    "site_outage_checks": 260,
+    "synthetic_sat": 699,
+    "synthetic_unsat": 837
+  },
+  "edit_subset_oracle_agreements": 1656,
+  "mqtt_configurations": 120,
+  "raw_witness_oracle_agreements": 1656,
+  "semantic_sat_verifications": 100,
+  "status": "PASS",
+  "synthetic_instances": 1536,
+  "z3_agreements": 120,
+  "z3_version": "4.15.3"
+}

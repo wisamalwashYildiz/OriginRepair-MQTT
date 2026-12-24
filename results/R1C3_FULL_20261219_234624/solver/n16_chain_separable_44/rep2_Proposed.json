@@ -1,0 +1,103 @@
+{
+  "candidate_count": 128,
+  "completed_utc": "2026-12-19T20:46:34.732837+00:00",
+  "design_version": "c5c-v1.1-rss-self",
+  "edit_count": 8,
+  "forbidden_violations": 0,
+  "generated_candidate_count": 128,
+  "independent_verification": true,
+  "initial_rss_mb": 32.3125,
+  "locality_score": 0,
+  "method": "Proposed",
+  "mode": "pruned",
+  "path_count_entries": 32,
+  "path_count_max": 1,
+  "path_count_total": 32,
+  "peak_rss_delta_mb": 22.22265625,
+  "peak_rss_mb": 54.53515625,
+  "pruned_candidate_count": 0,
+  "required_violations": 0,
+  "rss_measurement": "self-process RSS sampled inside the solver worker",
+  "rss_sample_count": 5,
+  "scenario_hash": "3c1b8e0afc96d860164e32e03ab5d122b72cfaad3da42cac50680ae4be267d91",
+  "selected": [
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b000__publish__scale_n16_chain_separable_44_forbidden_0",
+      "operation": "publish",
+      "principal": "b000",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_separable_44/forbidden/0"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b001__publish__scale_n16_chain_separable_44_forbidden_1",
+      "operation": "publish",
+      "principal": "b001",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_separable_44/forbidden/1"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b002__publish__scale_n16_chain_separable_44_forbidden_2",
+      "operation": "publish",
+      "principal": "b002",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_separable_44/forbidden/2"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b003__publish__scale_n16_chain_separable_44_forbidden_3",
+      "operation": "publish",
+      "principal": "b003",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_separable_44/forbidden/3"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b004__publish__scale_n16_chain_separable_44_forbidden_4",
+      "operation": "publish",
+      "principal": "b004",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_separable_44/forbidden/4"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b005__publish__scale_n16_chain_separable_44_forbidden_5",
+      "operation": "publish",
+      "principal": "b005",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_separable_44/forbidden/5"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b006__publish__scale_n16_chain_separable_44_forbidden_6",
+      "operation": "publish",
+      "principal": "b006",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_separable_44/forbidden/6"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b007__publish__scale_n16_chain_separable_44_forbidden_7",
+      "operation": "publish",
+      "principal": "b007",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_separable_44/forbidden/7"
+    }
+  ],
+  "solver_runtime_ms": 56.372300001385156,
+  "stage": "c5c_scale_stress",
+  "status": "sat",
+  "weighted_cost": 8,
+  "z3_constraints": 32,
+  "z3_variables": 128
+}

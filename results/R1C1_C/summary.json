@@ -1,0 +1,46 @@
+{
+  "adaptive_minus_fixed": {
+    "mqtt": {
+      "0": 100,
+      "1": 10
+    },
+    "synthetic": {
+      "0": 599,
+      "1": 47,
+      "2": 1
+    }
+  },
+  "core_sizes": {
+    "mqtt": {
+      "2": 10,
+      "3": 10
+    },
+    "synthetic": {
+      "1": 508,
+      "2": 303,
+      "3": 24,
+      "4": 2
+    }
+  },
+  "counts": {
+    "mqtt_agreements": 130,
+    "mqtt_core_deletion_controls": 50,
+    "mqtt_cores": 20,
+    "mqtt_matched_restoration_controls": 20,
+    "mqtt_new_adaptive_controls": 10,
+    "mqtt_semantic_restorations": 110,
+    "mqtt_strict_adaptive_gap": 10,
+    "mqtt_z3_baseline": 130,
+    "mqtt_z3_core_deletions": 50,
+    "mqtt_z3_cores": 20,
+    "mqtt_z3_failure": 110,
+    "mqtt_z3_restoration": 110,
+    "mqtt_z3_restricted_controls": 20,
+    "synthetic_agreements": 1543,
+    "synthetic_core_deletion_controls": 1194,
+    "synthetic_cores": 837,
+    "synthetic_strict_adaptive_gap": 48
+  },
+  "status": "PASS",
+  "z3_version": "4.15.3"
+}

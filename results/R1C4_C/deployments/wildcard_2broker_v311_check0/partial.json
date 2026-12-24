@@ -1,0 +1,499 @@
+{
+  "before_hash": "8782298450584ecefdb5b1eb489cf75d9de064c7119a841dd9563a5609d8e5ba",
+  "check_retain_source": false,
+  "downstream_pids_after": {
+    "B1": 18372
+  },
+  "downstream_pids_before": {
+    "B1": 18372
+  },
+  "probes": [
+    {
+      "expected_origin": "bad_r1c4c2",
+      "expected_payload": "R1C4C_BAD|2784563979864a7a9e026ee98bb98453",
+      "kind": "retained",
+      "label": "seeded",
+      "messages": [
+        {
+          "dup": false,
+          "payload": "R1C4C_BAD|2784563979864a7a9e026ee98bb98453",
+          "qos": 1,
+          "retain": true,
+          "topic": "plant/r1c4c2/temperature"
+        }
+      ],
+      "passed": true,
+      "state": [
+        {
+          "broker": "B0",
+          "marker": "R1C4C_BAD|2784563979864a7a9e026ee98bb98453",
+          "origin": "bad_r1c4c2",
+          "topic": "plant/r1c4c2/temperature"
+        },
+        {
+          "broker": "B1",
+          "marker": "R1C4C_BAD|2784563979864a7a9e026ee98bb98453",
+          "origin": "bad_r1c4c2",
+          "topic": "plant/r1c4c2/temperature"
+        }
+      ],
+      "suback": [
+        1
+      ]
+    },
+    {
+      "client_protocol_log": [
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4sc7be29d99bfe4462'",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, 0)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending SUBSCRIBE (d0, m1) [(b'plant/#', 1)]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received SUBACK",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBLISH (d0, q1, r1, m1), 'plant/r1c4c2/temperature', ...  (42 bytes)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBACK (Mid: 1)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4pbcd644f90ead4b3f'",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, 0)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBLISH (d0, q1, r0, m1), 'b'plant/r1c4c2/temperature'', ... (38 bytes)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBACK (Mid: 1)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBLISH (d0, q1, r0, m2), 'plant/r1c4c2/temperature', ...  (38 bytes)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBACK (Mid: 2)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT",
+          "role": "subscriber"
+        }
+      ],
+      "elapsed_ms": 0.0,
+      "expected_final_topic": "plant/r1c4c2/temperature",
+      "label": "fresh_required",
+      "marker": "R1C4A|06b3d89600de417a93036c1a8e3e34b1",
+      "messages": [
+        {
+          "dup": false,
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4c2/temperature"
+        }
+      ],
+      "observed": true,
+      "origin": "good_r1c4c2",
+      "passed": true,
+      "predicted": true,
+      "publish_callback": [
+        {
+          "code": 0,
+          "mid": 1,
+          "reason": "Success"
+        }
+      ],
+      "suback": [
+        1
+      ],
+      "subscriber": "sub_r1c4c2",
+      "topic": "plant/r1c4c2/temperature"
+    },
+    {
+      "client_protocol_log": [
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4seb1f13e1ad614e58'",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, 0)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending SUBSCRIBE (d0, m1) [(b'plant/#', 1)]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received SUBACK",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBLISH (d0, q1, r1, m1), 'plant/r1c4c2/temperature', ...  (42 bytes)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBACK (Mid: 1)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4pe3a37d6926084216'",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, 0)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBLISH (d0, q1, r0, m1), 'b'plant/r1c4c2/temperature'', ... (38 bytes)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBACK (Mid: 1)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT",
+          "role": "subscriber"
+        }
+      ],
+      "elapsed_ms": 3046.0,
+      "expected_final_topic": null,
+      "label": "fresh_forbidden",
+      "marker": "R1C4A|a8cfbedf78de403ea9e90206642209c6",
+      "messages": [],
+      "observed": false,
+      "origin": "bad_r1c4c2",
+      "passed": true,
+      "predicted": false,
+      "publish_callback": [
+        {
+          "code": 0,
+          "mid": 1,
+          "reason": "Success"
+        }
+      ],
+      "suback": [
+        1
+      ],
+      "subscriber": "sub_r1c4c2",
+      "topic": "plant/r1c4c2/temperature"
+    },
+    {
+      "expected_origin": "bad_r1c4c2",
+      "expected_payload": "R1C4C_BAD|2784563979864a7a9e026ee98bb98453",
+      "kind": "retained",
+      "label": "stale_after_repair",
+      "messages": [
+        {
+          "dup": false,
+          "payload": "R1C4C_BAD|2784563979864a7a9e026ee98bb98453",
+          "qos": 1,
+          "retain": true,
+          "topic": "plant/r1c4c2/temperature"
+        }
+      ],
+      "passed": true,
+      "state": [
+        {
+          "broker": "B1",
+          "marker": "R1C4C_BAD|2784563979864a7a9e026ee98bb98453",
+          "origin": "bad_r1c4c2",
+          "topic": "plant/r1c4c2/temperature"
+        }
+      ],
+      "suback": [
+        1
+      ]
+    },
+    {
+      "expected_origin": null,
+      "expected_payload": null,
+      "kind": "retained",
+      "label": "cleared",
+      "messages": [],
+      "passed": true,
+      "state": [],
+      "suback": [
+        1
+      ]
+    },
+    {
+      "expected_origin": "good_r1c4c2",
+      "expected_payload": "R1C4C_GOOD|e7932b48812b4859829cbee9555fd3e3",
+      "kind": "retained",
+      "label": "restored",
+      "messages": [
+        {
+          "dup": false,
+          "payload": "R1C4C_GOOD|e7932b48812b4859829cbee9555fd3e3",
+          "qos": 1,
+          "retain": true,
+          "topic": "plant/r1c4c2/temperature"
+        }
+      ],
+      "passed": true,
+      "state": [
+        {
+          "broker": "B0",
+          "marker": "R1C4C_GOOD|e7932b48812b4859829cbee9555fd3e3",
+          "origin": "good_r1c4c2",
+          "topic": "plant/r1c4c2/temperature"
+        },
+        {
+          "broker": "B1",
+          "marker": "R1C4C_GOOD|e7932b48812b4859829cbee9555fd3e3",
+          "origin": "good_r1c4c2",
+          "topic": "plant/r1c4c2/temperature"
+        }
+      ],
+      "suback": [
+        1
+      ]
+    },
+    {
+      "expected_origin": "good_r1c4c2",
+      "expected_payload": "R1C4C_GOOD|e7932b48812b4859829cbee9555fd3e3",
+      "kind": "retained",
+      "label": "denied_overwrite",
+      "messages": [
+        {
+          "dup": false,
+          "payload": "R1C4C_GOOD|e7932b48812b4859829cbee9555fd3e3",
+          "qos": 1,
+          "retain": true,
+          "topic": "plant/r1c4c2/temperature"
+        }
+      ],
+      "passed": true,
+      "state": [
+        {
+          "broker": "B0",
+          "marker": "R1C4C_GOOD|e7932b48812b4859829cbee9555fd3e3",
+          "origin": "good_r1c4c2",
+          "topic": "plant/r1c4c2/temperature"
+        },
+        {
+          "broker": "B1",
+          "marker": "R1C4C_GOOD|e7932b48812b4859829cbee9555fd3e3",
+          "origin": "good_r1c4c2",
+          "topic": "plant/r1c4c2/temperature"
+        }
+      ],
+      "suback": [
+        1
+      ]
+    },
+    {
+      "client_protocol_log": [
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4s01fb2591e0074453'",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, 0)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending SUBSCRIBE (d0, m1) [(b'plant/#', 1)]",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received SUBACK",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBLISH (d0, q1, r1, m1), 'plant/r1c4c2/temperature', ...  (43 bytes)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBACK (Mid: 1)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending CONNECT (u1, p1, wr0, wq0, wf0, c1, k20) client_id=b'r4p6732cb91d4bd4152'",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received CONNACK (0, 0)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBLISH (d0, q1, r0, m1), 'b'plant/r1c4c2/temperature'', ... (38 bytes)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBACK (Mid: 1)",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Received PUBLISH (d0, q1, r0, m2), 'plant/r1c4c2/temperature', ...  (38 bytes)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending PUBACK (Mid: 2)",
+          "role": "subscriber"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT",
+          "role": "publisher"
+        },
+        {
+          "level": 16,
+          "message": "Sending DISCONNECT",
+          "role": "subscriber"
+        }
+      ],
+      "elapsed_ms": 32.0,
+      "expected_final_topic": "plant/r1c4c2/temperature",
+      "label": "final_control",
+      "marker": "R1C4A|aa8f83b92a9a456b8c8e8fdc8e093bd6",
+      "messages": [
+        {
+          "dup": false,
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4c2/temperature"
+        }
+      ],
+      "observed": true,
+      "origin": "good_r1c4c2",
+      "passed": true,
+      "predicted": true,
+      "publish_callback": [
+        {
+          "code": 0,
+          "mid": 1,
+          "reason": "Success"
+        }
+      ],
+      "suback": [
+        1
+      ],
+      "subscriber": "sub_r1c4c2",
+      "topic": "plant/r1c4c2/temperature"
+    }
+  ],
+  "repaired_hash": "05a20a398f5e668e02d71307ad4a8b8a8ad0f12b6112a38bda36bf727dcd49b3",
+  "route": [
+    [
+      "B0",
+      "plant/r1c4c2/temperature"
+    ],
+    [
+      "B1",
+      "plant/r1c4c2/temperature"
+    ]
+  ],
+  "source": "B0",
+  "variant": "wildcard_2broker",
+  "version": "311",
+  "writes": [
+    {
+      "ack": {
+        "mid": 1,
+        "reason": 0
+      },
+      "origin": "bad_r1c4c2",
+      "payload": "R1C4C_BAD|2784563979864a7a9e026ee98bb98453",
+      "qos": 1,
+      "retain": true,
+      "topic": "plant/r1c4c2/temperature"
+    },
+    {
+      "ack": {
+        "mid": 1,
+        "reason": 0
+      },
+      "origin": "good_r1c4c2",
+      "payload": "",
+      "qos": 1,
+      "retain": true,
+      "topic": "plant/r1c4c2/temperature"
+    },
+    {
+      "ack": {
+        "mid": 1,
+        "reason": 0
+      },
+      "origin": "good_r1c4c2",
+      "payload": "R1C4C_GOOD|e7932b48812b4859829cbee9555fd3e3",
+      "qos": 1,
+      "retain": true,
+      "topic": "plant/r1c4c2/temperature"
+    },
+    {
+      "ack": {
+        "mid": 1,
+        "reason": 0
+      },
+      "origin": "bad_r1c4c2",
+      "payload": "R1C4C_DENIED|163bdef1acb64ea5a07333a8c5d17656",
+      "qos": 1,
+      "retain": true,
+      "topic": "plant/r1c4c2/temperature"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "acls": [
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_bad",
+      "operation": "publish",
+      "principal": "parallel_bad_44",
+      "topic_filter": "untrusted/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_good",
+      "operation": "publish",
+      "principal": "parallel_good_44",
+      "topic_filter": "trusted/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_pr_0",
+      "operation": "subscribe",
+      "principal": "pbridge_44_01",
+      "topic_filter": "#"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_pr_1",
+      "operation": "subscribe",
+      "principal": "pbridge_44_13",
+      "topic_filter": "#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_pr_2",
+      "operation": "subscribe",
+      "principal": "pbridge_44_02",
+      "topic_filter": "#"
+    },
+    {
+      "broker": "B2",
+      "decision": "allow",
+      "id": "a_pr_3",
+      "operation": "subscribe",
+      "principal": "pbridge_44_23",
+      "topic_filter": "#"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_pw_0",
+      "operation": "publish",
+      "principal": "pbridge_44_01",
+      "topic_filter": "#"
+    },
+    {
+      "broker": "B3",
+      "decision": "allow",
+      "id": "a_pw_1",
+      "operation": "publish",
+      "principal": "pbridge_44_13",
+      "topic_filter": "#"
+    },
+    {
+      "broker": "B2",
+      "decision": "allow",
+      "id": "a_pw_2",
+      "operation": "publish",
+      "principal": "pbridge_44_02",
+      "topic_filter": "#"
+    },
+    {
+      "broker": "B3",
+      "decision": "allow",
+      "id": "a_pw_3",
+      "operation": "publish",
+      "principal": "pbridge_44_23",
+      "topic_filter": "#"
+    },
+    {
+      "broker": "B3",
+      "decision": "allow",
+      "id": "a_sub",
+      "operation": "subscribe",
+      "principal": "parallel_sub_44",
+      "topic_filter": "#"
+    }
+  ],
+  "bridges": [
+    {
+      "cost": 1,
+      "dst": "B1",
+      "id": "p_44_01",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B0",
+      "topic_filter": "#",
+      "visible_identity": "pbridge_44_01"
+    },
+    {
+      "cost": 1,
+      "dst": "B2",
+      "id": "p_44_02",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B0",
+      "topic_filter": "#",
+      "visible_identity": "pbridge_44_02"
+    },
+    {
+      "cost": 1,
+      "dst": "B3",
+      "id": "p_44_13",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B1",
+      "topic_filter": "#",
+      "visible_identity": "pbridge_44_13"
+    },
+    {
+      "cost": 1,
+      "dst": "B3",
+      "id": "p_44_23",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B2",
+      "topic_filter": "#",
+      "visible_identity": "pbridge_44_23"
+    }
+  ],
+  "brokers": [
+    {
+      "default_decision": "deny",
+      "id": "B0"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B1"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B2"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B3"
+    }
+  ],
+  "clients": [
+    {
+      "domain": "untrusted",
+      "home_broker": "B0",
+      "id": "parallel_bad_44",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B0",
+      "id": "parallel_good_44",
+      "role": "publisher"
+    },
+    {
+      "domain": "protected",
+      "home_broker": "B3",
+      "id": "parallel_sub_44",
+      "role": "subscriber"
+    }
+  ],
+  "forbidden_flows": [
+    {
+      "logical_topic_class": "untrusted/zone9/vibration",
+      "origin": "parallel_bad_44",
+      "subscriber": "parallel_sub_44"
+    }
+  ],
+  "metadata": {
+    "downstream_site_id": "B3.branch_bridge_acl",
+    "expected_optimum_cost": 2,
+    "expected_optimum_edits": 2,
+    "expected_status": "sat",
+    "family": "parallel_paths",
+    "generator_version": "0.4",
+    "schema_version": "c3-v1",
+    "seed": 44
+  },
+  "repair_costs": {
+    "bridge_acl": 1,
+    "local_acl": 1,
+    "namespace_rewrite": 10
+  },
+  "repair_sites": [
+    {
+      "broker": "B3",
+      "cost": 1,
+      "id": "B3.branch_bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    }
+  ],
+  "required_flows": [
+    {
+      "logical_topic_class": "trusted/zone9/vibration",
+      "origin": "parallel_good_44",
+      "subscriber": "parallel_sub_44"
+    }
+  ],
+  "subscriptions": [
+    {
+      "broker": "B3",
+      "client": "parallel_sub_44",
+      "topic_filter": "#"
+    }
+  ]
+}

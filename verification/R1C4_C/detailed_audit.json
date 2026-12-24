@@ -1,0 +1,104 @@
+{
+  "broker_artifacts_checked": 208,
+  "by_label": {
+    "cleared": {
+      "agreements": 16,
+      "observed": 0,
+      "probes": 16
+    },
+    "denied_overwrite": {
+      "agreements": 16,
+      "observed": 16,
+      "probes": 16
+    },
+    "final_control": {
+      "agreements": 16,
+      "observed": 16,
+      "probes": 16
+    },
+    "fresh_forbidden": {
+      "agreements": 16,
+      "observed": 0,
+      "probes": 16
+    },
+    "fresh_required": {
+      "agreements": 16,
+      "observed": 16,
+      "probes": 16
+    },
+    "restored": {
+      "agreements": 16,
+      "observed": 16,
+      "probes": 16
+    },
+    "seeded": {
+      "agreements": 16,
+      "observed": 16,
+      "probes": 16
+    },
+    "stale_after_repair": {
+      "agreements": 16,
+      "observed": 16,
+      "probes": 16
+    }
+  },
+  "by_source_check": {
+    "false": {
+      "agreements": 64,
+      "observed": 48,
+      "probes": 64
+    },
+    "true": {
+      "agreements": 64,
+      "observed": 48,
+      "probes": 64
+    }
+  },
+  "by_variant": {
+    "exact_2broker": {
+      "agreements": 32,
+      "observed": 24,
+      "probes": 32
+    },
+    "multihop_3broker": {
+      "agreements": 32,
+      "observed": 24,
+      "probes": 32
+    },
+    "rewrite_2broker": {
+      "agreements": 32,
+      "observed": 24,
+      "probes": 32
+    },
+    "wildcard_2broker": {
+      "agreements": 32,
+      "observed": 24,
+      "probes": 32
+    }
+  },
+  "by_version": {
+    "311": {
+      "agreements": 64,
+      "observed": 48,
+      "probes": 64
+    },
+    "50": {
+      "agreements": 64,
+      "observed": 48,
+      "probes": 64
+    }
+  },
+  "evidence_sha256": "7d27c06b2390b882f2eb94428adc2fc75ad16dd11665c5f33cac32c33acead8f",
+  "mosquitto_version": "2.1.2",
+  "status": "PASS",
+  "totals": {
+    "agreements": 128,
+    "campaigns": 16,
+    "observed": 96,
+    "preserved_downstream_processes": 20,
+    "probes": 128,
+    "retained_writes": 64,
+    "source_restarts": 16
+  },
+  "unique_publication_markers": 96
+}

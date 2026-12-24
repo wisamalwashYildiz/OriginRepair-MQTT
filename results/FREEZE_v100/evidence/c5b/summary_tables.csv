@@ -1,0 +1,12 @@
+metric,value
+scenarios_passed,80/80
+positive_collision_B1_UNSAT,50/50
+positive_collision_B2_conflict,50/50
+zero_collision_B1_SAT,30/30
+unique_topology_signatures,62
+path_count_range,2..32
+median_candidate_reduction_fraction,0.48547717842323657
+median_proposed_runtime_ms,243.2615
+median_B4_runtime_ms,380.02475
+median_control_B1_collateral_rate,1.0
+median_control_proposed_collateral_rate,0.0

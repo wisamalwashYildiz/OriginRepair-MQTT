@@ -1,0 +1,28 @@
+{
+  "brokers": {
+    "B0": {
+      "acl": "results\\R1C4_D\\deployments\\multihop_3broker_v311_clean\\repaired_source\\acl.txt",
+      "config": "results\\R1C4_D\\deployments\\multihop_3broker_v311_clean\\repaired_source\\mosquitto.conf",
+      "log": "results\\R1C4_D\\deployments\\multihop_3broker_v311_clean\\repaired_source\\broker.log",
+      "password": "results\\R1C4_D\\deployments\\multihop_3broker_v311_clean\\repaired_source\\passwd.txt"
+    },
+    "B1": {
+      "acl": "results\\R1C4_D\\deployments\\multihop_3broker_v311_clean\\initial\\B1\\acl.txt",
+      "config": "results\\R1C4_D\\deployments\\multihop_3broker_v311_clean\\initial\\B1\\mosquitto.conf",
+      "log": "results\\R1C4_D\\deployments\\multihop_3broker_v311_clean\\initial\\B1\\broker.log",
+      "password": "results\\R1C4_D\\deployments\\multihop_3broker_v311_clean\\initial\\B1\\passwd.txt"
+    },
+    "B2": {
+      "acl": "results\\R1C4_D\\deployments\\multihop_3broker_v311_clean\\initial\\B2\\acl.txt",
+      "config": "results\\R1C4_D\\deployments\\multihop_3broker_v311_clean\\initial\\B2\\mosquitto.conf",
+      "log": "results\\R1C4_D\\deployments\\multihop_3broker_v311_clean\\initial\\B2\\broker.log",
+      "password": "results\\R1C4_D\\deployments\\multihop_3broker_v311_clean\\initial\\B2\\passwd.txt"
+    }
+  },
+  "mosquitto_version": "2.1.2",
+  "ports": {
+    "B0": 51374,
+    "B1": 51377,
+    "B2": 51380
+  }
+}

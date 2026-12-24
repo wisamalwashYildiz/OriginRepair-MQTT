@@ -1,0 +1,21 @@
+{
+  "passed": 13,
+  "checks": [
+    "finite topic-changing cycle",
+    "repeated identical state",
+    "parallel paths merging at same state",
+    "growing topic cycle and synthesis fail closed",
+    "63 states accepted",
+    "64 states rejected",
+    "10000 raw records accepted and deduplicated",
+    "10001 raw records rejected",
+    "propagation configured boundary",
+    "colliding candidates rejected pruned",
+    "unique candidates optimized and verified pruned",
+    "colliding candidates rejected unpruned",
+    "unique candidates optimized and verified unpruned"
+  ],
+  "original_source_sha256": "6a96196b51877198e8d67820671d078d5b2d6894d2891f98b8baa8aa6bcb7349",
+  "active_source_sha256": "aa486944d3d47d13edc895dc7d8c4b6391a33a751ecf7836322c2fb2e1022591",
+  "time": "2026-12-22T19:15:50.338909"
+}

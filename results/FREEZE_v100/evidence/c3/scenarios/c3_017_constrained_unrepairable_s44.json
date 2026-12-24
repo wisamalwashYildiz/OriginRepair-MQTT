@@ -1,0 +1,227 @@
+{
+  "acls": [
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_bad_0",
+      "operation": "publish",
+      "principal": "bad0_constrained_unrepairable_44",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_bad_1",
+      "operation": "publish",
+      "principal": "bad1_constrained_unrepairable_44",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_br_read_0",
+      "operation": "subscribe",
+      "principal": "c3_bridge_constrained_unrepairable_44_0_1",
+      "topic_filter": "plant/zone7/vibration"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_read_1",
+      "operation": "subscribe",
+      "principal": "c3_bridge_constrained_unrepairable_44_1_2",
+      "topic_filter": "plant/zone7/vibration"
+    },
+    {
+      "broker": "B2",
+      "decision": "allow",
+      "id": "a_br_read_2",
+      "operation": "subscribe",
+      "principal": "c3_bridge_constrained_unrepairable_44_2_3",
+      "topic_filter": "plant/zone7/vibration"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_write_0",
+      "operation": "publish",
+      "principal": "c3_bridge_constrained_unrepairable_44_0_1",
+      "topic_filter": "plant/zone7/vibration"
+    },
+    {
+      "broker": "B2",
+      "decision": "allow",
+      "id": "a_br_write_1",
+      "operation": "publish",
+      "principal": "c3_bridge_constrained_unrepairable_44_1_2",
+      "topic_filter": "plant/zone7/vibration"
+    },
+    {
+      "broker": "B3",
+      "decision": "allow",
+      "id": "a_br_write_2",
+      "operation": "publish",
+      "principal": "c3_bridge_constrained_unrepairable_44_2_3",
+      "topic_filter": "plant/zone7/vibration"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_good",
+      "operation": "publish",
+      "principal": "good_constrained_unrepairable_44",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B3",
+      "decision": "allow",
+      "id": "a_sub",
+      "operation": "subscribe",
+      "principal": "sub_constrained_unrepairable_44",
+      "topic_filter": "plant/#"
+    }
+  ],
+  "bridges": [
+    {
+      "cost": 5,
+      "dst": "B1",
+      "id": "c3_br_constrained_unrepairable_44_0_1",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B0",
+      "topic_filter": "plant/#",
+      "visible_identity": "c3_bridge_constrained_unrepairable_44_0_1"
+    },
+    {
+      "cost": 5,
+      "dst": "B2",
+      "id": "c3_br_constrained_unrepairable_44_1_2",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B1",
+      "topic_filter": "plant/#",
+      "visible_identity": "c3_bridge_constrained_unrepairable_44_1_2"
+    },
+    {
+      "cost": 5,
+      "dst": "B3",
+      "id": "c3_br_constrained_unrepairable_44_2_3",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B2",
+      "topic_filter": "plant/#",
+      "visible_identity": "c3_bridge_constrained_unrepairable_44_2_3"
+    }
+  ],
+  "brokers": [
+    {
+      "default_decision": "deny",
+      "id": "B0"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B1"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B2"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B3"
+    }
+  ],
+  "clients": [
+    {
+      "domain": "untrusted",
+      "home_broker": "B0",
+      "id": "bad0_constrained_unrepairable_44",
+      "role": "publisher"
+    },
+    {
+      "domain": "untrusted",
+      "home_broker": "B0",
+      "id": "bad1_constrained_unrepairable_44",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B0",
+      "id": "good_constrained_unrepairable_44",
+      "role": "publisher"
+    },
+    {
+      "domain": "protected",
+      "home_broker": "B3",
+      "id": "sub_constrained_unrepairable_44",
+      "role": "subscriber"
+    }
+  ],
+  "forbidden_flows": [
+    {
+      "logical_topic_class": "plant/zone7/vibration",
+      "origin": "bad0_constrained_unrepairable_44",
+      "subscriber": "sub_constrained_unrepairable_44"
+    },
+    {
+      "logical_topic_class": "plant/zone7/vibration",
+      "origin": "bad1_constrained_unrepairable_44",
+      "subscriber": "sub_constrained_unrepairable_44"
+    }
+  ],
+  "metadata": {
+    "bad_publishers": 2,
+    "downstream_site_id": "B3.bridge_acl",
+    "expected_optimum_cost": null,
+    "expected_optimum_edits": null,
+    "expected_status": "unsat",
+    "family": "constrained_unrepairable",
+    "generator_version": "0.4",
+    "relaxed_source_site": {
+      "broker": "B0",
+      "cost": 1,
+      "id": "B0.publisher_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "publish"
+      ]
+    },
+    "schema_version": "c3-v1",
+    "seed": 44,
+    "source_site_id": "B0.publisher_acl"
+  },
+  "repair_costs": {
+    "bridge_acl": 5,
+    "local_acl": 1,
+    "namespace_rewrite": 10
+  },
+  "repair_sites": [
+    {
+      "broker": "B3",
+      "cost": 5,
+      "id": "B3.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    }
+  ],
+  "required_flows": [
+    {
+      "logical_topic_class": "plant/zone7/vibration",
+      "origin": "good_constrained_unrepairable_44",
+      "subscriber": "sub_constrained_unrepairable_44"
+    }
+  ],
+  "subscriptions": [
+    {
+      "broker": "B3",
+      "client": "sub_constrained_unrepairable_44",
+      "topic_filter": "plant/#"
+    }
+  ]
+}

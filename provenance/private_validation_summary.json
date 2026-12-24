@@ -1,0 +1,100 @@
+{
+  "stage3_regression": {
+    "status": "PASS",
+    "returncode": 0,
+    "collected_records": 221,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "nonpassing_cases": []
+  },
+  "stage3_dependencies": {
+    "python": "3.12.10",
+    "versions": {
+      "z3-solver": {
+        "required": "4.15.3.0",
+        "installed": "4.15.3.0",
+        "match": true
+      },
+      "networkx": {
+        "required": "3.5",
+        "installed": "3.5",
+        "match": true
+      },
+      "paho-mqtt": {
+        "required": "2.1.0",
+        "installed": "2.1.0",
+        "match": true
+      },
+      "PyYAML": {
+        "required": "6.0.3",
+        "installed": "6.0.3",
+        "match": true
+      },
+      "pandas": {
+        "required": "3.0.5",
+        "installed": "3.0.5",
+        "match": true
+      },
+      "numpy": {
+        "required": "2.5.2",
+        "installed": "2.5.2",
+        "match": true
+      },
+      "scipy": {
+        "required": "1.18.1",
+        "installed": "1.18.1",
+        "match": true
+      },
+      "statsmodels": {
+        "required": "0.14.6",
+        "installed": "0.14.6",
+        "match": true
+      },
+      "matplotlib": {
+        "required": "3.11.1",
+        "installed": "3.11.1",
+        "match": true
+      },
+      "pytest": {
+        "required": "8.4.2",
+        "installed": "8.4.2",
+        "match": true
+      },
+      "psutil": {
+        "required": "7.0.0",
+        "installed": "7.0.0",
+        "match": true
+      }
+    }
+  },
+  "historical_entries_verified_private": 15122,
+  "source_files_verified_private": 22356,
+  "public_copy_plan": {
+    "validation_source": 155,
+    "historical_source": 121,
+    "active_source": 117,
+    "verification_evidence": 8,
+    "structured_evidence": 4913,
+    "acl_evidence": 3015,
+    "original_manifest": 17,
+    "figures": 27
+  },
+  "private_exclusions": {
+    "private_patch_history_or_duplicate": 77,
+    "private_history_or_unselected": 123,
+    "private_or_superseded_material": 23,
+    "raw_logs_binary_or_unselected": 13759,
+    "private_inventory": 1
+  },
+  "historical_source_verification": {
+    "C5D_C4C": {
+      "exact_matches": 22,
+      "manifest": "results/R1C3_FULL_20261219_234624/source_sha256.json"
+    },
+    "C5E": {
+      "exact_matches": 24,
+      "manifest": "results/R1C5_FULL_20261220_135818/design.json:source_hashes"
+    }
+  }
+}

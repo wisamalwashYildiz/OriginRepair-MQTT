@@ -1,0 +1,32 @@
+{
+  "backend_status": "INFEASIBLE",
+  "candidate_count": 0,
+  "candidate_ids": [],
+  "edit_count": null,
+  "encoding_hard_constraints": 23,
+  "encoding_variables": 19,
+  "engine": "CP-SAT",
+  "generated_candidate_count": 1,
+  "graph_arcs": 16,
+  "graph_nodes": 20,
+  "independent_verification": false,
+  "initial_rss_mb": 82.078125,
+  "locality_score": null,
+  "mode": "pruned",
+  "path_counts": {
+    "forbidden:bad0_constrained_unrepairable_43|sub_constrained_unrepairable_43|plant/zone5/pressure": 1,
+    "forbidden:bad1_constrained_unrepairable_43|sub_constrained_unrepairable_43|plant/zone5/pressure": 1,
+    "forbidden:bad2_constrained_unrepairable_43|sub_constrained_unrepairable_43|plant/zone5/pressure": 1,
+    "required:good_constrained_unrepairable_43|sub_constrained_unrepairable_43|plant/zone5/pressure": 1
+  },
+  "peak_rss_delta_mb": 2.2578125,
+  "peak_rss_mb": 84.3359375,
+  "pruned_candidate_count": 1,
+  "rss_samples": 3,
+  "runtime_ms": 3.4899000002042158,
+  "scenario_hash": "da0f6d3e3d8c6f6978c3db73a66d9db564c4d0c204183e4b0f9d19db7c03ef5c",
+  "selected": [],
+  "status": "unsat",
+  "verification": null,
+  "weighted_cost": null
+}

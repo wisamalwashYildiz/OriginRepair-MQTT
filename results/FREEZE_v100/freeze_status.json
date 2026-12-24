@@ -1,0 +1,55 @@
+{
+  "authoritative_c5c": "c5c_scale_stress_v091",
+  "c5c_v090_v091_semantic_parity": true,
+  "experimental_gates_passed": true,
+  "freeze_version": "v1.0.0",
+  "frozen_file_checksum_entries": 3537,
+  "gates": [
+    {
+      "evidence": "C4B: 400/400 real Mosquitto decisions, zero mismatches",
+      "gate": "G1",
+      "name": "Semantic fidelity",
+      "status": "PASS"
+    },
+    {
+      "evidence": "C3/C5A/C5B/C5C independent post-repair verification",
+      "gate": "G2",
+      "name": "Repair soundness",
+      "status": "PASS"
+    },
+    {
+      "evidence": "C3 constrained-UNSAT instances relax to verified SAT counterparts",
+      "gate": "G3",
+      "name": "UNSAT credibility",
+      "status": "PASS"
+    },
+    {
+      "evidence": "C2 advantage>=30; collision B1 failures in C5A/C5B",
+      "gate": "G4",
+      "name": "Origin value",
+      "status": "PASS"
+    },
+    {
+      "evidence": "B4 optimum parity plus reduced candidate space and C5C runtime",
+      "gate": "G5",
+      "name": "Exactness/pruning value",
+      "status": "PASS"
+    },
+    {
+      "evidence": "C5C reaches 32 brokers/500 publishers with zero timeouts",
+      "gate": "G6",
+      "name": "Practical scale",
+      "status": "PASS"
+    },
+    {
+      "evidence": "Must be checked immediately before submission; not an experimental gate",
+      "gate": "G7",
+      "name": "Submission-time literature delta",
+      "status": "PENDING"
+    }
+  ],
+  "generated_utc": "2026-09-21T12:43:15.086129+00:00",
+  "project": "OriginRepair-MQTT",
+  "status": "EXPERIMENTAL_EVIDENCE_FROZEN_G1_G6_PASS_G7_PENDING",
+  "submission_time_literature_delta_pending": true
+}

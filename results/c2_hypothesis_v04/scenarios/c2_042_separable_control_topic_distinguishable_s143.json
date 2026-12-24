@@ -1,0 +1,142 @@
+{
+  "acls": [
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_bad",
+      "operation": "publish",
+      "principal": "ctrl_bad_143",
+      "topic_filter": "untrusted/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_br_read",
+      "operation": "subscribe",
+      "principal": "ctrl_bridge_143",
+      "topic_filter": "#"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_write",
+      "operation": "publish",
+      "principal": "ctrl_bridge_143",
+      "topic_filter": "#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_good",
+      "operation": "publish",
+      "principal": "ctrl_good_143",
+      "topic_filter": "trusted/#"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_sub",
+      "operation": "subscribe",
+      "principal": "ctrl_sub_143",
+      "topic_filter": "#"
+    }
+  ],
+  "bridges": [
+    {
+      "cost": 5,
+      "dst": "B1",
+      "id": "ctrl_br_143",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B0",
+      "topic_filter": "#",
+      "visible_identity": "ctrl_bridge_143"
+    }
+  ],
+  "brokers": [
+    {
+      "default_decision": "deny",
+      "id": "B0"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B1"
+    }
+  ],
+  "clients": [
+    {
+      "domain": "untrusted",
+      "home_broker": "B0",
+      "id": "ctrl_bad_143",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B0",
+      "id": "ctrl_good_143",
+      "role": "publisher"
+    },
+    {
+      "domain": "protected",
+      "home_broker": "B1",
+      "id": "ctrl_sub_143",
+      "role": "subscriber"
+    }
+  ],
+  "forbidden_flows": [
+    {
+      "logical_topic_class": "untrusted/zone4/rpm",
+      "origin": "ctrl_bad_143",
+      "subscriber": "ctrl_sub_143"
+    }
+  ],
+  "metadata": {
+    "downstream_site_id": "B1.bridge_acl",
+    "family": "separable_control",
+    "generator_version": "0.3",
+    "schema_version": "c2-v1",
+    "seed": 143,
+    "variant": "topic_distinguishable"
+  },
+  "repair_costs": {
+    "bridge_acl": 5,
+    "local_acl": 1,
+    "namespace_rewrite": 10
+  },
+  "repair_sites": [
+    {
+      "broker": "B0",
+      "id": "B0.publisher_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "publish"
+      ]
+    },
+    {
+      "broker": "B1",
+      "id": "B1.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    }
+  ],
+  "required_flows": [
+    {
+      "logical_topic_class": "trusted/zone4/rpm",
+      "origin": "ctrl_good_143",
+      "subscriber": "ctrl_sub_143"
+    }
+  ],
+  "subscriptions": [
+    {
+      "broker": "B1",
+      "client": "ctrl_sub_143",
+      "topic_filter": "#"
+    }
+  ]
+}

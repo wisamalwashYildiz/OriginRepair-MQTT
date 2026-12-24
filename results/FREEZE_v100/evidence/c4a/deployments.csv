@@ -1,0 +1,11 @@
+agreements,all_agree,decisions,deployment_id,phase,ports,scenario_hash,variant
+2,True,2,c4a_01_exact_2broker_baseline,baseline,"{""B0"": 50563, ""B1"": 50564}",1745a0143dd627283557f4c11a6ebcbcc3f482442102b794388580a50ba613bf,exact_2broker
+2,True,2,c4a_01_exact_2broker_repaired,repaired,"{""B0"": 50589, ""B1"": 50590}",a0eb39c03573765029e3247a66fc5b4c6d426ecea8a386b29f58ec4c109f60de,exact_2broker
+2,True,2,c4a_02_rewrite_2broker_baseline,baseline,"{""B0"": 50615, ""B1"": 50616}",48634a7c7641bdbb9fc9a17f52032fab7559991234bffd4b58cfce4e4173e9ad,rewrite_2broker
+2,True,2,c4a_02_rewrite_2broker_repaired,repaired,"{""B0"": 50641, ""B1"": 50642}",972072a6460769778d8b32aace60532b06ad98dc3f4ce6aed42d50b2c4d0eaae,rewrite_2broker
+2,True,2,c4a_03_wildcard_2broker_baseline,baseline,"{""B0"": 50666, ""B1"": 50667}",626e9ff0ac366db76fa0b74b84f5cf50d50dd8d3fb4cdd0287245cff2ad0f43c,wildcard_2broker
+2,True,2,c4a_03_wildcard_2broker_repaired,repaired,"{""B0"": 50691, ""B1"": 50692}",553c8f29c8dd69176510cc1715c985a2576eb5429b152549d50ece5ba8743602,wildcard_2broker
+2,True,2,c4a_04_multihop_3broker_baseline,baseline,"{""B0"": 50716, ""B1"": 50717, ""B2"": 50718}",9df8b3a422b1205e41a4e74c6d3e43eb472327dc78b7405253b8a0e033be3405,multihop_3broker
+2,True,2,c4a_04_multihop_3broker_repaired,repaired,"{""B0"": 50745, ""B1"": 50746, ""B2"": 50747}",510dcb5f920350873cff1bcac7d2e58e6431b7f4ce12aea092e00ab590e1d2a2,multihop_3broker
+2,True,2,c4a_05_separable_downstream_baseline,baseline,"{""B0"": 61892, ""B1"": 61893}",15be9783c575132ad17dd10d6865f7654a8a9f54bab81ae1b873e1db67a7246f,separable_downstream
+2,True,2,c4a_05_separable_downstream_repaired,repaired,"{""B0"": 61917, ""B1"": 61918}",380f89b4f9c2dd7e69aa72f895f8c34822c7fe0c976dfc02eb04b4ce735672aa,separable_downstream

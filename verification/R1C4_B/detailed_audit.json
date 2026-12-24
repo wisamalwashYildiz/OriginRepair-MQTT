@@ -1,0 +1,137 @@
+{
+  "bridge_configurations_checked": 60,
+  "broker_artifact_files_checked": 432,
+  "by_mode": {
+    "q1_ack_loss": {
+      "agreements": 48,
+      "not_observed": 8,
+      "observed": 40,
+      "probes": 48
+    },
+    "q2_comp_loss": {
+      "agreements": 48,
+      "negative_pubrec": 4,
+      "not_observed": 8,
+      "observed": 40,
+      "probes": 48
+    },
+    "q2_rec_loss": {
+      "agreements": 48,
+      "negative_pubrec": 4,
+      "not_observed": 8,
+      "observed": 40,
+      "probes": 48
+    }
+  },
+  "by_phase": {
+    "before": {
+      "agreements": 72,
+      "not_observed": 0,
+      "observed": 72,
+      "probes": 72
+    },
+    "repaired": {
+      "agreements": 72,
+      "not_observed": 24,
+      "observed": 48,
+      "probes": 72
+    }
+  },
+  "by_variant": {
+    "exact_2broker": {
+      "agreements": 36,
+      "not_observed": 6,
+      "observed": 30,
+      "probes": 36
+    },
+    "multihop_3broker": {
+      "agreements": 36,
+      "not_observed": 6,
+      "observed": 30,
+      "probes": 36
+    },
+    "rewrite_2broker": {
+      "agreements": 36,
+      "not_observed": 6,
+      "observed": 30,
+      "probes": 36
+    },
+    "wildcard_2broker": {
+      "agreements": 36,
+      "not_observed": 6,
+      "observed": 30,
+      "probes": 36
+    }
+  },
+  "by_version": {
+    "311": {
+      "agreements": 72,
+      "not_observed": 12,
+      "observed": 60,
+      "probes": 72
+    },
+    "50": {
+      "agreements": 72,
+      "not_observed": 12,
+      "observed": 60,
+      "probes": 72
+    }
+  },
+  "message_multiplicity": {
+    "q1_ack_loss:before:forbidden_retry": {
+      "2": 8
+    },
+    "q1_ack_loss:before:required_retry": {
+      "2": 8
+    },
+    "q1_ack_loss:repaired:forbidden_retry": {
+      "0": 8
+    },
+    "q1_ack_loss:repaired:required_retry": {
+      "2": 8
+    },
+    "q2_comp_loss:before:forbidden_retry": {
+      "1": 8
+    },
+    "q2_comp_loss:before:required_retry": {
+      "1": 8
+    },
+    "q2_comp_loss:repaired:forbidden_retry": {
+      "0": 8
+    },
+    "q2_comp_loss:repaired:required_retry": {
+      "1": 8
+    },
+    "q2_rec_loss:before:forbidden_retry": {
+      "1": 8
+    },
+    "q2_rec_loss:before:required_retry": {
+      "1": 8
+    },
+    "q2_rec_loss:repaired:forbidden_retry": {
+      "0": 8
+    },
+    "q2_rec_loss:repaired:required_retry": {
+      "1": 8
+    }
+  },
+  "mosquitto_version": "2.1.2",
+  "packet_records_checked": 676,
+  "status": "PASS",
+  "totals": {
+    "agreements": 144,
+    "deployments": 48,
+    "forbidden_delivered": 24,
+    "forbidden_not_observed": 24,
+    "fresh_controls": 48,
+    "interrupted_probes": 96,
+    "negative_pubrec": 8,
+    "no_session_resumption": 4,
+    "not_observed": 24,
+    "observed": 120,
+    "probes": 144,
+    "required_delivered": 96,
+    "resumed_sessions": 92
+  },
+  "unique_markers": 144
+}

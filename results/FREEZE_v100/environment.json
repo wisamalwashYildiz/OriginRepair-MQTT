@@ -1,0 +1,26 @@
+{
+  "authoritative_c5c_design_version": "c5c-v1.1-rss-self",
+  "freeze_version": "v1.0.0",
+  "generated_utc": "2026-09-21T12:43:15.085813+00:00",
+  "git_commit": null,
+  "machine": "AMD64",
+  "mosquitto_version": "2.1.2",
+  "packages": {
+    "PyYAML": "6.0.3",
+    "matplotlib": "3.11.1",
+    "networkx": "3.5",
+    "numpy": "2.5.2",
+    "paho-mqtt": "2.1.0",
+    "pandas": "3.0.5",
+    "psutil": "7.0.0",
+    "pytest": "8.4.2",
+    "scipy": "1.18.1",
+    "statsmodels": "0.14.6",
+    "z3-solver": "4.15.3.0"
+  },
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "python_executable": "[LOCAL_PATH_WITHHELD]",
+  "pythonhashseed": "0"
+}

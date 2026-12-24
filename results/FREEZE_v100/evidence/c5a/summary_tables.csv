@@ -1,0 +1,12 @@
+metric,value
+scenarios_passed,100/100
+collision_B1_UNSAT,50/50
+collision_B2_origin_erased_conflict,50/50
+exact_optimum_parity,True
+median_candidate_reduction_fraction,0.5
+median_proposed_runtime_ms,90.1134
+median_B4_runtime_ms,135.7717
+median_separable_B1_cost,125.0
+median_separable_proposed_cost,25.0
+median_separable_B1_collateral_rate,1.0
+median_separable_proposed_collateral_rate,0.0

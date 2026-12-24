@@ -1,0 +1,16 @@
+{
+  "agreements": 600,
+  "deployments": 96,
+  "mosquitto_version": "2.1.2",
+  "passed": 96,
+  "phases": {
+    "before": 16,
+    "refreshed": 16,
+    "repaired": 16,
+    "shared_allow": 16,
+    "shared_deny": 16,
+    "stale": 16
+  },
+  "probes": 600,
+  "timeout_s": 3.0
+}

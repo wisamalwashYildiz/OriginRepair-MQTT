@@ -1,0 +1,203 @@
+{
+  "acls": [
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_bad",
+      "operation": "publish",
+      "principal": "bad_49",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_br_read_0",
+      "operation": "subscribe",
+      "principal": "bridge_49_0_1",
+      "topic_filter": "plant/zone1/pressure"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_read_1",
+      "operation": "subscribe",
+      "principal": "bridge_49_1_2",
+      "topic_filter": "plant/zone1/pressure"
+    },
+    {
+      "broker": "B2",
+      "decision": "allow",
+      "id": "a_br_read_2",
+      "operation": "subscribe",
+      "principal": "bridge_49_2_3",
+      "topic_filter": "plant/zone1/pressure"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_write_0",
+      "operation": "publish",
+      "principal": "bridge_49_0_1",
+      "topic_filter": "plant/zone1/pressure"
+    },
+    {
+      "broker": "B2",
+      "decision": "allow",
+      "id": "a_br_write_1",
+      "operation": "publish",
+      "principal": "bridge_49_1_2",
+      "topic_filter": "plant/zone1/pressure"
+    },
+    {
+      "broker": "B3",
+      "decision": "allow",
+      "id": "a_br_write_2",
+      "operation": "publish",
+      "principal": "bridge_49_2_3",
+      "topic_filter": "plant/zone1/pressure"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_good",
+      "operation": "publish",
+      "principal": "good_49",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B3",
+      "decision": "allow",
+      "id": "a_sub",
+      "operation": "subscribe",
+      "principal": "sub_49",
+      "topic_filter": "plant/#"
+    }
+  ],
+  "bridges": [
+    {
+      "cost": 5,
+      "dst": "B1",
+      "id": "br_49_0_1",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B0",
+      "topic_filter": "plant/#",
+      "visible_identity": "bridge_49_0_1"
+    },
+    {
+      "cost": 5,
+      "dst": "B2",
+      "id": "br_49_1_2",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B1",
+      "topic_filter": "plant/#",
+      "visible_identity": "bridge_49_1_2"
+    },
+    {
+      "cost": 5,
+      "dst": "B3",
+      "id": "br_49_2_3",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B2",
+      "topic_filter": "plant/#",
+      "visible_identity": "bridge_49_2_3"
+    }
+  ],
+  "brokers": [
+    {
+      "default_decision": "deny",
+      "id": "B0"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B1"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B2"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B3"
+    }
+  ],
+  "clients": [
+    {
+      "domain": "untrusted",
+      "home_broker": "B0",
+      "id": "bad_49",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B0",
+      "id": "good_49",
+      "role": "publisher"
+    },
+    {
+      "domain": "protected",
+      "home_broker": "B3",
+      "id": "sub_49",
+      "role": "subscriber"
+    }
+  ],
+  "forbidden_flows": [
+    {
+      "logical_topic_class": "plant/zone1/pressure",
+      "origin": "bad_49",
+      "subscriber": "sub_49"
+    }
+  ],
+  "metadata": {
+    "downstream_site_id": "B3.bridge_acl",
+    "expected_final_topic": "plant/zone1/pressure",
+    "family": "origin_collision",
+    "generator_version": "0.3",
+    "schema_version": "c2-v1",
+    "seed": 49,
+    "variant": "multihop"
+  },
+  "repair_costs": {
+    "bridge_acl": 5,
+    "local_acl": 1,
+    "namespace_rewrite": 10
+  },
+  "repair_sites": [
+    {
+      "broker": "B0",
+      "id": "B0.publisher_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "publish"
+      ]
+    },
+    {
+      "broker": "B3",
+      "id": "B3.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    }
+  ],
+  "required_flows": [
+    {
+      "logical_topic_class": "plant/zone1/pressure",
+      "origin": "good_49",
+      "subscriber": "sub_49"
+    }
+  ],
+  "subscriptions": [
+    {
+      "broker": "B3",
+      "client": "sub_49",
+      "topic_filter": "plant/#"
+    }
+  ]
+}

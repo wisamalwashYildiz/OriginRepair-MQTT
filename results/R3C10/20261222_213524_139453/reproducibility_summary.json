@@ -1,0 +1,92 @@
+{
+  "active_source_match": true,
+  "active_source_files": 118,
+  "result_directories": 60,
+  "result_files": 29234,
+  "campaign_directory_candidates": {
+    "original_freeze": [
+      "revision/FREEZE_v100",
+      "original/FREEZE_v100"
+    ],
+    "ORF_patch_evidence": [
+      "revision/novelty_extensions_v110",
+      "original/novelty_extensions_v110"
+    ],
+    "S-A": [
+      "revision/R1C1_A"
+    ],
+    "S-B": [
+      "revision/R1C1_B"
+    ],
+    "S-C": [
+      "revision/R1C1_C"
+    ],
+    "ADV-A": [
+      "revision/R1C2"
+    ],
+    "ADV-B": [
+      "revision/R1C2_B"
+    ],
+    "ADV-C": [
+      "revision/R1C2_C"
+    ],
+    "P-A": [
+      "revision/R1C4_A"
+    ],
+    "P-B": [
+      "revision/R1C4_B"
+    ],
+    "P-C": [
+      "revision/R1C4_C"
+    ],
+    "P-D": [
+      "revision/R1C4_D"
+    ],
+    "P-E": [
+      "revision/R1C4_E"
+    ],
+    "C5D_C4C": [
+      "original/R1C3_FULL_20261219_234624"
+    ],
+    "C5E": [
+      "original/R1C5_FULL_20261220_135818"
+    ],
+    "R2C3": [
+      "revision/R2C3_20261221_191437"
+    ],
+    "candidate_identity": [
+      "revision/R3C4"
+    ],
+    "topic_boundary": [
+      "revision/R3C5"
+    ],
+    "verification_predicates": [
+      "revision/R3C6"
+    ],
+    "C5F": [
+      "revision/R3C9"
+    ]
+  },
+  "missing_directory_candidates": [],
+  "archive_count": 20,
+  "retained_audit_files": 3,
+  "local_freeze_checks": {
+    "revision": {
+      "status": "pass",
+      "entries": 3537,
+      "matched": 3537,
+      "missing_or_mismatch": []
+    },
+    "original": {
+      "status": "pass",
+      "entries": 3537,
+      "matched": 3537,
+      "missing_or_mismatch": []
+    }
+  },
+  "c5f_check": true,
+  "potential_credential_file_count": 4046,
+  "historical_source_set_verified": true,
+  "release_status": "inventory only; not a public release or full reproduction",
+  "figure_status": "pending individual figure audit and generation mapping"
+}

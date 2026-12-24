@@ -1,0 +1,144 @@
+{
+  "allowed_site_ids": null,
+  "candidate_count": 4,
+  "candidate_ids": [
+    "deny__B3_branch_bridge_acl__B3__pbridge_42_13__publish__trusted_zone7_temperature",
+    "deny__B3_branch_bridge_acl__B3__pbridge_42_13__publish__untrusted_zone7_temperature",
+    "deny__B3_branch_bridge_acl__B3__pbridge_42_23__publish__trusted_zone7_temperature",
+    "deny__B3_branch_bridge_acl__B3__pbridge_42_23__publish__untrusted_zone7_temperature"
+  ],
+  "edit_count": 2,
+  "encoding_hard_constraints": 3,
+  "encoding_variables": 4,
+  "engine": "Z3",
+  "generated_candidate_count": 4,
+  "independent_verification": true,
+  "initial_rss_mb": 30.66015625,
+  "locality_score": 0,
+  "mode": "unpruned",
+  "path_counts": {
+    "forbidden:parallel_bad_42|parallel_sub_42|untrusted/zone7/temperature": 2,
+    "required:parallel_good_42|parallel_sub_42|trusted/zone7/temperature": 2
+  },
+  "peak_rss_delta_mb": 20.27734375,
+  "peak_rss_mb": 50.9375,
+  "pruned_candidate_count": 0,
+  "rss_samples": 3,
+  "runtime_ms": 6.628899999668647,
+  "scenario_hash": "b27a62734611dd4f0c56169a7d9a55600f220e22315a1ee9490ee1cd076d7068",
+  "selected": [
+    {
+      "broker": "B3",
+      "cost": 1,
+      "id": "deny__B3_branch_bridge_acl__B3__pbridge_42_13__publish__untrusted_zone7_temperature",
+      "operation": "publish",
+      "principal": "pbridge_42_13",
+      "site_id": "B3.branch_bridge_acl",
+      "topic_filter": "untrusted/zone7/temperature"
+    },
+    {
+      "broker": "B3",
+      "cost": 1,
+      "id": "deny__B3_branch_bridge_acl__B3__pbridge_42_23__publish__untrusted_zone7_temperature",
+      "operation": "publish",
+      "principal": "pbridge_42_23",
+      "site_id": "B3.branch_bridge_acl",
+      "topic_filter": "untrusted/zone7/temperature"
+    }
+  ],
+  "status": "sat",
+  "verification": {
+    "forbidden": [
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "untrusted/zone7/temperature",
+          "origin": "parallel_bad_42",
+          "subscriber": "parallel_sub_42"
+        },
+        "path": []
+      }
+    ],
+    "forbidden_violations": 0,
+    "required": [
+      {
+        "delivered": true,
+        "final_topic": "trusted/zone7/temperature",
+        "flow": {
+          "logical_topic_class": "trusted/zone7/temperature",
+          "origin": "parallel_good_42",
+          "subscriber": "parallel_sub_42"
+        },
+        "path": [
+          {
+            "bridge_id": null,
+            "broker": "B0",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "publish",
+            "rule_id": "a_good",
+            "topic": "trusted/zone7/temperature",
+            "visible_principal": "parallel_good_42"
+          },
+          {
+            "bridge_id": "p_42_01",
+            "broker": "B0",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a_pr_0",
+            "topic": "trusted/zone7/temperature",
+            "visible_principal": "pbridge_42_01"
+          },
+          {
+            "bridge_id": "p_42_01",
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a_pw_0",
+            "topic": "trusted/zone7/temperature",
+            "visible_principal": "pbridge_42_01"
+          },
+          {
+            "bridge_id": "p_42_13",
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a_pr_1",
+            "topic": "trusted/zone7/temperature",
+            "visible_principal": "pbridge_42_13"
+          },
+          {
+            "bridge_id": "p_42_13",
+            "broker": "B3",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a_pw_1",
+            "topic": "trusted/zone7/temperature",
+            "visible_principal": "pbridge_42_13"
+          },
+          {
+            "bridge_id": null,
+            "broker": "B3",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "deliver",
+            "rule_id": "a_sub",
+            "topic": "trusted/zone7/temperature",
+            "visible_principal": "parallel_sub_42"
+          }
+        ]
+      }
+    ],
+    "required_violations": 0,
+    "scenario_hash": "400af69e5c36baa29983ca0b75c741c2146e1a96dec953098bf09b581db13a7a",
+    "specification_holds": true
+  },
+  "weighted_cost": 2,
+  "z3_constraints": 3,
+  "z3_variables": 4
+}

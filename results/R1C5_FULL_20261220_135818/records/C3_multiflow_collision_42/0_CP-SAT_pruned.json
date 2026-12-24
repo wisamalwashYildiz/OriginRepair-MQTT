@@ -1,0 +1,139 @@
+{
+  "backend_status": "OPTIMAL",
+  "candidate_count": 2,
+  "candidate_ids": [
+    "deny__B0_publisher_acl__B0__bad0_multiflow_collision_42__publish__plant_zone1_temperature",
+    "deny__B0_publisher_acl__B0__bad1_multiflow_collision_42__publish__plant_zone1_temperature"
+  ],
+  "case": "C3_multiflow_collision_42",
+  "edit_count": 2,
+  "encoding_hard_constraints": 14,
+  "encoding_variables": 13,
+  "engine": "CP-SAT",
+  "generated_candidate_count": 3,
+  "graph_arcs": 9,
+  "graph_nodes": 12,
+  "independent_verification": true,
+  "initial_rss_mb": 81.9453125,
+  "locality_score": 0,
+  "mode": "pruned",
+  "path_counts": {
+    "forbidden:bad0_multiflow_collision_42|sub_multiflow_collision_42|plant/zone1/temperature": 1,
+    "forbidden:bad1_multiflow_collision_42|sub_multiflow_collision_42|plant/zone1/temperature": 1,
+    "required:good_multiflow_collision_42|sub_multiflow_collision_42|plant/zone1/temperature": 1
+  },
+  "peak_rss_delta_mb": 3.88671875,
+  "peak_rss_mb": 85.83203125,
+  "position": 4,
+  "pruned_candidate_count": 1,
+  "rep": 0,
+  "rss_samples": 3,
+  "runtime_ms": 4.104699999970762,
+  "scalar_objective": 8,
+  "scenario_hash": "7afd9177ad3658bdf7c133aa600bf3927d84dbc89d07ac807069fcaf77e8ea2d",
+  "selected": [
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__bad0_multiflow_collision_42__publish__plant_zone1_temperature",
+      "operation": "publish",
+      "principal": "bad0_multiflow_collision_42",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/zone1/temperature"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__bad1_multiflow_collision_42__publish__plant_zone1_temperature",
+      "operation": "publish",
+      "principal": "bad1_multiflow_collision_42",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/zone1/temperature"
+    }
+  ],
+  "status": "sat",
+  "valid": true,
+  "verification": {
+    "forbidden": [
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "plant/zone1/temperature",
+          "origin": "bad0_multiflow_collision_42",
+          "subscriber": "sub_multiflow_collision_42"
+        },
+        "path": []
+      },
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "plant/zone1/temperature",
+          "origin": "bad1_multiflow_collision_42",
+          "subscriber": "sub_multiflow_collision_42"
+        },
+        "path": []
+      }
+    ],
+    "forbidden_violations": 0,
+    "required": [
+      {
+        "delivered": true,
+        "final_topic": "plant/zone1/temperature",
+        "flow": {
+          "logical_topic_class": "plant/zone1/temperature",
+          "origin": "good_multiflow_collision_42",
+          "subscriber": "sub_multiflow_collision_42"
+        },
+        "path": [
+          {
+            "bridge_id": null,
+            "broker": "B0",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "publish",
+            "rule_id": "a_good",
+            "topic": "plant/zone1/temperature",
+            "visible_principal": "good_multiflow_collision_42"
+          },
+          {
+            "bridge_id": "c3_br_multiflow_collision_42_0_1",
+            "broker": "B0",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a_br_read_0",
+            "topic": "plant/zone1/temperature",
+            "visible_principal": "c3_bridge_multiflow_collision_42_0_1"
+          },
+          {
+            "bridge_id": "c3_br_multiflow_collision_42_0_1",
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a_br_write_0",
+            "topic": "plant/zone1/temperature",
+            "visible_principal": "c3_bridge_multiflow_collision_42_0_1"
+          },
+          {
+            "bridge_id": null,
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "deliver",
+            "rule_id": "a_sub",
+            "topic": "plant/zone1/temperature",
+            "visible_principal": "sub_multiflow_collision_42"
+          }
+        ]
+      }
+    ],
+    "required_violations": 0,
+    "scenario_hash": "b7472ee3e32fc3af0031bfdb3b42dcb519486cfe736d3ab6b065087daf46a995",
+    "specification_holds": true
+  },
+  "weighted_cost": 2,
+  "worker_wall_s": 0.5320000000001528
+}

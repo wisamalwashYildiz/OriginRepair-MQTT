@@ -1,0 +1,201 @@
+agreements,all_agree,case_id,decisions,deployment_id,index,phase,ports,scenario_hash,variant
+2,True,g001,2,c4b_001_g001_baseline,1,baseline,"{""B0"": 60228, ""B1"": 60229}",c54f5fce8788151052a45518adbf8855e62cc4915b18379baa268fb68af4bbca,collision_exact_2broker
+2,True,g001,2,c4b_001_g001_repaired,1,repaired,"{""B0"": 60254, ""B1"": 60255}",2feb32f88e8fdab3c23bd5e957eaa26d567a788a8b118db976bb5e35ce2ed035,collision_exact_2broker
+2,True,g002,2,c4b_002_g002_baseline,2,baseline,"{""B0"": 60280, ""B1"": 60281, ""B2"": 60282}",8c6b2842aa6ba0fbd077a0db9f72d1f1e36da41a40e85698476633d0914d8b2b,collision_exact_3broker
+2,True,g002,2,c4b_002_g002_repaired,2,repaired,"{""B0"": 60308, ""B1"": 60309, ""B2"": 60310}",8c4dbea7138e5635324ff22f68817486ec4d457fcdb5f5125d44869fd5ff5227,collision_exact_3broker
+2,True,g003,2,c4b_003_g003_baseline,3,baseline,"{""B0"": 60338, ""B1"": 60339, ""B2"": 60340, ""B3"": 60341}",253f37420697ee154a74160e9d9351d69c3b54799043d78cf9b0d03f1f4f297f,collision_exact_4broker
+2,True,g003,2,c4b_003_g003_repaired,3,repaired,"{""B0"": 60371, ""B1"": 60372, ""B2"": 60373, ""B3"": 60374}",717a6ec4f557f89805e337d5ffd75a455ccb067d5d84992cc71e51d001169f23,collision_exact_4broker
+2,True,g004,2,c4b_004_g004_baseline,4,baseline,"{""B0"": 60405, ""B1"": 60406}",71703cf6462e39b9e9830ec7cb114891254b129fb62706574901506671be68fb,collision_plus_2broker
+2,True,g004,2,c4b_004_g004_repaired,4,repaired,"{""B0"": 60430, ""B1"": 60431}",d0529583cf32de36c198663b7cc55bbb60a426c5596ded15d193f7bdb2257124,collision_plus_2broker
+2,True,g005,2,c4b_005_g005_baseline,5,baseline,"{""B0"": 60455, ""B1"": 60456, ""B2"": 60457}",4fdbcea5588699f0c70a88701efcad64469361a33b9b6e0a7217586a260bdf64,collision_hash_3broker
+2,True,g005,2,c4b_005_g005_repaired,5,repaired,"{""B0"": 60484, ""B1"": 60485, ""B2"": 60486}",5ea0fd303ed655c2d49a2e3727bd45f7698fe791b160c511afe4634fa0d0bc0c,collision_hash_3broker
+2,True,g006,2,c4b_006_g006_baseline,6,baseline,"{""B0"": 60515, ""B1"": 60516}",9e57e07dc240f1e4e8246bfcc5c44d042ba741a2fda12668c0303b73c360dd13,collision_rewrite_2broker
+2,True,g006,2,c4b_006_g006_repaired,6,repaired,"{""B0"": 61026, ""B1"": 61027}",aaa5633b631664eae02abb10ba4c17bac34f7941d3f7cf6c35b256f82d810877,collision_rewrite_2broker
+2,True,g007,2,c4b_007_g007_baseline,7,baseline,"{""B0"": 61052, ""B1"": 61053}",f0c5c8ff592293c569e4a3529728e0b86367101937ec1f0d1cec877e57add570,separable_plain_2broker
+2,True,g007,2,c4b_007_g007_repaired,7,repaired,"{""B0"": 61077, ""B1"": 61078}",72c38da7a2077a4f5844655c8ba578d0587e5bebab473348123f87761ff0a65b,separable_plain_2broker
+2,True,g008,2,c4b_008_g008_baseline,8,baseline,"{""B0"": 61103, ""B1"": 61104, ""B2"": 61105}",24d5e96dbf2c8f324d645ca67efe95dbc6c5292acb771f6dda5408308332b8ec,separable_plain_3broker
+2,True,g008,2,c4b_008_g008_repaired,8,repaired,"{""B0"": 61146, ""B1"": 61147, ""B2"": 61148}",993016d7c037616f2bed1086fef93bb105c3900a6acd16452245b068b95c88f9,separable_plain_3broker
+2,True,g009,2,c4b_009_g009_baseline,9,baseline,"{""B0"": 61176, ""B1"": 61177}",fe693bfb8cc730221113ee7fb79d1f233eb1734fde48d1a24558134282275a91,separable_rewrite_2broker
+2,True,g009,2,c4b_009_g009_repaired,9,repaired,"{""B0"": 61200, ""B1"": 61201}",2cfa657cfe7d2913d1b390dd9706be0c46d015f9ef0e745f5106bd03d7d7aff4,separable_rewrite_2broker
+2,True,g010,2,c4b_010_g010_baseline,10,baseline,"{""B0"": 57197, ""B1"": 57198, ""B2"": 57199}",7555d6ce15fcde9d05b0c29586062fae63c21d2dc8ee5d82e281adcb064a9915,separable_wildcard_3broker
+2,True,g010,2,c4b_010_g010_repaired,10,repaired,"{""B0"": 57226, ""B1"": 57227, ""B2"": 57228}",3b4278a67847b1d7bd961ca98cf45eef68ae85321736ed8cadb4e310ff03d27b,separable_wildcard_3broker
+2,True,g011,2,c4b_011_g011_baseline,11,baseline,"{""B0"": 57255, ""B1"": 57256}",bb2fed981144c23eacc666024b06ec6788a87b449e0aaf25d0b3e0056a5afcbc,collision_exact_2broker
+2,True,g011,2,c4b_011_g011_repaired,11,repaired,"{""B0"": 60971, ""B1"": 60972}",34d35140e6cc35055a006eaa0894245e559015775fa6327fbed8e17ee423cbac,collision_exact_2broker
+2,True,g012,2,c4b_012_g012_baseline,12,baseline,"{""B0"": 60195, ""B1"": 60196, ""B2"": 60197}",c9c55ad494d4ef69e0a56e06d4414f2eb3848c197305ae89613ba31c0c9121fa,collision_exact_3broker
+2,True,g012,2,c4b_012_g012_repaired,12,repaired,"{""B0"": 57894, ""B1"": 57895, ""B2"": 57896}",07f5f8a12d13062a3adecbb719a18b4c484f93b9fedc17949510c5efbad6e92f,collision_exact_3broker
+2,True,g013,2,c4b_013_g013_baseline,13,baseline,"{""B0"": 50379, ""B1"": 50380, ""B2"": 50381, ""B3"": 50382}",35b3db17f23288507818ae4b801792c25884de04a897ee83d45c01f3021f4a23,collision_exact_4broker
+2,True,g013,2,c4b_013_g013_repaired,13,repaired,"{""B0"": 50414, ""B1"": 50415, ""B2"": 50416, ""B3"": 50417}",c207a3d34d6e857192d32f8fd19a9592bbd2fed4a6af59fb2700929fda136151,collision_exact_4broker
+2,True,g014,2,c4b_014_g014_baseline,14,baseline,"{""B0"": 59410, ""B1"": 59411}",b0050ad46e4407b79eab7769f0a3a9a1f727f936f226d02fe5ab5dbae2108a01,collision_plus_2broker
+2,True,g014,2,c4b_014_g014_repaired,14,repaired,"{""B0"": 59435, ""B1"": 59436}",5ad367c85716702a8e99ea3406396d13707dd503f76bee2eb0cf7c5d8ff125c9,collision_plus_2broker
+2,True,g015,2,c4b_015_g015_baseline,15,baseline,"{""B0"": 58154, ""B1"": 58155, ""B2"": 58156}",94e62f7c5b751761ca13beb230003a1a24b597a0fdce951b1b937270ec12f908,collision_hash_3broker
+2,True,g015,2,c4b_015_g015_repaired,15,repaired,"{""B0"": 58183, ""B1"": 58184, ""B2"": 58185}",668a8e8bf4a207e1ea25c49b1f954eba4c6fcb55e4c02a43dd26458f56dd614e,collision_hash_3broker
+2,True,g016,2,c4b_016_g016_baseline,16,baseline,"{""B0"": 64013, ""B1"": 64014}",b15e0fc7d21cf0afd84bb08405858e76e8e984cbf954db27e28aa4907f66d8b8,collision_rewrite_2broker
+2,True,g016,2,c4b_016_g016_repaired,16,repaired,"{""B0"": 64040, ""B1"": 64041}",8bff534fad65438bf286b271a84eeaf43f3b598b69f0c0a35caf76e2eb454863,collision_rewrite_2broker
+2,True,g017,2,c4b_017_g017_baseline,17,baseline,"{""B0"": 64067, ""B1"": 64068}",98f221c3ebf3ad28a1d96ca5cc129e422d2675b7300c5c9822cf0c5ca85fee04,separable_plain_2broker
+2,True,g017,2,c4b_017_g017_repaired,17,repaired,"{""B0"": 64092, ""B1"": 64093}",20c556e2fe8715e81cfe1e24e6843afa52516a629e71ed23db8945ee2d098212,separable_plain_2broker
+2,True,g018,2,c4b_018_g018_baseline,18,baseline,"{""B0"": 64118, ""B1"": 64119, ""B2"": 64120}",1e7cf19fd326fcd08ced39eb78b9457a20542e9f8d1eaee3dd9e63cd26d90741,separable_plain_3broker
+2,True,g018,2,c4b_018_g018_repaired,18,repaired,"{""B0"": 64152, ""B1"": 64153, ""B2"": 64154}",490f9abd575fe158e4371571b3b38e01e07e5b5a509abea8793f03afb6de1c81,separable_plain_3broker
+2,True,g019,2,c4b_019_g019_baseline,19,baseline,"{""B0"": 51873, ""B1"": 51874}",07d49cd3ce11ce7a44acef12ce31ae3da8569ef491a1e91c55a9dc5518a92801,separable_rewrite_2broker
+2,True,g019,2,c4b_019_g019_repaired,19,repaired,"{""B0"": 51899, ""B1"": 51900}",6da018f18634d17ccced6e670e9152c1bdcbbe5b33bc6eadd7fa18b01644e86a,separable_rewrite_2broker
+2,True,g020,2,c4b_020_g020_baseline,20,baseline,"{""B0"": 51924, ""B1"": 51925, ""B2"": 51926}",58ebdfe8455d6b4f21256117d7216e67a5575bea59718ec22254082141b9a0cf,separable_wildcard_3broker
+2,True,g020,2,c4b_020_g020_repaired,20,repaired,"{""B0"": 51953, ""B1"": 51954, ""B2"": 51955}",3ba6d1b15cc64fcb9b91a209b6c3071fb5bd19c161f59c328f3f431f752de9cd,separable_wildcard_3broker
+2,True,g021,2,c4b_021_g021_baseline,21,baseline,"{""B0"": 51990, ""B1"": 51991}",76f6dfc887f78ff86c87a9933833fa14ba40b1bb69f73c9da05c75e027624bfe,collision_exact_2broker
+2,True,g021,2,c4b_021_g021_repaired,21,repaired,"{""B0"": 52014, ""B1"": 52015}",dd4a769539536ecbf465594d0ae6b524fd3655aefd976a3aa0a8427339b69fa8,collision_exact_2broker
+2,True,g022,2,c4b_022_g022_baseline,22,baseline,"{""B0"": 52040, ""B1"": 52041, ""B2"": 52042}",020c210a8db3108666f66c7dfdd08b673857a71456cbdd83726af6d1d80aff9c,collision_exact_3broker
+2,True,g022,2,c4b_022_g022_repaired,22,repaired,"{""B0"": 51487, ""B1"": 51488, ""B2"": 51489}",09d946bfc15b453bb0f79c925ab8484bb552c1e0cc7681002e8b8fc71bf2aacf,collision_exact_3broker
+2,True,g023,2,c4b_023_g023_baseline,23,baseline,"{""B0"": 51518, ""B1"": 51519, ""B2"": 51520, ""B3"": 51521}",893718b97285f02f72d4c86bf3132206f89ac3c44fe25db9d094536a734f570e,collision_exact_4broker
+2,True,g023,2,c4b_023_g023_repaired,23,repaired,"{""B0"": 51551, ""B1"": 51552, ""B2"": 51553, ""B3"": 51554}",2d96597d6d7cc4f8df3a43375a65820ea0f2fb5ab0565c59df827d660bdcd540,collision_exact_4broker
+2,True,g024,2,c4b_024_g024_baseline,24,baseline,"{""B0"": 51589, ""B1"": 51590}",ca645063220b4d0b2b7fc97e3298f67c713e9ffcd9ebcb027427ebef1eab9840,collision_plus_2broker
+2,True,g024,2,c4b_024_g024_repaired,24,repaired,"{""B0"": 51615, ""B1"": 51616}",2f5f5677a22631970676d5f2ea7fbcdb4d46f19b87cab1a3de7b64a37d8bd239,collision_plus_2broker
+2,True,g025,2,c4b_025_g025_baseline,25,baseline,"{""B0"": 51642, ""B1"": 51643, ""B2"": 51644}",cfdb2aaaabf0a52885f6181a79c830514af57f269b9640c94f2d6877bda3603b,collision_hash_3broker
+2,True,g025,2,c4b_025_g025_repaired,25,repaired,"{""B0"": 51672, ""B1"": 51673, ""B2"": 51674}",a551a1a052f9fe555d6e41544dcad133c438f8c4b03b9ab0a4e98be1a3dfc86b,collision_hash_3broker
+2,True,g026,2,c4b_026_g026_baseline,26,baseline,"{""B0"": 50362, ""B1"": 50363}",4c2d834c22a390cd5ab8ef0b0907b39a6e40e35225d8c6f97b785ff344ed0055,collision_rewrite_2broker
+2,True,g026,2,c4b_026_g026_repaired,26,repaired,"{""B0"": 50388, ""B1"": 50389}",56bd8d407c07ca52f77b762641252fe2076b7872ee81016abfb54ff9f63ac6ca,collision_rewrite_2broker
+2,True,g027,2,c4b_027_g027_baseline,27,baseline,"{""B0"": 50413, ""B1"": 50414}",627b9a711aa5b238959dc70e3bbd949998ca9cc138c01314b68ec514f9785d01,separable_plain_2broker
+2,True,g027,2,c4b_027_g027_repaired,27,repaired,"{""B0"": 50440, ""B1"": 50441}",ef638d2c65958805146fb7a6a3a2424983c702718a51c5fe7bccfb1387e6f1bd,separable_plain_2broker
+2,True,g028,2,c4b_028_g028_baseline,28,baseline,"{""B0"": 50468, ""B1"": 50469, ""B2"": 50470}",811ed234f506ca0a6f3a21251198d33a991e8a5d708652ec3f3bc464e95baa9b,separable_plain_3broker
+2,True,g028,2,c4b_028_g028_repaired,28,repaired,"{""B0"": 59476, ""B1"": 59477, ""B2"": 59478}",7da1f04e824fda243a6fdc251cb23cba3c0fe84ae52caee8cd08064229a4351c,separable_plain_3broker
+2,True,g029,2,c4b_029_g029_baseline,29,baseline,"{""B0"": 59506, ""B1"": 59507}",262e72525d16946a70e05e971abeb4d896a37e0868dabafca33978d60a72d872,separable_rewrite_2broker
+2,True,g029,2,c4b_029_g029_repaired,29,repaired,"{""B0"": 59534, ""B1"": 59535}",43d04f7322feb3d8a6c77a32f4a4752d535f3020214ac46c7529c202a0f13100,separable_rewrite_2broker
+2,True,g030,2,c4b_030_g030_baseline,30,baseline,"{""B0"": 59559, ""B1"": 59560, ""B2"": 59561}",bd05e2f579d1f6eba8a06cf050e55d0a1ae4c97b42f21feba6647d57bd94c1cf,separable_wildcard_3broker
+2,True,g030,2,c4b_030_g030_repaired,30,repaired,"{""B0"": 59588, ""B1"": 59589, ""B2"": 59590}",b9ffa30f721ca6c60142821dcd75781f5abb10dd646a40389b7795c050084691,separable_wildcard_3broker
+2,True,g031,2,c4b_031_g031_baseline,31,baseline,"{""B0"": 59618, ""B1"": 59619}",ba662396a12ef872bd391858778d54d9645ca21eb533ab86e1e4abee33570dc9,collision_exact_2broker
+2,True,g031,2,c4b_031_g031_repaired,31,repaired,"{""B0"": 59642, ""B1"": 59643}",3ebc65b91ae2b66b31616ae47b8d71bca6dbe485b66260aa3609b1bdbca228aa,collision_exact_2broker
+2,True,g032,2,c4b_032_g032_baseline,32,baseline,"{""B0"": 59668, ""B1"": 59669, ""B2"": 59670}",ace4da6cc27aebf467e91cb60f67b91b86e6d7aded848203cab88bb92d892f06,collision_exact_3broker
+2,True,g032,2,c4b_032_g032_repaired,32,repaired,"{""B0"": 59697, ""B1"": 59698, ""B2"": 59699}",f45244e871ecf4fad13fbad96c0c8de53b2b2109dd18a0b058b301a6ac948649,collision_exact_3broker
+2,True,g033,2,c4b_033_g033_baseline,33,baseline,"{""B0"": 59733, ""B1"": 59734, ""B2"": 59735, ""B3"": 59736}",8c33c76abd9d1410fbcbc4b662d7fe13f18dc5a3ce09281a795deb30b50ff266,collision_exact_4broker
+2,True,g033,2,c4b_033_g033_repaired,33,repaired,"{""B0"": 53822, ""B1"": 53823, ""B2"": 53824, ""B3"": 53825}",049ea16e1cf6c28da62cdac68afddc77f7fb4e85f70d479e2482a48f9deedfdd,collision_exact_4broker
+2,True,g034,2,c4b_034_g034_baseline,34,baseline,"{""B0"": 53856, ""B1"": 53857}",77675e53d91484adcebb628f29e4488ed82d08a60361fdac6fd378b0c89f5530,collision_plus_2broker
+2,True,g034,2,c4b_034_g034_repaired,34,repaired,"{""B0"": 53881, ""B1"": 53882}",4926bc2721323341ec272f33ac6f412f475601365b6fbb53e4cfeb5c300a14a8,collision_plus_2broker
+2,True,g035,2,c4b_035_g035_baseline,35,baseline,"{""B0"": 53906, ""B1"": 53907, ""B2"": 53908}",db9e82818f98ae9d3534a4272e13f0de47085185a351b83d379aa9c92cdc3ff0,collision_hash_3broker
+2,True,g035,2,c4b_035_g035_repaired,35,repaired,"{""B0"": 64296, ""B1"": 64297, ""B2"": 64298}",388ebf47f7f04f14d48ec908a8fadc86a5274f8f1703f8636863f89f8afb4036,collision_hash_3broker
+2,True,g036,2,c4b_036_g036_baseline,36,baseline,"{""B0"": 61416, ""B1"": 61417}",afa8fa9646616038d492fafe666fd9d8f3434edd3fbc0dc7868518dc89a6b4da,collision_rewrite_2broker
+2,True,g036,2,c4b_036_g036_repaired,36,repaired,"{""B0"": 62067, ""B1"": 62068}",e944676666f568868425e01288aa582a1e13c74692cf9beb739186b3ed10e522,collision_rewrite_2broker
+2,True,g037,2,c4b_037_g037_baseline,37,baseline,"{""B0"": 62092, ""B1"": 62093}",4e37924b7fdc5fb93438e740e2a7c17896ceef51c5c31183c362456ceb030297,separable_plain_2broker
+2,True,g037,2,c4b_037_g037_repaired,37,repaired,"{""B0"": 62117, ""B1"": 62118}",cce7c9b5bdfdfc457695d904e948632c40abab9262ee878364d0c17e3f29e89a,separable_plain_2broker
+2,True,g038,2,c4b_038_g038_baseline,38,baseline,"{""B0"": 59029, ""B1"": 59030, ""B2"": 59031}",4755fcea6278a3dc838b90d3ebdc0d2f451562b9c73da91826ea4974aa076c5b,separable_plain_3broker
+2,True,g038,2,c4b_038_g038_repaired,38,repaired,"{""B0"": 59060, ""B1"": 59061, ""B2"": 59062}",7126b28260a60afaedc8cfe6441cd3755f05a336b1b7872c963d5618d7d8882d,separable_plain_3broker
+2,True,g039,2,c4b_039_g039_baseline,39,baseline,"{""B0"": 59090, ""B1"": 59091}",803acf4526ccc8d5119ebf9afd42c392cef7f467fab4c00832c4a7a9a39ea2ac,separable_rewrite_2broker
+2,True,g039,2,c4b_039_g039_repaired,39,repaired,"{""B0"": 59114, ""B1"": 59115}",9f833693bbdf7fa9f163d426114e51b1abac01c34875e3a9d1cb2f4ee2e69945,separable_rewrite_2broker
+2,True,g040,2,c4b_040_g040_baseline,40,baseline,"{""B0"": 59140, ""B1"": 59141, ""B2"": 59142}",003bb16d251afb180e3952760426a6ed5913cdf7d42ba68ce7b2046cea10f801,separable_wildcard_3broker
+2,True,g040,2,c4b_040_g040_repaired,40,repaired,"{""B0"": 59170, ""B1"": 59171, ""B2"": 59172}",36c652950f357a438fa7490a90b6bf838a653f6df73ac3c5d4a1b92a1a14cc17,separable_wildcard_3broker
+2,True,g041,2,c4b_041_g041_baseline,41,baseline,"{""B0"": 59199, ""B1"": 59200}",ab6917c7bba977415e232db72446ae01d70aaab57b664e5e6ba839a1f196820f,collision_exact_2broker
+2,True,g041,2,c4b_041_g041_repaired,41,repaired,"{""B0"": 59224, ""B1"": 59225}",59c62ea74aa0886625e695ec9a2975e19a53315ed8c173cb3f76cb418edc8ce7,collision_exact_2broker
+2,True,g042,2,c4b_042_g042_baseline,42,baseline,"{""B0"": 59249, ""B1"": 59250, ""B2"": 59251}",315be72fe04af9cffeb45e0f7cc65d2317914be4908b9040b06416651a46b1c0,collision_exact_3broker
+2,True,g042,2,c4b_042_g042_repaired,42,repaired,"{""B0"": 59278, ""B1"": 59280, ""B2"": 59281}",3931e40bb922ade16da6938387720a0f2fd68a8dcbc2cb5de68ed04bddd7d6c1,collision_exact_3broker
+2,True,g043,2,c4b_043_g043_baseline,43,baseline,"{""B0"": 53072, ""B1"": 53073, ""B2"": 53074, ""B3"": 53075}",0974035b776b879a0b927ac737858e9465a7128224e53af11abfdeeda0e2db06,collision_exact_4broker
+2,True,g043,2,c4b_043_g043_repaired,43,repaired,"{""B0"": 53105, ""B1"": 53106, ""B2"": 53107, ""B3"": 53108}",152eeed308a9228f8006adbf318199e41656387a871c326ccc7b842ae89f0c85,collision_exact_4broker
+2,True,g044,2,c4b_044_g044_baseline,44,baseline,"{""B0"": 53139, ""B1"": 53140}",84a143769bf2ac35a58aa80549af89c7ea56faf92ddccdc72bdb003e147380fe,collision_plus_2broker
+2,True,g044,2,c4b_044_g044_repaired,44,repaired,"{""B0"": 53164, ""B1"": 53165}",53c5d40f543e1ddd0c9608209d63a017e6ec8837c13d23426ba7e934afec506c,collision_plus_2broker
+2,True,g045,2,c4b_045_g045_baseline,45,baseline,"{""B0"": 53189, ""B1"": 53190, ""B2"": 53191}",1ae9839a7fad55e36ee12be08745473312586fad0b84a09753c01c95ebfcc695,collision_hash_3broker
+2,True,g045,2,c4b_045_g045_repaired,45,repaired,"{""B0"": 53218, ""B1"": 53219, ""B2"": 53220}",267b849e7291ed0916e39a812f4367aa8a8494cfc879b3702e3a05cfe85b3387,collision_hash_3broker
+2,True,g046,2,c4b_046_g046_baseline,46,baseline,"{""B0"": 53249, ""B1"": 53250}",08bf0a2869e0ae0a6ed5f9a1cc4d057d999fc2d34c8dd2bfc81720e6be45e004,collision_rewrite_2broker
+2,True,g046,2,c4b_046_g046_repaired,46,repaired,"{""B0"": 53273, ""B1"": 53274}",586034d9888cc119ce5d07e37a4632acc052b5896b26bd9b06538c3eae60fbe4,collision_rewrite_2broker
+2,True,g047,2,c4b_047_g047_baseline,47,baseline,"{""B0"": 53299, ""B1"": 53300}",b2c3c8786265bcbcfa5edad9801440c084752369e1fde807fc004ed98c673aaa,separable_plain_2broker
+2,True,g047,2,c4b_047_g047_repaired,47,repaired,"{""B0"": 53323, ""B1"": 53324}",7b61a0882e52848a742a6014979227b387833ead11af076c1a9f37e2c1fb47e8,separable_plain_2broker
+2,True,g048,2,c4b_048_g048_baseline,48,baseline,"{""B0"": 53349, ""B1"": 53350, ""B2"": 53351}",f594ae96c045afe16acb18315c93a6563f4f02a7c9701056fe85d6a968679f58,separable_plain_3broker
+2,True,g048,2,c4b_048_g048_repaired,48,repaired,"{""B0"": 53378, ""B1"": 53379, ""B2"": 53380}",a864fd4f1e6f6bcc227fca9694d7fc1cb237195e50d6fa9f99529ea54bb50a01,separable_plain_3broker
+2,True,g049,2,c4b_049_g049_baseline,49,baseline,"{""B0"": 53408, ""B1"": 53409}",d4aa99c3b738555764c622566216ce3554aed2dee46bba6ab01d9ce735c7adf4,separable_rewrite_2broker
+2,True,g049,2,c4b_049_g049_repaired,49,repaired,"{""B0"": 56102, ""B1"": 56103}",b14eca74f33a13590127d054ea685721979f5ed87fd298953b543c8542494b00,separable_rewrite_2broker
+2,True,g050,2,c4b_050_g050_baseline,50,baseline,"{""B0"": 63748, ""B1"": 63749, ""B2"": 63750}",7bdd8ce9139043171b1829f707b2d386c102314d02361672f931bada11fe0877,separable_wildcard_3broker
+2,True,g050,2,c4b_050_g050_repaired,50,repaired,"{""B0"": 63778, ""B1"": 63779, ""B2"": 63780}",85e6b8a1ef737f7cd9b13a6437418252f3827f908df99b2985238f39c605188d,separable_wildcard_3broker
+2,True,g051,2,c4b_051_g051_baseline,51,baseline,"{""B0"": 63807, ""B1"": 63808}",0f98b0af3cd83161bda6ca0e760f80319c2fa801d9db945bf23d46ef2a0794d3,collision_exact_2broker
+2,True,g051,2,c4b_051_g051_repaired,51,repaired,"{""B0"": 63832, ""B1"": 63833}",0fdf2a5b04cd056c88150994bb163df4f3de294cfc7cd8ade6b155587653cf8d,collision_exact_2broker
+2,True,g052,2,c4b_052_g052_baseline,52,baseline,"{""B0"": 63857, ""B1"": 63858, ""B2"": 63859}",bd74b7bf4883ad9a627251b70a8d10cc0fc23c525ba41d7a50fa1db95176c852,collision_exact_3broker
+2,True,g052,2,c4b_052_g052_repaired,52,repaired,"{""B0"": 63886, ""B1"": 63887, ""B2"": 63888}",1eea7f5c6bc25c709cf95de4577ce8020ba3a7efd9e11fa024a246cfdaf30cc2,collision_exact_3broker
+2,True,g053,2,c4b_053_g053_baseline,53,baseline,"{""B0"": 63921, ""B1"": 63922, ""B2"": 63923, ""B3"": 63924}",c1c501617914847c4f3e5a0e78b371c57113af56ab3245508b58a219047e925f,collision_exact_4broker
+2,True,g053,2,c4b_053_g053_repaired,53,repaired,"{""B0"": 63956, ""B1"": 63957, ""B2"": 63958, ""B3"": 63959}",9d652f890ef5d36037fa3eb5a1d4cf337e5d877059eaa91bcd096c57fe047d60,collision_exact_4broker
+2,True,g054,2,c4b_054_g054_baseline,54,baseline,"{""B0"": 63990, ""B1"": 63991}",2350efd43cd323fe88044e583850c5de8bce3991ed265f3e4d08f7fb98de02ea,collision_plus_2broker
+2,True,g054,2,c4b_054_g054_repaired,54,repaired,"{""B0"": 64016, ""B1"": 64017}",17d8c56e914fa71efc96500260e565e31c166e3a2a8f738dec3e03a1061aa580,collision_plus_2broker
+2,True,g055,2,c4b_055_g055_baseline,55,baseline,"{""B0"": 58816, ""B1"": 58817, ""B2"": 58818}",74fbbc4516f5bb4f0f4838906d4d69cfa8d35bcfe20a8915f4f28d2a75239d5f,collision_hash_3broker
+2,True,g055,2,c4b_055_g055_repaired,55,repaired,"{""B0"": 58845, ""B1"": 58846, ""B2"": 58847}",b674d1a0b316f50c250c44fe2634cb6c002096ffa7e5438484000ab0330580f1,collision_hash_3broker
+2,True,g056,2,c4b_056_g056_baseline,56,baseline,"{""B0"": 58876, ""B1"": 58877}",4a51630f20779b4722d29a872eceb84e0156b815eb9b0ac9decae99925d2d579,collision_rewrite_2broker
+2,True,g056,2,c4b_056_g056_repaired,56,repaired,"{""B0"": 58900, ""B1"": 58901}",27e976ebac187e41cf071c63c4b85e5655aafb512152726a346bde8a5c76636d,collision_rewrite_2broker
+2,True,g057,2,c4b_057_g057_baseline,57,baseline,"{""B0"": 58928, ""B1"": 58929}",ffaa8992f4920c265745df45412e88559534da4169a22e94f34ec3e247304e3d,separable_plain_2broker
+2,True,g057,2,c4b_057_g057_repaired,57,repaired,"{""B0"": 53391, ""B1"": 53392}",9bc9bb9b9419f7cafe603c9f92e38b6f50502df85d3dd08392b8b90e94f6fe39,separable_plain_2broker
+2,True,g058,2,c4b_058_g058_baseline,58,baseline,"{""B0"": 53433, ""B1"": 53434, ""B2"": 53435}",19679a96b6a5dd820876c344641537b577a90f1fdfbaf09cb06cb2e9d07e03f9,separable_plain_3broker
+2,True,g058,2,c4b_058_g058_repaired,58,repaired,"{""B0"": 53463, ""B1"": 53464, ""B2"": 53465}",797a7bdbb602df481ad24ded621ff7afbbd33e4fc290450dc0cbe30c250cde7b,separable_plain_3broker
+2,True,g059,2,c4b_059_g059_baseline,59,baseline,"{""B0"": 53492, ""B1"": 53493}",5cd8094707fd76fe1a1447a405132a04b08d3f5dee55936c23d1af6d84925984,separable_rewrite_2broker
+2,True,g059,2,c4b_059_g059_repaired,59,repaired,"{""B0"": 53517, ""B1"": 53518}",e477dfa9d6e87882d4d09d2490bcf2cc55c84d739b8bc375c82305f399098b3b,separable_rewrite_2broker
+2,True,g060,2,c4b_060_g060_baseline,60,baseline,"{""B0"": 60499, ""B1"": 60500, ""B2"": 60501}",f998bda236d3bebf208149014d04b6794ece99fda65fa79a68e810b654649606,separable_wildcard_3broker
+2,True,g060,2,c4b_060_g060_repaired,60,repaired,"{""B0"": 60528, ""B1"": 60529, ""B2"": 60530}",11ef8880bc1013df7f9192244c30490388e3fc02d3b5035f16e995467ea67860,separable_wildcard_3broker
+2,True,g061,2,c4b_061_g061_baseline,61,baseline,"{""B0"": 60558, ""B1"": 60559}",0e90b9312763bcaa7cc8db11a9038c298333a65954da8d74896b516ab3430acf,collision_exact_2broker
+2,True,g061,2,c4b_061_g061_repaired,61,repaired,"{""B0"": 60583, ""B1"": 60584}",2691900dfd2a8e5b6acf39d2b1358b669a6df07b1d961f1985b9f4574254d859,collision_exact_2broker
+2,True,g062,2,c4b_062_g062_baseline,62,baseline,"{""B0"": 52093, ""B1"": 52094, ""B2"": 52095}",d94ae9bb45c0b4d0d268a3aa144ab61c455418332c26951497f08aee1c0f1789,collision_exact_3broker
+2,True,g062,2,c4b_062_g062_repaired,62,repaired,"{""B0"": 52123, ""B1"": 52124, ""B2"": 52125}",452ebb36b45a4a0f76590d141ae1dad4aa20b3978e9e4fe6705271e33da7b1b9,collision_exact_3broker
+2,True,g063,2,c4b_063_g063_baseline,63,baseline,"{""B0"": 58170, ""B1"": 58171, ""B2"": 58172, ""B3"": 58173}",32e4d9a027b2d1864adf3baf9c9e3ac9c78bcc6f2fe733e18de8b134a2b0d8f2,collision_exact_4broker
+2,True,g063,2,c4b_063_g063_repaired,63,repaired,"{""B0"": 58203, ""B1"": 58204, ""B2"": 58205, ""B3"": 58206}",6499f6c77da2e1c9076729dcb20e227c046718cd31a676fada3af9fa50fb14e1,collision_exact_4broker
+2,True,g064,2,c4b_064_g064_baseline,64,baseline,"{""B0"": 58237, ""B1"": 58238}",97b9ea378f19ad6a25526e83fcc9ad2d1a69dd668c86bdffb2b4751977b0dfe6,collision_plus_2broker
+2,True,g064,2,c4b_064_g064_repaired,64,repaired,"{""B0"": 58261, ""B1"": 58262}",d794919ab854551cda1985a63b8ca349ffff8c1f379431018694f875a0c44451,collision_plus_2broker
+2,True,g065,2,c4b_065_g065_baseline,65,baseline,"{""B0"": 58287, ""B1"": 58288, ""B2"": 58289}",631b5021eb162e7fb239932799c866ef31a77c56d1175e65551a645cc2281fc7,collision_hash_3broker
+2,True,g065,2,c4b_065_g065_repaired,65,repaired,"{""B0"": 58316, ""B1"": 58317, ""B2"": 58318}",da12f1f90c806af5cf7275996a7939b7104c0cafc5d61e9bef12abdc47fe52b8,collision_hash_3broker
+2,True,g066,2,c4b_066_g066_baseline,66,baseline,"{""B0"": 58345, ""B1"": 58346}",6c5bd90013fae3830d830927da8e623010d02ceba1a1ab6526400ecb16929de4,collision_rewrite_2broker
+2,True,g066,2,c4b_066_g066_repaired,66,repaired,"{""B0"": 58370, ""B1"": 58371}",a31eb6264f114c79539d596a7cee1e7d81325f6e24dab754d8815894e17e7963,collision_rewrite_2broker
+2,True,g067,2,c4b_067_g067_baseline,67,baseline,"{""B0"": 61611, ""B1"": 61612}",24107b1cd5f781d152d640f1046893a487875082ff0dd6d5f655c3914adae891,separable_plain_2broker
+2,True,g067,2,c4b_067_g067_repaired,67,repaired,"{""B0"": 61636, ""B1"": 61637}",657fba997b7643a1c5a1a4a1cc09b09d113478a0084cf5fa6be6e995ae43ac88,separable_plain_2broker
+2,True,g068,2,c4b_068_g068_baseline,68,baseline,"{""B0"": 61661, ""B1"": 61662, ""B2"": 61663}",14e8546ef2d811e1a088e5e19f92612dc4ae153786da400a7e3f0be9fc140d67,separable_plain_3broker
+2,True,g068,2,c4b_068_g068_repaired,68,repaired,"{""B0"": 61691, ""B1"": 61692, ""B2"": 61693}",29e8ad3ab8551073b30d3bbc28359476a0e2d763ea4357c5a48409ad5330ae79,separable_plain_3broker
+2,True,g069,2,c4b_069_g069_baseline,69,baseline,"{""B0"": 61722, ""B1"": 61723}",03e4c50146c6756312beed8567c37757a3c50dc30ed559e5c16ce72c71b62cff,separable_rewrite_2broker
+2,True,g069,2,c4b_069_g069_repaired,69,repaired,"{""B0"": 61747, ""B1"": 61748}",053aae28d4d253b081c434a0751303af81a284c8b5bdbae638b264fc574459a4,separable_rewrite_2broker
+2,True,g070,2,c4b_070_g070_baseline,70,baseline,"{""B0"": 61772, ""B1"": 61773, ""B2"": 61774}",32ccde890fbf9e09b4ad069111369da70ea324e8185f277e85f04fdbdcad4b49,separable_wildcard_3broker
+2,True,g070,2,c4b_070_g070_repaired,70,repaired,"{""B0"": 61801, ""B1"": 61802, ""B2"": 61803}",998e6e9b3a924a9d2b06409bd1474c5f5712a1cf450bb4862115f4e586b1d0bd,separable_wildcard_3broker
+2,True,g071,2,c4b_071_g071_baseline,71,baseline,"{""B0"": 61831, ""B1"": 61832}",d77bf16c8001285bc73cd0c3a073cccebe2359f87cf4fe67eac5de9a26a7d80a,collision_exact_2broker
+2,True,g071,2,c4b_071_g071_repaired,71,repaired,"{""B0"": 61855, ""B1"": 61856}",3d333c2caf83f86436672797b347c71926a5c551110a386c0e71871d5d538637,collision_exact_2broker
+2,True,g072,2,c4b_072_g072_baseline,72,baseline,"{""B0"": 62644, ""B1"": 62645, ""B2"": 62646}",af72f5c8851218106d887a3d5b4f7af5d5d6f89916d1f7a2ca7d071f51656cc4,collision_exact_3broker
+2,True,g072,2,c4b_072_g072_repaired,72,repaired,"{""B0"": 62673, ""B1"": 62674, ""B2"": 62675}",f80bf533d231baa3e49a2e6dc5fa23299c7d7feb1f41c0e8863d09c4fa56b0fd,collision_exact_3broker
+2,True,g073,2,c4b_073_g073_baseline,73,baseline,"{""B0"": 62702, ""B1"": 62703, ""B2"": 62704, ""B3"": 62705}",fb567f63859518eb3bb3de9380795e726de02ccb90d6f945d6fcea6cda25464c,collision_exact_4broker
+2,True,g073,2,c4b_073_g073_repaired,73,repaired,"{""B0"": 62736, ""B1"": 62737, ""B2"": 62738, ""B3"": 62739}",f3b05cbddba817a78f4ab5c9ab97e72d47e57ad58b402867bd262a906bb8c7c4,collision_exact_4broker
+2,True,g074,2,c4b_074_g074_baseline,74,baseline,"{""B0"": 58647, ""B1"": 58648}",5dff3a9f6274618cdfd2b98e5a32dfd2c14491a8393961aab4589da6a9b83430,collision_plus_2broker
+2,True,g074,2,c4b_074_g074_repaired,74,repaired,"{""B0"": 58672, ""B1"": 58673}",fd3be474b693a33e4e25098affd68595d383c53d39be64f552ea6a1b4bdbeb35,collision_plus_2broker
+2,True,g075,2,c4b_075_g075_baseline,75,baseline,"{""B0"": 58697, ""B1"": 58698, ""B2"": 58699}",13a136ce86e0dfb3aa49fdb7c700bc3ad2c0c008329bcb7bb125ed81f78032a8,collision_hash_3broker
+2,True,g075,2,c4b_075_g075_repaired,75,repaired,"{""B0"": 58726, ""B1"": 58727, ""B2"": 58728}",1526d2ca697ebcadf69e91477226fbebbd06891b04967c1493cb0d8fc70d5330,collision_hash_3broker
+2,True,g076,2,c4b_076_g076_baseline,76,baseline,"{""B0"": 58756, ""B1"": 58757}",741691cbb07158452abb70f7bd1323a640d454ac85e8cc8f6c1427ec945e547a,collision_rewrite_2broker
+2,True,g076,2,c4b_076_g076_repaired,76,repaired,"{""B0"": 58781, ""B1"": 58782}",62ad50244bafb2e44f2f635d0840d0d5e4f86d2a288bffe63a1497aff806ce83,collision_rewrite_2broker
+2,True,g077,2,c4b_077_g077_baseline,77,baseline,"{""B0"": 58806, ""B1"": 58807}",4cb54952a0e7f18ceb6c62d8d7df37061c0900f5607f2f2d75dfb1451b1659a4,separable_plain_2broker
+2,True,g077,2,c4b_077_g077_repaired,77,repaired,"{""B0"": 58835, ""B1"": 58836}",668ac55e4a84fb3d337687763c796b7c64c0454c37d962bc3157826f2649922d,separable_plain_2broker
+2,True,g078,2,c4b_078_g078_baseline,78,baseline,"{""B0"": 58861, ""B1"": 58862, ""B2"": 58863}",89d70dce0afde436d2229abda8df6cf4d3d4ee11a7f154a713fcfd4be0e82f9b,separable_plain_3broker
+2,True,g078,2,c4b_078_g078_repaired,78,repaired,"{""B0"": 58891, ""B1"": 58892, ""B2"": 58893}",dcff584fa679d3169323c27572b7eb8cc3647353b69eb9cdce97662e3f927da0,separable_plain_3broker
+2,True,g079,2,c4b_079_g079_baseline,79,baseline,"{""B0"": 53115, ""B1"": 53116}",4e57bc198a621f8ee99609871b5abf68f7c07b18f4c33645b1fceb544ff3e9b5,separable_rewrite_2broker
+2,True,g079,2,c4b_079_g079_repaired,79,repaired,"{""B0"": 53139, ""B1"": 53140}",7474a45627572552e4e3bbd5ca5d53445baf36a6055fd49e76666b82e6f50d4f,separable_rewrite_2broker
+2,True,g080,2,c4b_080_g080_baseline,80,baseline,"{""B0"": 53167, ""B1"": 53168, ""B2"": 53169}",c3de460ca2ac99e0473c8eefc2099fa1b7e58136b8be0823a791b917e5a37f1f,separable_wildcard_3broker
+2,True,g080,2,c4b_080_g080_repaired,80,repaired,"{""B0"": 53211, ""B1"": 53212, ""B2"": 53213}",e502bd2e0ba9baf3240bd3d8b97d608b3c2bab87d112c97946ae448db817730a,separable_wildcard_3broker
+2,True,g081,2,c4b_081_g081_baseline,81,baseline,"{""B0"": 53244, ""B1"": 53245}",f4e60c8ba7ed2a15ffd5ab41cd83152e3fa183d8eb328574aa7c1ab3b8db5db1,collision_exact_2broker
+2,True,g081,2,c4b_081_g081_repaired,81,repaired,"{""B0"": 53273, ""B1"": 53274}",9c0c95633cd64c2e140dbf9c00baf72e3e59872505ea548cee1bd2a95786ce2b,collision_exact_2broker
+2,True,g082,2,c4b_082_g082_baseline,82,baseline,"{""B0"": 53300, ""B1"": 53301, ""B2"": 53302}",58477bf92c9398c27204e14beb297ccb8ae4cb0f8ffb4f691bf5820a12509188,collision_exact_3broker
+2,True,g082,2,c4b_082_g082_repaired,82,repaired,"{""B0"": 53329, ""B1"": 53330, ""B2"": 53331}",18fc434f5c1da71adc5b7440d557f96d123c04d59938656da9cd199b6500ecfc,collision_exact_3broker
+2,True,g083,2,c4b_083_g083_baseline,83,baseline,"{""B0"": 53359, ""B1"": 53360, ""B2"": 53361, ""B3"": 53362}",954cf99762f8911aa5dcbf431db8fe91739a16d6fe65a46f528c69ee31015da4,collision_exact_4broker
+2,True,g083,2,c4b_083_g083_repaired,83,repaired,"{""B0"": 61583, ""B1"": 61584, ""B2"": 61585, ""B3"": 61586}",5207012fbdd74158c30f6d939a6530b7928735379b8f2244301ec69790b53980,collision_exact_4broker
+2,True,g084,2,c4b_084_g084_baseline,84,baseline,"{""B0"": 59730, ""B1"": 59732}",1db50ba0c7bad213fae34822fb49eabddb0059b052d3493168ae9c6c06c57b40,collision_plus_2broker
+2,True,g084,2,c4b_084_g084_repaired,84,repaired,"{""B0"": 59757, ""B1"": 59758}",c76b01e29921ba848821039e030dda792fae76234f183236167c7e444604cfce,collision_plus_2broker
+2,True,g085,2,c4b_085_g085_baseline,85,baseline,"{""B0"": 59784, ""B1"": 59785, ""B2"": 59786}",12fe6dda7a9b4dca261ed9bb233d8fde0f0dbd4d31c7b720030a5d1dd7da92f2,collision_hash_3broker
+2,True,g085,2,c4b_085_g085_repaired,85,repaired,"{""B0"": 62457, ""B1"": 62458, ""B2"": 62459}",b89c005d2b4322e7b4c56ca4b72f48bd5b053147c0fe425a2c9862b3e860557c,collision_hash_3broker
+2,True,g086,2,c4b_086_g086_baseline,86,baseline,"{""B0"": 56296, ""B1"": 56297}",0ab3772675ac8eda16630ce782e7deaca9a978ae538b5485e701785dcc1aeebb,collision_rewrite_2broker
+2,True,g086,2,c4b_086_g086_repaired,86,repaired,"{""B0"": 56321, ""B1"": 56322}",7015d3180a5ae02a150e68a1f04eb44a5a624f167efd5174ead5c8cae9726a82,collision_rewrite_2broker
+2,True,g087,2,c4b_087_g087_baseline,87,baseline,"{""B0"": 56347, ""B1"": 56348}",f3801c38eac12a0a25d10a319ac777a18fc2f3da64f5a722c03cae50b81fba0b,separable_plain_2broker
+2,True,g087,2,c4b_087_g087_repaired,87,repaired,"{""B0"": 56371, ""B1"": 56372}",d332bec3066c3ef1eb0d196bde2541fb576ec10a30a688d219babc4d57dd2b4c,separable_plain_2broker
+2,True,g088,2,c4b_088_g088_baseline,88,baseline,"{""B0"": 56398, ""B1"": 56399, ""B2"": 56400}",76fc954097e710a625bdc02f99c90828523aa0cfa8d49e20ad7aaea63f8fdeda,separable_plain_3broker
+2,True,g088,2,c4b_088_g088_repaired,88,repaired,"{""B0"": 56427, ""B1"": 56428, ""B2"": 56429}",680d86a3363b0b6a8ae49682f340fcd4a43cc66af49d0932cf76f6205d0ab017,separable_plain_3broker
+2,True,g089,2,c4b_089_g089_baseline,89,baseline,"{""B0"": 56456, ""B1"": 56457}",548b5bc7674ba14ee1defadf0c0b27440809cb053ccf681866670e64d89a3afe,separable_rewrite_2broker
+2,True,g089,2,c4b_089_g089_repaired,89,repaired,"{""B0"": 52393, ""B1"": 52394}",33c1e3295efed2098f9c39816e20366cc71c7dc4250644724faf7e7c04d03d9b,separable_rewrite_2broker
+2,True,g090,2,c4b_090_g090_baseline,90,baseline,"{""B0"": 52418, ""B1"": 52419, ""B2"": 52420}",d3fb0c33d7193b85f3387b28aa7f46c43a82e04a1654594c374225984a8882f0,separable_wildcard_3broker
+2,True,g090,2,c4b_090_g090_repaired,90,repaired,"{""B0"": 52447, ""B1"": 52448, ""B2"": 52449}",c7fc89e6a85d390fe4a66be6c9d9d3c69d0076e730e09435a431dec9d9a0f5a5,separable_wildcard_3broker
+2,True,g091,2,c4b_091_g091_baseline,91,baseline,"{""B0"": 52477, ""B1"": 52478}",351c93b48e56e8a1e856d343c48c61ddc78769c8c147fa8b3e17500bba855c3f,collision_exact_2broker
+2,True,g091,2,c4b_091_g091_repaired,91,repaired,"{""B0"": 52504, ""B1"": 52505}",5b2b51baf2bbb3c9a185dd11da89321bcb81679eca13bcb1daee9dae09a0b04b,collision_exact_2broker
+2,True,g092,2,c4b_092_g092_baseline,92,baseline,"{""B0"": 52529, ""B1"": 52530, ""B2"": 52531}",25ad3e0e99a22df3ff1dbadedb12549b70172c15711262dd430a8f4c0aca5118,collision_exact_3broker
+2,True,g092,2,c4b_092_g092_repaired,92,repaired,"{""B0"": 52559, ""B1"": 52560, ""B2"": 52561}",232393554c3b539c8f0b81de4dcf29de9be8d967cc8373896a1eadfac35a57ee,collision_exact_3broker
+2,True,g093,2,c4b_093_g093_baseline,93,baseline,"{""B0"": 59841, ""B1"": 59842, ""B2"": 59843, ""B3"": 59844}",b365b7359f3a9dd3be8e47c185be62be5c8aa39d4ff2d65b657268ecbc53ab44,collision_exact_4broker
+2,True,g093,2,c4b_093_g093_repaired,93,repaired,"{""B0"": 59875, ""B1"": 59876, ""B2"": 59877, ""B3"": 59878}",a4748a224cfe89c9832e59625d18d8c6cb15c3f3bc48ead8b7537bd9d0032a5c,collision_exact_4broker
+2,True,g094,2,c4b_094_g094_baseline,94,baseline,"{""B0"": 59911, ""B1"": 59912}",1af4c978c044088eb704f714030c005dc763c5c1ada52f564b8523b7df0c21d1,collision_plus_2broker
+2,True,g094,2,c4b_094_g094_repaired,94,repaired,"{""B0"": 59935, ""B1"": 59936}",f774ecd4cc4de442b279e089e2c888519a31d53328a8ec9c7287985a5ef150b1,collision_plus_2broker
+2,True,g095,2,c4b_095_g095_baseline,95,baseline,"{""B0"": 59961, ""B1"": 59962, ""B2"": 59963}",01b7582cf53cece72c6148c1d6113559517559571cdfee2276a32717e6d9561b,collision_hash_3broker
+2,True,g095,2,c4b_095_g095_repaired,95,repaired,"{""B0"": 59990, ""B1"": 59991, ""B2"": 59992}",e5c6f35ce84c24631c4ae680f2419fd0f3dd34c094ce30322fa1cbb12712d84c,collision_hash_3broker
+2,True,g096,2,c4b_096_g096_baseline,96,baseline,"{""B0"": 60019, ""B1"": 60020}",96c5e6ab423f6d4034a95a63c71497ca147a875ffad0fd6eed118d41eee79989,collision_rewrite_2broker
+2,True,g096,2,c4b_096_g096_repaired,96,repaired,"{""B0"": 60045, ""B1"": 60046}",c0a99c7b5be21371d9a89439862c865e48b1ff92d7f95887b3f2e26b19ef7ece,collision_rewrite_2broker
+2,True,g097,2,c4b_097_g097_baseline,97,baseline,"{""B0"": 60070, ""B1"": 60071}",c94fe3fc694371c0fb1df6184d637bafd52249b10c65e9f79473973dcb0a8dbd,separable_plain_2broker
+2,True,g097,2,c4b_097_g097_repaired,97,repaired,"{""B0"": 60096, ""B1"": 60097}",6f45aa5b4dbddf609fb3bcf4f32c72a0a68bd279ac85d2480fd405d961bb6456,separable_plain_2broker
+2,True,g098,2,c4b_098_g098_baseline,98,baseline,"{""B0"": 58075, ""B1"": 58076, ""B2"": 58077}",84cc8e01bae23b39d9945ad2b6ede2dc0d18f83eb88104db645a5edfff2eeaa4,separable_plain_3broker
+2,True,g098,2,c4b_098_g098_repaired,98,repaired,"{""B0"": 58105, ""B1"": 58106, ""B2"": 58107}",6745607ec3e2b3f0300dcfc6982929632be33b44e491b7fd8c3f642de4352f87,separable_plain_3broker
+2,True,g099,2,c4b_099_g099_baseline,99,baseline,"{""B0"": 58137, ""B1"": 58138}",ce3f227e1eafc85d1cb7acfe6dba2c273902c79a0c9701ed8f04fb87caa9f258,separable_rewrite_2broker
+2,True,g099,2,c4b_099_g099_repaired,99,repaired,"{""B0"": 58162, ""B1"": 58163}",0cf33dc83e36f3e5cbc904443836c1f85a4a0817afde602435ac2e0b5a73fb05,separable_rewrite_2broker
+2,True,g100,2,c4b_100_g100_baseline,100,baseline,"{""B0"": 58187, ""B1"": 58188, ""B2"": 58189}",f7280d1d163a5ca844c28e3e9cf7a104e8d0bf2042e9a3a2bb1abb56f8d16fb0,separable_wildcard_3broker
+2,True,g100,2,c4b_100_g100_repaired,100,repaired,"{""B0"": 49276, ""B1"": 49277, ""B2"": 49278}",0e49cdd3f0c8dee23f06f752bde27a449eb6887226fc33c8d56e12964c76c717,separable_wildcard_3broker

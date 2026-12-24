@@ -1,0 +1,202 @@
+{
+  "deployment": "exact_2broker_v50_q2_rec_loss_repaired",
+  "mode": "q2_rec_loss",
+  "phase": "repaired",
+  "probes": [
+    {
+      "label": "required_retry",
+      "marker": "R1C4B|3a553959d9ca4d93917fb206b5333181",
+      "messages": [
+        {
+          "dup": false,
+          "elapsed_ms": 203.0,
+          "qos": 2,
+          "retain": false,
+          "topic": "plant/r1c4a0/temperature"
+        }
+      ],
+      "observed": true,
+      "oracle": {
+        "delivery_max": 1,
+        "delivery_min": 1,
+        "reconnects": 1,
+        "states": [
+          "PUBLISH",
+          "WAIT_PUBREC",
+          "REC_DISCARDED",
+          "RESUME",
+          "DUP_PUBLISH",
+          "PUBREC",
+          "PUBREL",
+          "PUBCOMP",
+          "DONE"
+        ],
+        "terminal_rejection": false
+      },
+      "origin": "good_r1c4a0",
+      "passed": true,
+      "predicted": true,
+      "suback": [
+        2
+      ],
+      "subscriber": "sub_r1c4a0",
+      "trace": [
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "00000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 0
+        },
+        {
+          "event": "PUBLISH",
+          "wire_hex": "34430018706c616e742f7231633461302f74656d706572617475726500250052314334427c3361353533393539643963613464393339313766623230366235333333313831"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBREC",
+          "header": 80
+        },
+        {
+          "event": "DISCARD_PUBREC"
+        },
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "01000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 1
+        },
+        {
+          "event": "DUP_PUBLISH",
+          "wire_hex": "3c430018706c616e742f7231633461302f74656d706572617475726500250052314334427c3361353533393539643963613464393339313766623230366235333333313831"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBREC",
+          "header": 80
+        },
+        {
+          "event": "PUBREL",
+          "wire_hex": "62020025"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBCOMP",
+          "header": 112
+        },
+        {
+          "event": "TERMINAL",
+          "negative_pubrec": false,
+          "reason": 0
+        },
+        {
+          "event": "DISCONNECT",
+          "wire_hex": "e000"
+        }
+      ]
+    },
+    {
+      "label": "forbidden_retry",
+      "marker": "R1C4B|27e338a3d24347ac8a0d6a71a09d5419",
+      "messages": [],
+      "observed": false,
+      "oracle": {
+        "delivery_max": 0,
+        "delivery_min": 0,
+        "reconnects": 1,
+        "states": [
+          "PUBLISH",
+          "WAIT_PUBREC",
+          "REC_DISCARDED",
+          "RESUME",
+          "DUP_PUBLISH",
+          "NEGATIVE_PUBREC",
+          "REJECTED"
+        ],
+        "terminal_rejection": true
+      },
+      "origin": "bad_r1c4a0",
+      "passed": true,
+      "predicted": false,
+      "suback": [
+        2
+      ],
+      "subscriber": "sub_r1c4a0",
+      "trace": [
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "00000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 0
+        },
+        {
+          "event": "PUBLISH",
+          "wire_hex": "34430018706c616e742f7231633461302f74656d706572617475726500250052314334427c3237653333386133643234333437616338613064366137316130396435343139"
+        },
+        {
+          "body_hex": "002587",
+          "event": "PUBREC",
+          "header": 80
+        },
+        {
+          "event": "DISCARD_PUBREC"
+        },
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "01000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 1
+        },
+        {
+          "event": "DUP_PUBLISH",
+          "wire_hex": "3c430018706c616e742f7231633461302f74656d706572617475726500250052314334427c3237653333386133643234333437616338613064366137316130396435343139"
+        },
+        {
+          "body_hex": "002587",
+          "event": "PUBREC",
+          "header": 80
+        },
+        {
+          "event": "TERMINAL",
+          "negative_pubrec": true,
+          "reason": 135
+        },
+        {
+          "event": "DISCONNECT",
+          "wire_hex": "e000"
+        }
+      ]
+    }
+  ],
+  "qos": 2,
+  "scenario_hash": "76764df2069389150916491906d0edde3286f05735c8bfdc13a6a192a098011e",
+  "variant": "exact_2broker",
+  "version": "50"
+}

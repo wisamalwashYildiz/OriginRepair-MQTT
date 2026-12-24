@@ -1,0 +1,21 @@
+{
+  "design": "R1C3-v1",
+  "pilot": true,
+  "real": {
+    "accepted_main_observations": 64,
+    "accepted_observations": 96,
+    "all_observations": 96,
+    "cases": 4,
+    "deployments_expected": 8,
+    "mosquitto": "2.1.2",
+    "valid_deployments": 8
+  },
+  "synthetic": {
+    "agreed_pairs": 9,
+    "cases": 9,
+    "pairs": 9,
+    "runs": 18,
+    "valid_runs": 18
+  },
+  "tier": "all"
+}

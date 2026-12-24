@@ -1,0 +1,28 @@
+{
+  "brokers": {
+    "B0": {
+      "acl": "results\\R1C4_B\\deployments\\multihop_3broker_v311_q2_rec_loss_repaired\\B0\\acl.txt",
+      "config": "results\\R1C4_B\\deployments\\multihop_3broker_v311_q2_rec_loss_repaired\\B0\\mosquitto.conf",
+      "log": "results\\R1C4_B\\deployments\\multihop_3broker_v311_q2_rec_loss_repaired\\B0\\broker.log",
+      "password": "results\\R1C4_B\\deployments\\multihop_3broker_v311_q2_rec_loss_repaired\\B0\\passwd.txt"
+    },
+    "B1": {
+      "acl": "results\\R1C4_B\\deployments\\multihop_3broker_v311_q2_rec_loss_repaired\\B1\\acl.txt",
+      "config": "results\\R1C4_B\\deployments\\multihop_3broker_v311_q2_rec_loss_repaired\\B1\\mosquitto.conf",
+      "log": "results\\R1C4_B\\deployments\\multihop_3broker_v311_q2_rec_loss_repaired\\B1\\broker.log",
+      "password": "results\\R1C4_B\\deployments\\multihop_3broker_v311_q2_rec_loss_repaired\\B1\\passwd.txt"
+    },
+    "B2": {
+      "acl": "results\\R1C4_B\\deployments\\multihop_3broker_v311_q2_rec_loss_repaired\\B2\\acl.txt",
+      "config": "results\\R1C4_B\\deployments\\multihop_3broker_v311_q2_rec_loss_repaired\\B2\\mosquitto.conf",
+      "log": "results\\R1C4_B\\deployments\\multihop_3broker_v311_q2_rec_loss_repaired\\B2\\broker.log",
+      "password": "results\\R1C4_B\\deployments\\multihop_3broker_v311_q2_rec_loss_repaired\\B2\\passwd.txt"
+    }
+  },
+  "mosquitto_version": "2.1.2",
+  "ports": {
+    "B0": 58432,
+    "B1": 58433,
+    "B2": 58434
+  }
+}

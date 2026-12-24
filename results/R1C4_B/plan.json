@@ -1,0 +1,12 @@
+{
+  "deployments": 48,
+  "fresh_controls": 48,
+  "interrupted_probes": 96,
+  "modes": [
+    "q1_ack_loss",
+    "q2_rec_loss",
+    "q2_comp_loss"
+  ],
+  "mosquitto_version": "2.1.2",
+  "timeout_s": 3.0
+}

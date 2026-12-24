@@ -1,0 +1,9 @@
+b4_runtime_ms_median,candidate_reduction_median,n,path_count_max,path_count_min,profile,proposed_runtime_ms_median,unique_topologies
+44.945499999999996,0.52,10,2,2,h1_b4_p25_sparse_exact_c0_uniform,26.16375,3
+59.694649999999996,0.46496815286624205,10,4,4,h2_b4_p25_dense_plus_c25_weighted,36.6282,1
+261.08535,0.5,10,4,3,h3_b8_p50_sparse_rewrite_c0_weighted,154.8712,10
+253.21125,0.48755186721991706,10,4,3,h4_b8_p50_sparse_mixed_c10_uniform,152.9577,9
+592.42425,0.4032258064516129,10,16,9,h5_b8_p50_dense_hash_c50_weighted,367.3913,10
+3673.11305,0.5,10,16,6,h6_b16_p100_sparse_mixed_c0_uniform,1967.6308,10
+3492.0481,0.4575268817204301,10,13,6,h7_b16_p100_sparse_rewrite_c25_weighted,2042.2907,10
+9863.386999999999,0.40470588235294114,10,32,32,h8_b16_p100_dense_hash_c50_uniform,6014.5869999999995,10

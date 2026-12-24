@@ -1,0 +1,31 @@
+{
+  "backend_status": "INFEASIBLE",
+  "candidate_count": 0,
+  "candidate_ids": [],
+  "edit_count": null,
+  "encoding_hard_constraints": 14,
+  "encoding_variables": 11,
+  "engine": "CP-SAT",
+  "generated_candidate_count": 1,
+  "graph_arcs": 9,
+  "graph_nodes": 12,
+  "independent_verification": false,
+  "initial_rss_mb": 81.65625,
+  "locality_score": null,
+  "mode": "pruned",
+  "path_counts": {
+    "forbidden:bad0_constrained_unrepairable_42|sub_constrained_unrepairable_42|plant/zone1/temperature": 1,
+    "forbidden:bad1_constrained_unrepairable_42|sub_constrained_unrepairable_42|plant/zone1/temperature": 1,
+    "required:good_constrained_unrepairable_42|sub_constrained_unrepairable_42|plant/zone1/temperature": 1
+  },
+  "peak_rss_delta_mb": 2.22265625,
+  "peak_rss_mb": 83.87890625,
+  "pruned_candidate_count": 1,
+  "rss_samples": 3,
+  "runtime_ms": 3.161199999794917,
+  "scenario_hash": "9ecb70fbe8b6c733088d39d2fefedc911364841a112d043d89d8cc9b68ba2403",
+  "selected": [],
+  "status": "unsat",
+  "verification": null,
+  "weighted_cost": null
+}

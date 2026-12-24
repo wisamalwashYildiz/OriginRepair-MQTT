@@ -1,0 +1,884 @@
+[
+  {
+    "case": "C3_multiflow_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_multiflow_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_rewrite_multiflow_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_rewrite_multiflow_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_wildcard_multiflow_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_wildcard_multiflow_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_parallel_paths_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_parallel_paths_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_constrained_unrepairable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_constrained_unrepairable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_cycle_stress_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_cycle_stress_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_multiflow_collision_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_multiflow_collision_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_rewrite_multiflow_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_rewrite_multiflow_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_wildcard_multiflow_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_wildcard_multiflow_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_parallel_paths_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_parallel_paths_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_constrained_unrepairable_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_constrained_unrepairable_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_cycle_stress_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C3_cycle_stress_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h1_b4_p25_sparse_exact_c0_uniform_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h1_b4_p25_sparse_exact_c0_uniform_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h2_b4_p25_dense_plus_c25_weighted_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h2_b4_p25_dense_plus_c25_weighted_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h3_b8_p50_sparse_rewrite_c0_weighted_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h3_b8_p50_sparse_rewrite_c0_weighted_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h4_b8_p50_sparse_mixed_c10_uniform_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h4_b8_p50_sparse_mixed_c10_uniform_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h5_b8_p50_dense_hash_c50_weighted_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h5_b8_p50_dense_hash_c50_weighted_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h6_b16_p100_sparse_mixed_c0_uniform_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h6_b16_p100_sparse_mixed_c0_uniform_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h7_b16_p100_sparse_rewrite_c25_weighted_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h7_b16_p100_sparse_rewrite_c25_weighted_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h8_b16_p100_dense_hash_c50_uniform_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h8_b16_p100_dense_hash_c50_uniform_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h1_b4_p25_sparse_exact_c0_uniform_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h1_b4_p25_sparse_exact_c0_uniform_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h2_b4_p25_dense_plus_c25_weighted_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h2_b4_p25_dense_plus_c25_weighted_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h3_b8_p50_sparse_rewrite_c0_weighted_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h3_b8_p50_sparse_rewrite_c0_weighted_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h4_b8_p50_sparse_mixed_c10_uniform_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h4_b8_p50_sparse_mixed_c10_uniform_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h5_b8_p50_dense_hash_c50_weighted_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h5_b8_p50_dense_hash_c50_weighted_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h6_b16_p100_sparse_mixed_c0_uniform_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h6_b16_p100_sparse_mixed_c0_uniform_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h7_b16_p100_sparse_rewrite_c25_weighted_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h7_b16_p100_sparse_rewrite_c25_weighted_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h8_b16_p100_dense_hash_c50_uniform_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "C5B_h8_b16_p100_dense_hash_c50_uniform_43",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_chain_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_chain_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_chain_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_chain_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_chain_restricted_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_chain_restricted_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_chain_restricted_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_chain_restricted_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_chain_expensive_source_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_chain_expensive_source_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_paths64_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_paths64_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_paths64_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_paths64_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_paths64_restricted_collision_42",
+    "complete": false,
+    "objective_agreement": false,
+    "rep": 0,
+    "shared_inputs": false
+  },
+  {
+    "case": "R1C3_n16_paths64_restricted_collision_42",
+    "complete": false,
+    "objective_agreement": false,
+    "rep": 1,
+    "shared_inputs": false
+  },
+  {
+    "case": "R1C3_n16_paths64_restricted_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_paths64_restricted_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_paths64_expensive_source_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n16_paths64_expensive_source_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_chain_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_chain_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_chain_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_chain_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_chain_restricted_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_chain_restricted_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_chain_restricted_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_chain_restricted_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_chain_expensive_source_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_chain_expensive_source_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths64_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths64_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths64_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths64_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths64_restricted_collision_42",
+    "complete": false,
+    "objective_agreement": false,
+    "rep": 0,
+    "shared_inputs": false
+  },
+  {
+    "case": "R1C3_n32_paths64_restricted_collision_42",
+    "complete": false,
+    "objective_agreement": false,
+    "rep": 1,
+    "shared_inputs": false
+  },
+  {
+    "case": "R1C3_n32_paths64_restricted_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths64_restricted_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths64_expensive_source_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths64_expensive_source_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths256_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths256_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths256_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths256_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths256_restricted_collision_42",
+    "complete": false,
+    "objective_agreement": false,
+    "rep": 0,
+    "shared_inputs": false
+  },
+  {
+    "case": "R1C3_n32_paths256_restricted_collision_42",
+    "complete": false,
+    "objective_agreement": false,
+    "rep": 1,
+    "shared_inputs": false
+  },
+  {
+    "case": "R1C3_n32_paths256_restricted_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths256_restricted_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths256_expensive_source_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths256_expensive_source_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths512_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths512_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths512_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths512_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths512_restricted_collision_42",
+    "complete": false,
+    "objective_agreement": false,
+    "rep": 0,
+    "shared_inputs": false
+  },
+  {
+    "case": "R1C3_n32_paths512_restricted_collision_42",
+    "complete": false,
+    "objective_agreement": false,
+    "rep": 1,
+    "shared_inputs": false
+  },
+  {
+    "case": "R1C3_n32_paths512_restricted_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths512_restricted_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths512_expensive_source_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths512_expensive_source_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths256_more_policy_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths256_more_policy_collision_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths256_more_policy_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 0,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths256_more_policy_separable_42",
+    "complete": true,
+    "objective_agreement": true,
+    "rep": 1,
+    "shared_inputs": true
+  },
+  {
+    "case": "R1C3_n32_paths256_more_policy_restricted_collision_42",
+    "complete": false,
+    "objective_agreement": false,
+    "rep": 0,
+    "shared_inputs": false
+  },
+  {
+    "case": "R1C3_n32_paths256_more_policy_restricted_collision_42",
+    "complete": false,
+    "objective_agreement": false,
+    "rep": 1,
+    "shared_inputs": false
+  },
+  {
+    "case": "R1C3_n32_paths256_more_policy_restricted_separable_42",
+    "complete": false,
+    "objective_agreement": false,
+    "rep": 0,
+    "shared_inputs": false
+  },
+  {
+    "case": "R1C3_n32_paths256_more_policy_restricted_separable_42",
+    "complete": false,
+    "objective_agreement": false,
+    "rep": 1,
+    "shared_inputs": false
+  },
+  {
+    "case": "R1C3_n32_paths256_more_policy_expensive_source_42",
+    "complete": false,
+    "objective_agreement": false,
+    "rep": 0,
+    "shared_inputs": false
+  },
+  {
+    "case": "R1C3_n32_paths256_more_policy_expensive_source_42",
+    "complete": false,
+    "objective_agreement": false,
+    "rep": 1,
+    "shared_inputs": false
+  }
+]

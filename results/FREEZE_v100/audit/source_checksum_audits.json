@@ -1,0 +1,59 @@
+{
+  "c2": {
+    "manifest_present": false,
+    "ok": null
+  },
+  "c3": {
+    "manifest_present": false,
+    "ok": null
+  },
+  "c4a": {
+    "entries": 114,
+    "manifest": "[LOCAL_PATH_WITHHELD]",
+    "manifest_present": true,
+    "mismatched": [],
+    "missing": [],
+    "ok": true,
+    "verified": 114
+  },
+  "c4b": {
+    "entries": 2707,
+    "manifest": "[LOCAL_PATH_WITHHELD]",
+    "manifest_present": true,
+    "mismatched": [],
+    "missing": [],
+    "ok": true,
+    "verified": 2707
+  },
+  "c5a": {
+    "entries": 109,
+    "manifest": "[LOCAL_PATH_WITHHELD]",
+    "manifest_present": true,
+    "mismatched": [],
+    "missing": [],
+    "ok": true,
+    "verified": 109
+  },
+  "c5b": {
+    "entries": 90,
+    "manifest": "[LOCAL_PATH_WITHHELD]",
+    "manifest_present": true,
+    "mismatched": [],
+    "missing": [],
+    "ok": true,
+    "verified": 90
+  },
+  "c5c": {
+    "entries": 290,
+    "manifest": "[LOCAL_PATH_WITHHELD]",
+    "manifest_present": true,
+    "mismatched": [],
+    "missing": [],
+    "ok": true,
+    "verified": 290
+  },
+  "m1": {
+    "manifest_present": false,
+    "ok": null
+  }
+}

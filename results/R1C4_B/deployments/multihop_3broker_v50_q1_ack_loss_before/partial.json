@@ -1,0 +1,213 @@
+{
+  "deployment": "multihop_3broker_v50_q1_ack_loss_before",
+  "mode": "q1_ack_loss",
+  "phase": "before",
+  "probes": [
+    {
+      "label": "required_retry",
+      "marker": "R1C4B|fe0a7511a03b465c91fe4bc4d9c9d72b",
+      "messages": [
+        {
+          "dup": false,
+          "elapsed_ms": 16.0,
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4a3/vibration"
+        },
+        {
+          "dup": false,
+          "elapsed_ms": 188.0,
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4a3/vibration"
+        }
+      ],
+      "observed": true,
+      "oracle": {
+        "delivery_max": 2,
+        "delivery_min": 1,
+        "reconnects": 1,
+        "states": [
+          "PUBLISH",
+          "WAIT_PUBACK",
+          "ACK_DISCARDED",
+          "RESUME",
+          "DUP_PUBLISH",
+          "PUBACK",
+          "DONE"
+        ],
+        "terminal_rejection": false
+      },
+      "origin": "good_r1c4a3",
+      "passed": true,
+      "predicted": true,
+      "suback": [
+        1
+      ],
+      "subscriber": "sub_r1c4a3",
+      "trace": [
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "00000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 0
+        },
+        {
+          "event": "PUBLISH",
+          "wire_hex": "32410016706c616e742f7231633461332f766962726174696f6e00250052314334427c6665306137353131613033623436356339316665346263346439633964373262"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBACK",
+          "header": 64
+        },
+        {
+          "event": "DISCARD_PUBACK"
+        },
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "01000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 1
+        },
+        {
+          "event": "DUP_PUBLISH",
+          "wire_hex": "3a410016706c616e742f7231633461332f766962726174696f6e00250052314334427c6665306137353131613033623436356339316665346263346439633964373262"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBACK",
+          "header": 64
+        },
+        {
+          "event": "TERMINAL",
+          "negative_pubrec": false,
+          "reason": 0
+        },
+        {
+          "event": "DISCONNECT",
+          "wire_hex": "e000"
+        }
+      ]
+    },
+    {
+      "label": "forbidden_retry",
+      "marker": "R1C4B|3738508ffe03430f957c6607c55ff633",
+      "messages": [
+        {
+          "dup": false,
+          "elapsed_ms": 16.0,
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4a3/vibration"
+        },
+        {
+          "dup": false,
+          "elapsed_ms": 187.0,
+          "qos": 1,
+          "retain": false,
+          "topic": "plant/r1c4a3/vibration"
+        }
+      ],
+      "observed": true,
+      "oracle": {
+        "delivery_max": 2,
+        "delivery_min": 1,
+        "reconnects": 1,
+        "states": [
+          "PUBLISH",
+          "WAIT_PUBACK",
+          "ACK_DISCARDED",
+          "RESUME",
+          "DUP_PUBLISH",
+          "PUBACK",
+          "DONE"
+        ],
+        "terminal_rejection": false
+      },
+      "origin": "bad_r1c4a3",
+      "passed": true,
+      "predicted": true,
+      "suback": [
+        1
+      ],
+      "subscriber": "sub_r1c4a3",
+      "trace": [
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "00000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 0
+        },
+        {
+          "event": "PUBLISH",
+          "wire_hex": "32410016706c616e742f7231633461332f766962726174696f6e00250052314334427c3337333835303866666530333433306639353763363630376335356666363333"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBACK",
+          "header": 64
+        },
+        {
+          "event": "DISCARD_PUBACK"
+        },
+        {
+          "event": "CONNECT",
+          "wire_hex": null
+        },
+        {
+          "body_hex": "01000b22000a27001e8480210014",
+          "event": "CONNACK",
+          "header": 32
+        },
+        {
+          "event": "SESSION_PRESENT",
+          "value": 1
+        },
+        {
+          "event": "DUP_PUBLISH",
+          "wire_hex": "3a410016706c616e742f7231633461332f766962726174696f6e00250052314334427c3337333835303866666530333433306639353763363630376335356666363333"
+        },
+        {
+          "body_hex": "0025",
+          "event": "PUBACK",
+          "header": 64
+        },
+        {
+          "event": "TERMINAL",
+          "negative_pubrec": false,
+          "reason": 0
+        },
+        {
+          "event": "DISCONNECT",
+          "wire_hex": "e000"
+        }
+      ]
+    }
+  ],
+  "qos": 1,
+  "scenario_hash": "837624a7cd5d3b1ad7444cdb9448bf4be975dbfda97cbaa7b1d752f151fc1c76",
+  "variant": "multihop_3broker",
+  "version": "50"
+}

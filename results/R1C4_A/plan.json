@@ -1,0 +1,26 @@
+{
+  "deployments": 48,
+  "mosquitto_version": "2.1.2",
+  "paho_version": "2.1.0",
+  "phases": [
+    "before",
+    "repaired"
+  ],
+  "probes": 144,
+  "qos": [
+    0,
+    1,
+    2
+  ],
+  "timeout_s": 3.0,
+  "variants": [
+    "exact_2broker",
+    "rewrite_2broker",
+    "wildcard_2broker",
+    "multihop_3broker"
+  ],
+  "versions": [
+    "311",
+    "50"
+  ]
+}

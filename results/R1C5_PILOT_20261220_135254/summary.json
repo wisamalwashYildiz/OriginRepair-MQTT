@@ -1,0 +1,22 @@
+{
+  "agreed_groups": 7,
+  "design": "R1C5-v1",
+  "expected_groups": 7,
+  "expected_runs": 42,
+  "recorded_runs": 42,
+  "statuses": {
+    "CP-SAT/pruned/sat": 5,
+    "CP-SAT/pruned/unsat": 2,
+    "CP-SAT/unpruned/sat": 5,
+    "CP-SAT/unpruned/unsat": 2,
+    "RC2/pruned/sat": 5,
+    "RC2/pruned/unsat": 2,
+    "RC2/unpruned/sat": 5,
+    "RC2/unpruned/unsat": 2,
+    "Z3/pruned/sat": 5,
+    "Z3/pruned/unsat": 2,
+    "Z3/unpruned/sat": 5,
+    "Z3/unpruned/unsat": 2
+  },
+  "valid_runs": 42
+}

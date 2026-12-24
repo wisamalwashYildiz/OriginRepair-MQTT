@@ -1,0 +1,7 @@
+{
+  "completed_utc": "2026-09-20T19:58:18.448811+00:00",
+  "deployment_id": "c4a_02_rewrite_2broker_repaired",
+  "error": "no matching subscription for ('bad_hc02', 'sub_hc02', 'edge/hc02/plant/temperature')",
+  "phase": "repaired",
+  "variant": "rewrite_2broker"
+}

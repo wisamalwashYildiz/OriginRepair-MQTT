@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+title: "OriginRepair-MQTT: Exact and Preservation-Safe Access-Control Repair under Publisher-Origin Loss in Bridged MQTT-Based IoT Systems"
+type: software
+version: 2.0.0
+authors:
+  - family-names: Alwash
+    given-names: Wisam Makki
+  - family-names: Al-Khateeb
+    given-names: Belal
+  - family-names: Balık
+    given-names: Hasan Hüseyin
+license: MIT

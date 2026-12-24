@@ -1,0 +1,9 @@
+brokers,campaign,case_id,edges,expected_status,independent_paths_per_flow,mode,mosquitto,phase,profile,publishers,scenario_hash,seed,subscribers,timeout_s,valid
+8,R1C3,real_n8_collision_42,7,sat,1,collision,2.1.2,baseline,real_n8,4,e75faed2dd4fa9486d193c59822761f0b748a69eec420cad8932b1d5e9510ee2,42,2,5.0,True
+8,R1C3,real_n8_collision_42,7,sat,1,collision,2.1.2,repaired,real_n8,4,978d8924cfac57d5d23adfd7ef8e6ea24052882dbe2d239488a675aded89cb79,42,2,5.0,True
+8,R1C3,real_n8_separable_42,7,sat,1,separable,2.1.2,baseline,real_n8,4,fbd7a3f909ac0c37d84c37a3c0593b4267ddf14d21d9b9a5f6d2f5c77ac0d60d,42,2,5.0,True
+8,R1C3,real_n8_separable_42,7,sat,1,separable,2.1.2,repaired,real_n8,4,8333b5fdd0aff29a1b395814b0a2eda6011273e83f7f2bc8d4420c1abcd18078,42,2,5.0,True
+8,R1C3,real_n8_paths4_collision_42,10,sat,4,collision,2.1.2,baseline,real_n8_paths4,4,08e3839586b28dd7077ce0e1597b8204b2ac7f53aa20fabb388b7b5fd94425b2,42,2,5.0,True
+8,R1C3,real_n8_paths4_collision_42,10,sat,4,collision,2.1.2,repaired,real_n8_paths4,4,dc2d5a329cd326d0853616cddb8ba5cfb72f1e325819250acaf2fa82cb221099,42,2,5.0,True
+8,R1C3,real_n8_paths4_separable_42,10,sat,4,separable,2.1.2,baseline,real_n8_paths4,4,239fff0f3f8567db7080eee81dceee126f315ea5bc471bf12e04edf55f018536,42,2,5.0,True
+8,R1C3,real_n8_paths4_separable_42,10,sat,4,separable,2.1.2,repaired,real_n8_paths4,4,e6557edac336f215d1426e7e962180e0c87bba67333ad20bfd2da8370bf425db,42,2,5.0,True

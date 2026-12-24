@@ -1,0 +1,34 @@
+{
+  "affected_brokers": [
+    "B2"
+  ],
+  "deployment_scope": "Concrete Mosquitto ACL text for the frozen replay subset. The patch is not claimed to cover arbitrary broker plugins, payload-dependent rules, or unsupported MQTT authorization features.",
+  "files": [
+    {
+      "path": "B2_acl_before.txt",
+      "sha256": "d48951cff0a62c183c1de53960b7bb184b1216c075ac8eeb99bc8d988e33ca98"
+    },
+    {
+      "path": "B2_acl_after.txt",
+      "sha256": "ca575c6d29faa4646d876b1c9a03e7c53fe6ff6c972910af0f5dd10e2906f1fe"
+    },
+    {
+      "path": "B2_acl.patch",
+      "sha256": "a5ce52aaf40b77d2c10966d9443a2670ea075f22879525eca13372c8835bfb54"
+    }
+  ],
+  "scenario_hash_after": "993016d7c037616f2bed1086fef93bb105c3900a6acd16452245b068b95c88f9",
+  "scenario_hash_before": "24d5e96dbf2c8f324d645ca67efe95dbc6c5292acb771f6dda5408308332b8ec",
+  "schema_version": "originrepair-mosquitto-acl-patch-v1.1",
+  "selected_edits": [
+    {
+      "broker": "B2",
+      "cost": 5,
+      "id": "deny__B2_bridge_acl__B2__br_g008_12__publish__untrusted_z0_vibration",
+      "operation": "publish",
+      "principal": "br_g008_12",
+      "site_id": "B2.bridge_acl",
+      "topic_filter": "untrusted/z0/vibration"
+    }
+  ]
+}

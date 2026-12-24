@@ -1,0 +1,103 @@
+{
+  "candidate_count": 344,
+  "completed_utc": "2026-12-19T20:51:12.318530+00:00",
+  "design_version": "c5c-v1.1-rss-self",
+  "edit_count": 8,
+  "forbidden_violations": 0,
+  "generated_candidate_count": 344,
+  "independent_verification": true,
+  "initial_rss_mb": 32.39453125,
+  "locality_score": 112,
+  "method": "Proposed",
+  "mode": "pruned",
+  "path_count_entries": 32,
+  "path_count_max": 64,
+  "path_count_total": 2048,
+  "peak_rss_delta_mb": 41.0625,
+  "peak_rss_mb": 73.45703125,
+  "pruned_candidate_count": 0,
+  "required_violations": 0,
+  "rss_measurement": "self-process RSS sampled inside the solver worker",
+  "rss_sample_count": 54,
+  "scenario_hash": "dc5c2c714b4762414da82b00e1aeb3119f1cf967689c7b91c078ab33552bf501",
+  "selected": [
+    {
+      "broker": "B14",
+      "cost": 2,
+      "id": "deny__B14_bridge_acl__B14__bridge024__publish__scale_n32_paths64_expensive_source_44_forbidden_0",
+      "operation": "publish",
+      "principal": "bridge024",
+      "site_id": "B14.bridge_acl",
+      "topic_filter": "scale/n32_paths64_expensive_source_44/forbidden/0"
+    },
+    {
+      "broker": "B14",
+      "cost": 2,
+      "id": "deny__B14_bridge_acl__B14__bridge024__publish__scale_n32_paths64_expensive_source_44_forbidden_1",
+      "operation": "publish",
+      "principal": "bridge024",
+      "site_id": "B14.bridge_acl",
+      "topic_filter": "scale/n32_paths64_expensive_source_44/forbidden/1"
+    },
+    {
+      "broker": "B14",
+      "cost": 2,
+      "id": "deny__B14_bridge_acl__B14__bridge024__publish__scale_n32_paths64_expensive_source_44_forbidden_2",
+      "operation": "publish",
+      "principal": "bridge024",
+      "site_id": "B14.bridge_acl",
+      "topic_filter": "scale/n32_paths64_expensive_source_44/forbidden/2"
+    },
+    {
+      "broker": "B14",
+      "cost": 2,
+      "id": "deny__B14_bridge_acl__B14__bridge024__publish__scale_n32_paths64_expensive_source_44_forbidden_3",
+      "operation": "publish",
+      "principal": "bridge024",
+      "site_id": "B14.bridge_acl",
+      "topic_filter": "scale/n32_paths64_expensive_source_44/forbidden/3"
+    },
+    {
+      "broker": "B14",
+      "cost": 2,
+      "id": "deny__B14_bridge_acl__B14__bridge024__publish__scale_n32_paths64_expensive_source_44_forbidden_4",
+      "operation": "publish",
+      "principal": "bridge024",
+      "site_id": "B14.bridge_acl",
+      "topic_filter": "scale/n32_paths64_expensive_source_44/forbidden/4"
+    },
+    {
+      "broker": "B14",
+      "cost": 2,
+      "id": "deny__B14_bridge_acl__B14__bridge024__publish__scale_n32_paths64_expensive_source_44_forbidden_5",
+      "operation": "publish",
+      "principal": "bridge024",
+      "site_id": "B14.bridge_acl",
+      "topic_filter": "scale/n32_paths64_expensive_source_44/forbidden/5"
+    },
+    {
+      "broker": "B14",
+      "cost": 2,
+      "id": "deny__B14_bridge_acl__B14__bridge024__publish__scale_n32_paths64_expensive_source_44_forbidden_6",
+      "operation": "publish",
+      "principal": "bridge024",
+      "site_id": "B14.bridge_acl",
+      "topic_filter": "scale/n32_paths64_expensive_source_44/forbidden/6"
+    },
+    {
+      "broker": "B14",
+      "cost": 2,
+      "id": "deny__B14_bridge_acl__B14__bridge024__publish__scale_n32_paths64_expensive_source_44_forbidden_7",
+      "operation": "publish",
+      "principal": "bridge024",
+      "site_id": "B14.bridge_acl",
+      "topic_filter": "scale/n32_paths64_expensive_source_44/forbidden/7"
+    }
+  ],
+  "solver_runtime_ms": 1302.9036999942036,
+  "stage": "c5c_scale_stress",
+  "status": "sat",
+  "weighted_cost": 16,
+  "z3_constraints": 1040,
+  "z3_variables": 344
+}

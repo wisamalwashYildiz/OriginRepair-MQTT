@@ -1,0 +1,122 @@
+{
+  "comparisons": [
+    {
+      "distinguishable": true,
+      "forbidden_observation": [
+        "B1",
+        "pub_bad",
+        "publish",
+        "plant/temperature"
+      ],
+      "index": 0,
+      "required_observation": [
+        "B1",
+        "pub_good",
+        "publish",
+        "plant/temperature"
+      ],
+      "site": [
+        "publish",
+        "B1",
+        ""
+      ]
+    },
+    {
+      "distinguishable": false,
+      "forbidden_observation": [
+        "B1",
+        "bridge_B1_B2",
+        "subscribe",
+        "plant/temperature"
+      ],
+      "index": 1,
+      "required_observation": [
+        "B1",
+        "bridge_B1_B2",
+        "subscribe",
+        "plant/temperature"
+      ],
+      "site": [
+        "bridge_read",
+        "B1",
+        "br_B1_B2"
+      ]
+    },
+    {
+      "distinguishable": false,
+      "forbidden_observation": [
+        "B2",
+        "bridge_B1_B2",
+        "publish",
+        "plant/temperature"
+      ],
+      "index": 2,
+      "required_observation": [
+        "B2",
+        "bridge_B1_B2",
+        "publish",
+        "plant/temperature"
+      ],
+      "site": [
+        "bridge_publish",
+        "B2",
+        "br_B1_B2"
+      ]
+    },
+    {
+      "distinguishable": false,
+      "forbidden_observation": [
+        "B2",
+        "sub_ops",
+        "subscribe",
+        "plant/temperature"
+      ],
+      "index": 3,
+      "required_observation": [
+        "B2",
+        "sub_ops",
+        "subscribe",
+        "plant/temperature"
+      ],
+      "site": [
+        "deliver",
+        "B2",
+        ""
+      ]
+    }
+  ],
+  "first_collapse_index": 1,
+  "first_distinguishable_index": 0,
+  "forbidden_flow": {
+    "logical_topic_class": "plant/temperature",
+    "origin": "pub_bad",
+    "subscriber": "sub_ops"
+  },
+  "has_origin_collapse": true,
+  "required_flow": {
+    "logical_topic_class": "plant/temperature",
+    "origin": "pub_good",
+    "subscriber": "sub_ops"
+  },
+  "site_assessments": [
+    {
+      "broker": "B1",
+      "classification": "separable",
+      "explanation": "At least one allowed local decision observes different principal/topic values for the paired flows.",
+      "site_id": "B1.publisher_acl",
+      "step_kinds": [
+        "publish"
+      ]
+    },
+    {
+      "broker": "B2",
+      "classification": "origin_indistinguishable",
+      "explanation": "All aligned local observations available to this repair site are identical for the required and forbidden flows.",
+      "site_id": "B2.bridge_acl",
+      "step_kinds": [
+        "bridge_publish",
+        "bridge_read"
+      ]
+    }
+  ]
+}

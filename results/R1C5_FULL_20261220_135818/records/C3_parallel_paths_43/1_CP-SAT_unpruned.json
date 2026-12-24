@@ -1,0 +1,150 @@
+{
+  "backend_status": "OPTIMAL",
+  "candidate_count": 4,
+  "candidate_ids": [
+    "deny__B3_branch_bridge_acl__B3__pbridge_43_13__publish__trusted_zone8_pressure",
+    "deny__B3_branch_bridge_acl__B3__pbridge_43_13__publish__untrusted_zone8_pressure",
+    "deny__B3_branch_bridge_acl__B3__pbridge_43_23__publish__trusted_zone8_pressure",
+    "deny__B3_branch_bridge_acl__B3__pbridge_43_23__publish__untrusted_zone8_pressure"
+  ],
+  "case": "C3_parallel_paths_43",
+  "edit_count": 2,
+  "encoding_hard_constraints": 18,
+  "encoding_variables": 18,
+  "engine": "CP-SAT",
+  "generated_candidate_count": 4,
+  "graph_arcs": 14,
+  "graph_nodes": 14,
+  "independent_verification": true,
+  "initial_rss_mb": 81.54296875,
+  "locality_score": 0,
+  "mode": "unpruned",
+  "path_counts": {
+    "forbidden:parallel_bad_43|parallel_sub_43|untrusted/zone8/pressure": 2,
+    "required:parallel_good_43|parallel_sub_43|trusted/zone8/pressure": 2
+  },
+  "peak_rss_delta_mb": 4.03125,
+  "peak_rss_mb": 85.57421875,
+  "position": 3,
+  "pruned_candidate_count": 0,
+  "rep": 1,
+  "rss_samples": 3,
+  "runtime_ms": 4.711300000053598,
+  "scalar_objective": 12,
+  "scenario_hash": "f3b71b036851ecddd240545f5238077d92c2e82145c832f3daf79e8d07362414",
+  "selected": [
+    {
+      "broker": "B3",
+      "cost": 1,
+      "id": "deny__B3_branch_bridge_acl__B3__pbridge_43_13__publish__untrusted_zone8_pressure",
+      "operation": "publish",
+      "principal": "pbridge_43_13",
+      "site_id": "B3.branch_bridge_acl",
+      "topic_filter": "untrusted/zone8/pressure"
+    },
+    {
+      "broker": "B3",
+      "cost": 1,
+      "id": "deny__B3_branch_bridge_acl__B3__pbridge_43_23__publish__untrusted_zone8_pressure",
+      "operation": "publish",
+      "principal": "pbridge_43_23",
+      "site_id": "B3.branch_bridge_acl",
+      "topic_filter": "untrusted/zone8/pressure"
+    }
+  ],
+  "status": "sat",
+  "valid": true,
+  "verification": {
+    "forbidden": [
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "untrusted/zone8/pressure",
+          "origin": "parallel_bad_43",
+          "subscriber": "parallel_sub_43"
+        },
+        "path": []
+      }
+    ],
+    "forbidden_violations": 0,
+    "required": [
+      {
+        "delivered": true,
+        "final_topic": "trusted/zone8/pressure",
+        "flow": {
+          "logical_topic_class": "trusted/zone8/pressure",
+          "origin": "parallel_good_43",
+          "subscriber": "parallel_sub_43"
+        },
+        "path": [
+          {
+            "bridge_id": null,
+            "broker": "B0",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "publish",
+            "rule_id": "a_good",
+            "topic": "trusted/zone8/pressure",
+            "visible_principal": "parallel_good_43"
+          },
+          {
+            "bridge_id": "p_43_01",
+            "broker": "B0",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a_pr_0",
+            "topic": "trusted/zone8/pressure",
+            "visible_principal": "pbridge_43_01"
+          },
+          {
+            "bridge_id": "p_43_01",
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a_pw_0",
+            "topic": "trusted/zone8/pressure",
+            "visible_principal": "pbridge_43_01"
+          },
+          {
+            "bridge_id": "p_43_13",
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a_pr_1",
+            "topic": "trusted/zone8/pressure",
+            "visible_principal": "pbridge_43_13"
+          },
+          {
+            "bridge_id": "p_43_13",
+            "broker": "B3",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a_pw_1",
+            "topic": "trusted/zone8/pressure",
+            "visible_principal": "pbridge_43_13"
+          },
+          {
+            "bridge_id": null,
+            "broker": "B3",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "deliver",
+            "rule_id": "a_sub",
+            "topic": "trusted/zone8/pressure",
+            "visible_principal": "parallel_sub_43"
+          }
+        ]
+      }
+    ],
+    "required_violations": 0,
+    "scenario_hash": "67a63013fed89c98d376b09a365d4f43d2fec9bbd9e8037d23c73c28e0dabd13",
+    "specification_holds": true
+  },
+  "weighted_cost": 2,
+  "worker_wall_s": 0.5630000000001019
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "figure": "Figure_1_Origin_Loss_Redesigned",
+    "dimensions": [
+      7200,
+      4860
+    ],
+    "png_bytes_equal": true,
+    "pixels_equal": true,
+    "reference_sha256": "6115370217963f53f79609b0fa670b7d93b4963cec8a24a8236f62b73d12cad5",
+    "generated_sha256": "6115370217963f53f79609b0fa670b7d93b4963cec8a24a8236f62b73d12cad5"
+  },
+  {
+    "figure": "Figure_2_Architecture_Redesigned",
+    "dimensions": [
+      7440,
+      5130
+    ],
+    "png_bytes_equal": true,
+    "pixels_equal": true,
+    "reference_sha256": "d8e0b0e543e0a239fef58105d8d37b9223cdc5ae813f2d14f3f1f0dbd4041c59",
+    "generated_sha256": "d8e0b0e543e0a239fef58105d8d37b9223cdc5ae813f2d14f3f1f0dbd4041c59"
+  },
+  {
+    "figure": "figure_orf_repairability_slack",
+    "dimensions": [
+      6480,
+      2610
+    ],
+    "png_bytes_equal": true,
+    "pixels_equal": true,
+    "reference_sha256": "e017927d2eb6216d55842faa8c3ef95539c1f7ab789fcf635cf74bf99e281888",
+    "generated_sha256": "e017927d2eb6216d55842faa8c3ef95539c1f7ab789fcf635cf74bf99e281888"
+  },
+  {
+    "figure": "figure_repair_feasibility_collateral_cost",
+    "dimensions": [
+      6660,
+      2730
+    ],
+    "png_bytes_equal": true,
+    "pixels_equal": true,
+    "reference_sha256": "9ea02eecc20baceccc4f2f83e7a50848cf4379ab9c5d08a3f1ab8ca528f152b6",
+    "generated_sha256": "9ea02eecc20baceccc4f2f83e7a50848cf4379ab9c5d08a3f1ab8ca528f152b6"
+  },
+  {
+    "figure": "figure_c5c_runtime",
+    "dimensions": [
+      6480,
+      3480
+    ],
+    "png_bytes_equal": true,
+    "pixels_equal": true,
+    "reference_sha256": "74c5ca8c5d6779e8cc7db877925332bac492cc7ae579cf13fb04a180643100af",
+    "generated_sha256": "74c5ca8c5d6779e8cc7db877925332bac492cc7ae579cf13fb04a180643100af"
+  },
+  {
+    "figure": "figure_c5c_memory",
+    "dimensions": [
+      6480,
+      3480
+    ],
+    "png_bytes_equal": true,
+    "pixels_equal": true,
+    "reference_sha256": "5761207c70bc919fd55d71d7b4b1cc5319b1ffe7be1a591c74d3a58a05867712",
+    "generated_sha256": "5761207c70bc919fd55d71d7b4b1cc5319b1ffe7be1a591c74d3a58a05867712"
+  },
+  {
+    "figure": "figure_c5c_candidate_reduction",
+    "dimensions": [
+      5640,
+      3150
+    ],
+    "png_bytes_equal": true,
+    "pixels_equal": true,
+    "reference_sha256": "b8403b94948c3edf42d98d25df2834840ed117025e1c1e1cc5699231b30fa635",
+    "generated_sha256": "b8403b94948c3edf42d98d25df2834840ed117025e1c1e1cc5699231b30fa635"
+  }
+]

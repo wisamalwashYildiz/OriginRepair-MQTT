@@ -1,0 +1,43 @@
+{
+  "assertions": 600,
+  "deployments": 8,
+  "feature_agreements": 64,
+  "feature_checks": 64,
+  "features": {
+    "alias": {
+      "checks": 8,
+      "passed": 8
+    },
+    "message_expiry": {
+      "checks": 8,
+      "passed": 8
+    },
+    "no_local": {
+      "checks": 8,
+      "passed": 8
+    },
+    "retain_as_published": {
+      "checks": 8,
+      "passed": 8
+    },
+    "retain_handling": {
+      "checks": 8,
+      "passed": 8
+    },
+    "session_expiry": {
+      "checks": 8,
+      "passed": 8
+    },
+    "shared": {
+      "checks": 8,
+      "passed": 8
+    },
+    "subscription_id": {
+      "checks": 8,
+      "passed": 8
+    }
+  },
+  "mosquitto_version": "2.1.2",
+  "passed": 8,
+  "passed_assertions": 600
+}

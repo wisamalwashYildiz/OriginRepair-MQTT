@@ -1,0 +1,34 @@
+{
+  "backend_status": "INFEASIBLE",
+  "candidate_count": 1,
+  "candidate_ids": [
+    "deny__B2_bridge_acl__B2__c3_bridge_constrained_unrepairable_43_1_2__publish__plant_zone5_pressure"
+  ],
+  "edit_count": null,
+  "encoding_hard_constraints": 24,
+  "encoding_variables": 20,
+  "engine": "CP-SAT",
+  "generated_candidate_count": 1,
+  "graph_arcs": 16,
+  "graph_nodes": 20,
+  "independent_verification": false,
+  "initial_rss_mb": 81.8515625,
+  "locality_score": null,
+  "mode": "unpruned",
+  "path_counts": {
+    "forbidden:bad0_constrained_unrepairable_43|sub_constrained_unrepairable_43|plant/zone5/pressure": 1,
+    "forbidden:bad1_constrained_unrepairable_43|sub_constrained_unrepairable_43|plant/zone5/pressure": 1,
+    "forbidden:bad2_constrained_unrepairable_43|sub_constrained_unrepairable_43|plant/zone5/pressure": 1,
+    "required:good_constrained_unrepairable_43|sub_constrained_unrepairable_43|plant/zone5/pressure": 1
+  },
+  "peak_rss_delta_mb": 2.43359375,
+  "peak_rss_mb": 84.28515625,
+  "pruned_candidate_count": 0,
+  "rss_samples": 3,
+  "runtime_ms": 3.576699999939592,
+  "scenario_hash": "da0f6d3e3d8c6f6978c3db73a66d9db564c4d0c204183e4b0f9d19db7c03ef5c",
+  "selected": [],
+  "status": "unsat",
+  "verification": null,
+  "weighted_cost": null
+}

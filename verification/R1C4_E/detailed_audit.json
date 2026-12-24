@@ -1,0 +1,119 @@
+{
+  "broker_artifacts_checked": 72,
+  "by_feature": {
+    "alias": {
+      "assertions": 64,
+      "feature_agreements": 8,
+      "feature_checks": 8,
+      "passed_assertions": 64
+    },
+    "message_expiry": {
+      "assertions": 112,
+      "feature_agreements": 8,
+      "feature_checks": 8,
+      "passed_assertions": 112
+    },
+    "no_local": {
+      "assertions": 96,
+      "feature_agreements": 8,
+      "feature_checks": 8,
+      "passed_assertions": 96
+    },
+    "retain_as_published": {
+      "assertions": 64,
+      "feature_agreements": 8,
+      "feature_checks": 8,
+      "passed_assertions": 64
+    },
+    "retain_handling": {
+      "assertions": 96,
+      "feature_agreements": 8,
+      "feature_checks": 8,
+      "passed_assertions": 96
+    },
+    "session_expiry": {
+      "assertions": 104,
+      "feature_agreements": 8,
+      "feature_checks": 8,
+      "passed_assertions": 104
+    },
+    "shared": {
+      "assertions": 32,
+      "feature_agreements": 8,
+      "feature_checks": 8,
+      "passed_assertions": 32
+    },
+    "subscription_id": {
+      "assertions": 32,
+      "feature_agreements": 8,
+      "feature_checks": 8,
+      "passed_assertions": 32
+    }
+  },
+  "by_phase": {
+    "before": {
+      "assertions": 300,
+      "feature_agreements": 32,
+      "feature_checks": 32,
+      "passed_assertions": 300
+    },
+    "repaired": {
+      "assertions": 300,
+      "feature_agreements": 32,
+      "feature_checks": 32,
+      "passed_assertions": 300
+    }
+  },
+  "by_variant": {
+    "exact_2broker": {
+      "assertions": 150,
+      "feature_agreements": 16,
+      "feature_checks": 16,
+      "passed_assertions": 150
+    },
+    "multihop_3broker": {
+      "assertions": 150,
+      "feature_agreements": 16,
+      "feature_checks": 16,
+      "passed_assertions": 150
+    },
+    "rewrite_2broker": {
+      "assertions": 150,
+      "feature_agreements": 16,
+      "feature_checks": 16,
+      "passed_assertions": 150
+    },
+    "wildcard_2broker": {
+      "assertions": 150,
+      "feature_agreements": 16,
+      "feature_checks": 16,
+      "passed_assertions": 150
+    }
+  },
+  "evidence_sha256": "785605cac6b8ce6f3a3537e53893e1997be74a49609244a693764a462569cb25",
+  "mosquitto_version": "2.1.2",
+  "publisher_ack_codes": {
+    "before:False": {
+      "0": 36
+    },
+    "before:True": {
+      "0": 52
+    },
+    "repaired:False": {
+      "135": 36
+    },
+    "repaired:True": {
+      "0": 52
+    }
+  },
+  "status": "PASS",
+  "totals": {
+    "assertions": 600,
+    "deployments": 8,
+    "feature_agreements": 64,
+    "feature_checks": 64,
+    "passed_assertions": 600,
+    "publication_operations": 176
+  },
+  "unique_nonempty_publication_markers": 160
+}

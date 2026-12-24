@@ -1,0 +1,132 @@
+{
+  "allowed_site_ids": null,
+  "candidate_count": 1,
+  "candidate_ids": [
+    "deny__B0_publisher_acl__B0__cycle_bad_42__publish__plant_cycle3_temperature"
+  ],
+  "edit_count": 1,
+  "encoding_hard_constraints": 2,
+  "encoding_variables": 1,
+  "engine": "Z3",
+  "generated_candidate_count": 2,
+  "independent_verification": true,
+  "initial_rss_mb": 30.57421875,
+  "locality_score": 0,
+  "mode": "pruned",
+  "path_counts": {
+    "forbidden:cycle_bad_42|cycle_sub_42|plant/cycle3/temperature": 1,
+    "required:cycle_good_42|cycle_sub_42|plant/cycle3/temperature": 1
+  },
+  "peak_rss_delta_mb": 20.484375,
+  "peak_rss_mb": 51.05859375,
+  "pruned_candidate_count": 1,
+  "rss_samples": 3,
+  "runtime_ms": 5.396500000188098,
+  "scenario_hash": "946a7db0657f71f45e95bbbea3f5ef29521b2f60199775760a01db22fe9ec3ba",
+  "selected": [
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__cycle_bad_42__publish__plant_cycle3_temperature",
+      "operation": "publish",
+      "principal": "cycle_bad_42",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/cycle3/temperature"
+    }
+  ],
+  "status": "sat",
+  "verification": {
+    "forbidden": [
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "plant/cycle3/temperature",
+          "origin": "cycle_bad_42",
+          "subscriber": "cycle_sub_42"
+        },
+        "path": []
+      }
+    ],
+    "forbidden_violations": 0,
+    "required": [
+      {
+        "delivered": true,
+        "final_topic": "plant/cycle3/temperature",
+        "flow": {
+          "logical_topic_class": "plant/cycle3/temperature",
+          "origin": "cycle_good_42",
+          "subscriber": "cycle_sub_42"
+        },
+        "path": [
+          {
+            "bridge_id": null,
+            "broker": "B0",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "publish",
+            "rule_id": "a_good",
+            "topic": "plant/cycle3/temperature",
+            "visible_principal": "cycle_good_42"
+          },
+          {
+            "bridge_id": "cy_42_01",
+            "broker": "B0",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a_cr_0",
+            "topic": "plant/cycle3/temperature",
+            "visible_principal": "cybridge_42_01"
+          },
+          {
+            "bridge_id": "cy_42_01",
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a_cw_0",
+            "topic": "plant/cycle3/temperature",
+            "visible_principal": "cybridge_42_01"
+          },
+          {
+            "bridge_id": "cy_42_12",
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a_cr_2",
+            "topic": "plant/cycle3/temperature",
+            "visible_principal": "cybridge_42_12"
+          },
+          {
+            "bridge_id": "cy_42_12",
+            "broker": "B2",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a_cw_2",
+            "topic": "plant/cycle3/temperature",
+            "visible_principal": "cybridge_42_12"
+          },
+          {
+            "bridge_id": null,
+            "broker": "B2",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "deliver",
+            "rule_id": "a_sub",
+            "topic": "plant/cycle3/temperature",
+            "visible_principal": "cycle_sub_42"
+          }
+        ]
+      }
+    ],
+    "required_violations": 0,
+    "scenario_hash": "be4da5c4bf19b5bbd84d41ce260c84b7019954a3398a4c82f687098d8d895db3",
+    "specification_holds": true
+  },
+  "weighted_cost": 1,
+  "z3_constraints": 2,
+  "z3_variables": 1
+}

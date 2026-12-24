@@ -1,0 +1,16 @@
+{
+  "deployments": 8,
+  "feature_checks": 64,
+  "features": [
+    "shared",
+    "alias",
+    "subscription_id",
+    "no_local",
+    "retain_handling",
+    "retain_as_published",
+    "message_expiry",
+    "session_expiry"
+  ],
+  "mosquitto_version": "2.1.2",
+  "timeout_s": 3.0
+}

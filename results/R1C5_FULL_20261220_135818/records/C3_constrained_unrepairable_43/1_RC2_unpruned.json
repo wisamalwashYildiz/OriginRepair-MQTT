@@ -1,0 +1,37 @@
+{
+  "candidate_count": 1,
+  "candidate_ids": [
+    "deny__B2_bridge_acl__B2__c3_bridge_constrained_unrepairable_43_1_2__publish__plant_zone5_pressure"
+  ],
+  "case": "C3_constrained_unrepairable_43",
+  "edit_count": null,
+  "encoding_hard_constraints": 5,
+  "encoding_soft_constraints": 1,
+  "encoding_variables": 2,
+  "engine": "RC2",
+  "generated_candidate_count": 1,
+  "independent_verification": false,
+  "initial_rss_mb": 33.328125,
+  "locality_score": null,
+  "mode": "unpruned",
+  "path_counts": {
+    "forbidden:bad0_constrained_unrepairable_43|sub_constrained_unrepairable_43|plant/zone5/pressure": 1,
+    "forbidden:bad1_constrained_unrepairable_43|sub_constrained_unrepairable_43|plant/zone5/pressure": 1,
+    "forbidden:bad2_constrained_unrepairable_43|sub_constrained_unrepairable_43|plant/zone5/pressure": 1,
+    "required:good_constrained_unrepairable_43|sub_constrained_unrepairable_43|plant/zone5/pressure": 1
+  },
+  "peak_rss_delta_mb": 0.2109375,
+  "peak_rss_mb": 33.5390625,
+  "position": 0,
+  "pruned_candidate_count": 0,
+  "rep": 1,
+  "rss_samples": 3,
+  "runtime_ms": 0.8204999999179563,
+  "scenario_hash": "da0f6d3e3d8c6f6978c3db73a66d9db564c4d0c204183e4b0f9d19db7c03ef5c",
+  "selected": [],
+  "status": "unsat",
+  "valid": true,
+  "verification": null,
+  "weighted_cost": null,
+  "worker_wall_s": 0.20299999999997453
+}

@@ -1,0 +1,96 @@
+metadata:
+  schema_version: "1.0"
+  generator_version: "hand-microcase-v1"
+  seed: 42
+  family: "F2-origin-collision"
+  description: "Two origins collapse to the same downstream bridge identity and topic."
+
+brokers:
+  - id: B1
+    default_decision: deny
+  - id: B2
+    default_decision: deny
+
+clients:
+  - id: pub_good
+    home_broker: B1
+    role: publisher
+    domain: trusted
+  - id: pub_bad
+    home_broker: B1
+    role: publisher
+    domain: untrusted
+  - id: sub_ops
+    home_broker: B2
+    role: subscriber
+    domain: protected
+
+bridges:
+  - id: br_B1_B2
+    src: B1
+    dst: B2
+    visible_identity: bridge_B1_B2
+    topic_filter: "plant/#"
+    local_prefix: ""
+    remote_prefix: ""
+    cost: 5
+
+acls:
+  - id: a01_good_publish
+    broker: B1
+    principal: pub_good
+    operation: publish
+    topic_filter: "plant/#"
+    decision: allow
+  - id: a02_bad_publish
+    broker: B1
+    principal: pub_bad
+    operation: publish
+    topic_filter: "plant/#"
+    decision: allow
+  - id: a03_bridge_read
+    broker: B1
+    principal: bridge_B1_B2
+    operation: subscribe
+    topic_filter: "plant/#"
+    decision: allow
+  - id: a04_bridge_write
+    broker: B2
+    principal: bridge_B1_B2
+    operation: publish
+    topic_filter: "plant/#"
+    decision: allow
+  - id: a05_sub_read
+    broker: B2
+    principal: sub_ops
+    operation: subscribe
+    topic_filter: "plant/#"
+    decision: allow
+
+subscriptions:
+  - client: sub_ops
+    broker: B2
+    topic_filter: "plant/#"
+
+required_flows:
+  - origin: pub_good
+    subscriber: sub_ops
+    logical_topic_class: "plant/temperature"
+
+forbidden_flows:
+  - origin: pub_bad
+    subscriber: sub_ops
+    logical_topic_class: "plant/temperature"
+
+repair_sites:
+  - id: B1.publisher_acl
+    broker: B1
+    kinds: [acl_deny]
+  - id: B2.bridge_acl
+    broker: B2
+    kinds: [acl_deny]
+
+repair_costs:
+  local_acl: 1
+  bridge_acl: 5
+  namespace_rewrite: 10

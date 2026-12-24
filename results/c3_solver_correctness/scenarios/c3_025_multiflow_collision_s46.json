@@ -1,0 +1,208 @@
+{
+  "acls": [
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_bad_0",
+      "operation": "publish",
+      "principal": "bad0_multiflow_collision_46",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_bad_1",
+      "operation": "publish",
+      "principal": "bad1_multiflow_collision_46",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_br_read_0",
+      "operation": "subscribe",
+      "principal": "c3_bridge_multiflow_collision_46_0_1",
+      "topic_filter": "plant/zone5/flow"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_read_1",
+      "operation": "subscribe",
+      "principal": "c3_bridge_multiflow_collision_46_1_2",
+      "topic_filter": "plant/zone5/flow"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_write_0",
+      "operation": "publish",
+      "principal": "c3_bridge_multiflow_collision_46_0_1",
+      "topic_filter": "plant/zone5/flow"
+    },
+    {
+      "broker": "B2",
+      "decision": "allow",
+      "id": "a_br_write_1",
+      "operation": "publish",
+      "principal": "c3_bridge_multiflow_collision_46_1_2",
+      "topic_filter": "plant/zone5/flow"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_good",
+      "operation": "publish",
+      "principal": "good_multiflow_collision_46",
+      "topic_filter": "plant/#"
+    },
+    {
+      "broker": "B2",
+      "decision": "allow",
+      "id": "a_sub",
+      "operation": "subscribe",
+      "principal": "sub_multiflow_collision_46",
+      "topic_filter": "plant/#"
+    }
+  ],
+  "bridges": [
+    {
+      "cost": 5,
+      "dst": "B1",
+      "id": "c3_br_multiflow_collision_46_0_1",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B0",
+      "topic_filter": "plant/#",
+      "visible_identity": "c3_bridge_multiflow_collision_46_0_1"
+    },
+    {
+      "cost": 5,
+      "dst": "B2",
+      "id": "c3_br_multiflow_collision_46_1_2",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B1",
+      "topic_filter": "plant/#",
+      "visible_identity": "c3_bridge_multiflow_collision_46_1_2"
+    }
+  ],
+  "brokers": [
+    {
+      "default_decision": "deny",
+      "id": "B0"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B1"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B2"
+    }
+  ],
+  "clients": [
+    {
+      "domain": "untrusted",
+      "home_broker": "B0",
+      "id": "bad0_multiflow_collision_46",
+      "role": "publisher"
+    },
+    {
+      "domain": "untrusted",
+      "home_broker": "B0",
+      "id": "bad1_multiflow_collision_46",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B0",
+      "id": "good_multiflow_collision_46",
+      "role": "publisher"
+    },
+    {
+      "domain": "protected",
+      "home_broker": "B2",
+      "id": "sub_multiflow_collision_46",
+      "role": "subscriber"
+    }
+  ],
+  "forbidden_flows": [
+    {
+      "logical_topic_class": "plant/zone5/flow",
+      "origin": "bad0_multiflow_collision_46",
+      "subscriber": "sub_multiflow_collision_46"
+    },
+    {
+      "logical_topic_class": "plant/zone5/flow",
+      "origin": "bad1_multiflow_collision_46",
+      "subscriber": "sub_multiflow_collision_46"
+    }
+  ],
+  "metadata": {
+    "bad_publishers": 2,
+    "downstream_site_id": "B2.bridge_acl",
+    "expected_optimum_cost": 2,
+    "expected_optimum_edits": 2,
+    "expected_status": "sat",
+    "family": "multiflow_collision",
+    "generator_version": "0.4",
+    "relaxed_source_site": {
+      "broker": "B0",
+      "cost": 1,
+      "id": "B0.publisher_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "publish"
+      ]
+    },
+    "schema_version": "c3-v1",
+    "seed": 46,
+    "source_site_id": "B0.publisher_acl"
+  },
+  "repair_costs": {
+    "bridge_acl": 5,
+    "local_acl": 1,
+    "namespace_rewrite": 10
+  },
+  "repair_sites": [
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "B0.publisher_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "publish"
+      ]
+    },
+    {
+      "broker": "B2",
+      "cost": 5,
+      "id": "B2.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    }
+  ],
+  "required_flows": [
+    {
+      "logical_topic_class": "plant/zone5/flow",
+      "origin": "good_multiflow_collision_46",
+      "subscriber": "sub_multiflow_collision_46"
+    }
+  ],
+  "subscriptions": [
+    {
+      "broker": "B2",
+      "client": "sub_multiflow_collision_46",
+      "topic_filter": "plant/#"
+    }
+  ]
+}

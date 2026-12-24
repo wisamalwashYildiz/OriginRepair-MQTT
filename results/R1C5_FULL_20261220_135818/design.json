@@ -1,0 +1,261 @@
+{
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "design": "R1C5-v1",
+  "engine_versions": {
+    "ortools": "9.14.6206",
+    "python-sat": "1.9.dev4",
+    "z3": "4.15.3"
+  },
+  "installed_distributions": [
+    [
+      "PyYAML",
+      "6.0.3"
+    ],
+    [
+      "Pygments",
+      "2.21.0"
+    ],
+    [
+      "absl-py",
+      "2.5.1"
+    ],
+    [
+      "colorama",
+      "0.4.6"
+    ],
+    [
+      "contourpy",
+      "1.4.0"
+    ],
+    [
+      "cycler",
+      "0.12.1"
+    ],
+    [
+      "fonttools",
+      "4.65.0"
+    ],
+    [
+      "immutabledict",
+      "4.3.1"
+    ],
+    [
+      "iniconfig",
+      "2.3.0"
+    ],
+    [
+      "kiwisolver",
+      "1.5.1"
+    ],
+    [
+      "matplotlib",
+      "3.11.1"
+    ],
+    [
+      "networkx",
+      "3.5"
+    ],
+    [
+      "numpy",
+      "2.5.2"
+    ],
+    [
+      "numpy",
+      "2.5.5"
+    ],
+    [
+      "ortools",
+      "9.14.6206"
+    ],
+    [
+      "packaging",
+      "26.3"
+    ],
+    [
+      "paho-mqtt",
+      "2.1.0"
+    ],
+    [
+      "pandas",
+      "3.0.5"
+    ],
+    [
+      "pandas",
+      "3.1.2"
+    ],
+    [
+      "patsy",
+      "1.0.3"
+    ],
+    [
+      "pillow",
+      "12.3.0"
+    ],
+    [
+      "pip",
+      "26.2.1"
+    ],
+    [
+      "pluggy",
+      "1.6.0"
+    ],
+    [
+      "protobuf",
+      "6.31.1"
+    ],
+    [
+      "psutil",
+      "7.0.0"
+    ],
+    [
+      "pyparsing",
+      "3.3.2"
+    ],
+    [
+      "pytest",
+      "8.4.2"
+    ],
+    [
+      "python-dateutil",
+      "2.9.0.post0"
+    ],
+    [
+      "python-dateutil",
+      "4.0.0"
+    ],
+    [
+      "python-sat",
+      "1.9.dev4"
+    ],
+    [
+      "scipy",
+      "1.18.1"
+    ],
+    [
+      "six",
+      "1.17.0"
+    ],
+    [
+      "six",
+      "1.17.0"
+    ],
+    [
+      "statsmodels",
+      "0.14.6"
+    ],
+    [
+      "typing_extensions",
+      "4.16.0"
+    ],
+    [
+      "tzdata",
+      "2026.4"
+    ],
+    [
+      "tzdata",
+      "2026.6"
+    ],
+    [
+      "z3-solver",
+      "4.15.3.0"
+    ]
+  ],
+  "logical_cpu": 20,
+  "pilot": false,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "ram_bytes": 68479717376,
+  "repetitions": 2,
+  "scenario_hashes": {
+    "C3_constrained_unrepairable_42": "9ecb70fbe8b6c733088d39d2fefedc911364841a112d043d89d8cc9b68ba2403",
+    "C3_constrained_unrepairable_43": "da0f6d3e3d8c6f6978c3db73a66d9db564c4d0c204183e4b0f9d19db7c03ef5c",
+    "C3_cycle_stress_42": "946a7db0657f71f45e95bbbea3f5ef29521b2f60199775760a01db22fe9ec3ba",
+    "C3_cycle_stress_43": "a3bf7f15a48386c649f261467ab9ecb56e305dcf1427838ad92120a08718f137",
+    "C3_multiflow_collision_42": "7afd9177ad3658bdf7c133aa600bf3927d84dbc89d07ac807069fcaf77e8ea2d",
+    "C3_multiflow_collision_43": "cc95a279e1b12a243b65844bd033123b942ba84a10f155294c16a23fd5fd7697",
+    "C3_parallel_paths_42": "b27a62734611dd4f0c56169a7d9a55600f220e22315a1ee9490ee1cd076d7068",
+    "C3_parallel_paths_43": "f3b71b036851ecddd240545f5238077d92c2e82145c832f3daf79e8d07362414",
+    "C3_rewrite_multiflow_42": "7ed7ce481d806a2ae4b7f68834e4baea24ded710288d686c7646532756ce50e4",
+    "C3_rewrite_multiflow_43": "7eba48e4ec834ce56884b4c350ebdd649e3ee8b05519bd9c76b8f8bc29468512",
+    "C3_wildcard_multiflow_42": "b633ab0743b29d7fa191213ea501ec71c71d9abc8a4d3137f883f1dcade02bb6",
+    "C3_wildcard_multiflow_43": "f6a6e731b0a14d029d0b70c870b28e59a25fb5a0860ed362a8075cc8603ae900",
+    "C5B_h1_b4_p25_sparse_exact_c0_uniform_42": "ad5e51424f74865fdf5eec53abe39db3f2e7196b8980adcd033b633fec86a544",
+    "C5B_h1_b4_p25_sparse_exact_c0_uniform_43": "16545069ab6683647d54fa0d6262ac7388b1ed9c2ac1f8003d02e71935fefc31",
+    "C5B_h2_b4_p25_dense_plus_c25_weighted_42": "8672b8757c799770ddcd6d710b3af97a342add839e2e028d0cb3276da0419502",
+    "C5B_h2_b4_p25_dense_plus_c25_weighted_43": "7af8b0a816e9b0bbd14850c57f1c3d95c6ab45594a6667369e1bcff642a640bd",
+    "C5B_h3_b8_p50_sparse_rewrite_c0_weighted_42": "aa91e63c586ac8d91eb4eb445b05e85f659f26a3b4f8702b7eda4f474a12b931",
+    "C5B_h3_b8_p50_sparse_rewrite_c0_weighted_43": "d6403f52eee624d71d4afb252793c732a79a0b3d9bdf2c9121c69f71ac2480a7",
+    "C5B_h4_b8_p50_sparse_mixed_c10_uniform_42": "22db6c46100b0ed7b459f8582b54eda1a7b6f2ed5acd557c4f17362466e24f64",
+    "C5B_h4_b8_p50_sparse_mixed_c10_uniform_43": "f046585a59e286cfcd7337d7ce3cc3190f43d7bf5e0a225a148cdf95a2c71208",
+    "C5B_h5_b8_p50_dense_hash_c50_weighted_42": "a8ffdbb90b0fb82a8913faff656c3bac24828a1e41bdd52a282e178e45ea15ad",
+    "C5B_h5_b8_p50_dense_hash_c50_weighted_43": "8491bcbfe67bde7ed59b9557868b94fa86053402f56de97a4fedc1e52232fcaf",
+    "C5B_h6_b16_p100_sparse_mixed_c0_uniform_42": "c021b493d82194974b654baadaee286ee656734485c298e8bb36a24ac18e9ff8",
+    "C5B_h6_b16_p100_sparse_mixed_c0_uniform_43": "a972fca2ebed723bb4108190229c5c0d2b7bc8c7986e6ea8bb9c0f4312b3fdaa",
+    "C5B_h7_b16_p100_sparse_rewrite_c25_weighted_42": "d51044bc8f17a244ca3268dae893bdcef65b0540f45a180bc5d842376411bcc4",
+    "C5B_h7_b16_p100_sparse_rewrite_c25_weighted_43": "909dc97a0ddd08ff2b158960cb2897f5a63c4c19f1324b46bc79953af72e0594",
+    "C5B_h8_b16_p100_dense_hash_c50_uniform_42": "ed21e2ac8e69fc28e286a2d01978ddee1b2d72677be7b9cc306ed0903443eab8",
+    "C5B_h8_b16_p100_dense_hash_c50_uniform_43": "c20eb9fca7c7886fd489afd4cbc6d285b270baf2a12fa5dead4a4f2ff1694077",
+    "R1C3_n16_chain_collision_42": "ee6ae4ac467eba744e1af058baf4d4d9569af261a1c3c485a80a40358292a45f",
+    "R1C3_n16_chain_expensive_source_42": "79f185982987973cc0a42826c88d057487e06f6e039cd58e6a7da262d8f0cfaa",
+    "R1C3_n16_chain_restricted_collision_42": "a1b7f2bf50f5826286fa0598cdf9d3b69139e241145e00d32c56c7b82ad3179c",
+    "R1C3_n16_chain_restricted_separable_42": "60680a47c9f2e75ba0fcf625018e4d119f4b3c0a4a6744353727f550f80f25c2",
+    "R1C3_n16_chain_separable_42": "b71eaf56a63398b818b1b1954905fd9abedb429286a1c4b9987cafea4fcda550",
+    "R1C3_n16_paths64_collision_42": "09f706f1a38f0fe14ae65f5ecdf5036a1f38dd04a829bc1d3765336552285e8c",
+    "R1C3_n16_paths64_expensive_source_42": "faa40a8d265dc7887d28e0a65f139a4dced4b0ba8b5a772944a5ec576769d533",
+    "R1C3_n16_paths64_restricted_collision_42": "2f289eb3a3fb26ac28e6a3c4b1709239fa05aba2933a0288cd4faa95c28472e4",
+    "R1C3_n16_paths64_restricted_separable_42": "0240d6e4f0a282346536e5e0ec07c2c28cf7aee50e94d9e9822534768fc1b84d",
+    "R1C3_n16_paths64_separable_42": "1cd03f6f7705d7ca118511152fcbb352e4a8f43ca8b455ce3cae289b8f19e492",
+    "R1C3_n32_chain_collision_42": "7e20e454fb6fd02ad2e8e489d33e101ce601a7c3965dbdf21e4dcba8f50a4406",
+    "R1C3_n32_chain_expensive_source_42": "87dc4efeff06e1b55ee44e6fcdb2dfd9c2950eb3f214dcfc6913fe66c4da21f1",
+    "R1C3_n32_chain_restricted_collision_42": "966d3eee2cd9a6bf1da2bb2cbe9fd1255b7d9c23c6e1e29e16dcb37b881f2d67",
+    "R1C3_n32_chain_restricted_separable_42": "7ffc0d607ddbbab85dbe888957d8c452ad43e70e2309deedf6d5713fbfba34a9",
+    "R1C3_n32_chain_separable_42": "ea0f1f93d8281a2367f83a5baf666dafc6915915f77216aa9a14c643320aa591",
+    "R1C3_n32_paths256_collision_42": "3f01deb1637e9c8ce1de304cb80a265beaa8a78a7d3fb50ff659d553d1e89914",
+    "R1C3_n32_paths256_expensive_source_42": "d8bf6ac7d7ef394e4171512fa20caf25c2fa3891535df342ba88856fdc989188",
+    "R1C3_n32_paths256_more_policy_collision_42": "ea8bc0a8eb76cc85e1869390fd6136a74ff1aa98352e8ddabe773f57c3c9f539",
+    "R1C3_n32_paths256_more_policy_expensive_source_42": "3094fd9f113e404d3e9d90e8bee18edad2eb5b873c97caf584ee19b97bf643f5",
+    "R1C3_n32_paths256_more_policy_restricted_collision_42": "23c2b950069b2a719c41ffd41780c233dc82c892234fb817ad96afd1f214da37",
+    "R1C3_n32_paths256_more_policy_restricted_separable_42": "ae9739c0fea75af56688de7bef5b25ca368f8509c428c51ef56ac844ba1092e4",
+    "R1C3_n32_paths256_more_policy_separable_42": "bbd50229fc9f4a72dbb2ecc69b24b72364987e056a50b87c875220b5fe514ff0",
+    "R1C3_n32_paths256_restricted_collision_42": "44cc3327ff48663c8268bb141d242c1fc4d8186563a8a3dd023230cd0873a54e",
+    "R1C3_n32_paths256_restricted_separable_42": "d8199fc12a8540ed25b8a7e32cffa967aa7d971c95be0996c5f40c2483f670fa",
+    "R1C3_n32_paths256_separable_42": "b335738c13e65cda62785c49ea1934b2240c4b96826c3694de58f4766c486da6",
+    "R1C3_n32_paths512_collision_42": "0210ac18f150223d31d69a84f2dcac087cd1fae9fe148b79c18003eb758c71ac",
+    "R1C3_n32_paths512_expensive_source_42": "38ce23cb4c0116566a61dca09c98a676cd4b656f00fb1e581f515fc8c5a3b3f1",
+    "R1C3_n32_paths512_restricted_collision_42": "43e55c0dfb4b07d80230ae82e7bf0d0ae0a81cac9206e2a174f1fbe88a028e5c",
+    "R1C3_n32_paths512_restricted_separable_42": "479cef2441ac2be23a4cb08694be47b5f7ca4153d86f628b66a710db9fb0d391",
+    "R1C3_n32_paths512_separable_42": "a783fa9fe965e9d0591f4ef1d2b0e0d527ec4330199757d29dddae3999c62ceb",
+    "R1C3_n32_paths64_collision_42": "6b808356fc2cf6b52407362dc3553945bfdd330381293affce3d0ec48c4395e5",
+    "R1C3_n32_paths64_expensive_source_42": "97573301e48bb93dd18966ada7253e8ab928dcc0c3a66d926cbc00ce1a1cc226",
+    "R1C3_n32_paths64_restricted_collision_42": "ee1141d8f51abab01bc556dc2ca7b2cf17b81b1be43115f2b8349bbcf2e88077",
+    "R1C3_n32_paths64_restricted_separable_42": "453ca7bbed915cab6ce42e0dbc6137678c111e39a6a5c3932e0aedc7b8468bd8",
+    "R1C3_n32_paths64_separable_42": "d08e03e1ceaef7a17c4bd8f66120391972e7ba685ac34bee3e7d2104131ed2b7"
+  },
+  "source_hashes": {
+    "experiments\\r1c3_cases.py": "da4bca0470f88e6afd06ad805f6a014a062695e3bab522bd6f973234ee66da98",
+    "experiments\\r1c5_external.py": "b2658dc3d396a84cfe87a02d1dcbd1611d11af0fc0ba6e89e3eaf6fe7cd074f2",
+    "experiments\\r1c5_worker.py": "e95d6359ef20cdb27cc6a08a5ca6de58bae044688975b2a2b0f6d1060c6987c3",
+    "experiments\\run_r1c5.py": "cafbd09c6bd8540838de00cfb48b3ecd7bc77c2bdead96ad4ab580b499691b19",
+    "originrepair\\__init__.py": "dfeac55268f44c2fc81c6bedd3ab1188e93985fee28799ac75c4e20e2401cec7",
+    "originrepair\\baselines.py": "3ced3285247d8c3bced6afea048831a9dd59d08251e2f1a4e6a511482b53fc86",
+    "originrepair\\certificates.py": "d5a1cd658d9d2d7202872649dfc4c5561c29947dd673d6d54cd6c1b65fd781a1",
+    "originrepair\\distinguish.py": "820dcf0917607132f521af020dcdeb76f7ab3ba41cee7aa65927ee5f5fee817e",
+    "originrepair\\evidence.py": "7059059580e72674a3b3c4897247320ffc92c0b0a42ed4bacc727ed5114da89f",
+    "originrepair\\finalize.py": "5de5ad4b24bd6248d59c19ca9dc1cf2a967bd066b8be28f9b778b6642b4a000f",
+    "originrepair\\frontier.py": "403f06a8744dae1645733e25611208f94a1b87c3fb20ce9144ec22a1d3183ff5",
+    "originrepair\\generate.py": "ae4a7a0031b1329955cedb2f75504d36311529099f078337e822bf844bed1ee3",
+    "originrepair\\heterogeneous_benchmark.py": "a6945cb7a0ad9ffe433c1f25d72eb0af00f7ccacbbd465b03ca212c3a4daefc0",
+    "originrepair\\main_benchmark.py": "da539b6dd1b580768c66ec40e5b183644573d8479829fc2ddbbc3dbdefcbc229",
+    "originrepair\\model.py": "da6cb0b4451f71b1cce39a15c79df410b1d859143db6608ca38c12d05c27e914",
+    "originrepair\\mosquitto_adapter.py": "cbe99a9e066929bd2d0f90a4d2cee1ab76b1a151210d0ea93f0c019e5e1d2a4a",
+    "originrepair\\mqtt_semantics.py": "b7710c2f0a3dd4f34d003c787995560163dc14dc1761d805f3bd67d29c1f27f3",
+    "originrepair\\repair_patch.py": "238f25ba5444db7d959be6df7ba613196abe8176118d1ab0d24c102c66789624",
+    "originrepair\\replay_cases.py": "71e33ae5dbf39a85fc75058d034f35d0ed41966bb2e876bf75a2083d25f6b176",
+    "originrepair\\resource_monitor.py": "4f5d3ee31f25c4e736c7ee18ebb54b358f65fb99a66207fe383c85cb88c375e2",
+    "originrepair\\scale_benchmark.py": "44e9c1f68bae2dbd7f7e10e9dfe057a496f8bb25ed41678be3951378c30866ff",
+    "originrepair\\synthesize.py": "6a96196b51877198e8d67820671d078d5b2d6894d2891f98b8baa8aa6bcb7349",
+    "originrepair\\verify.py": "1bb87d3543aa1ce9d2d55b580eec671bcea3e0e8bf690c0ac27cccf9ae1db4ce",
+    "tests\\test_r1c5.py": "1d583939948661509bc575d216805fd46e2e220f840155baa7992356825bdb11"
+  },
+  "timeout_s": 180
+}

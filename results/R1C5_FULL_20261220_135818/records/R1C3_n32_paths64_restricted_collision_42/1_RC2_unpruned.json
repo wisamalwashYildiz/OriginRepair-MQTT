@@ -1,0 +1,11 @@
+{
+  "case": "R1C3_n32_paths64_restricted_collision_42",
+  "engine": "RC2",
+  "error": "wall limit 180s",
+  "mode": "unpruned",
+  "position": 5,
+  "rep": 1,
+  "status": "timeout",
+  "valid": false,
+  "worker_wall_s": 180.04700000000048
+}

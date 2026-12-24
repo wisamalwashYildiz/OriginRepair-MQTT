@@ -1,0 +1,10 @@
+--- B1/acl.before.txt
++++ B1/acl.after.txt
+@@ -3,6 +3,7 @@
+ topic read plant/#
+ 
+ user pub_bad
++topic deny plant/temperature
+ topic write plant/#
+ 
+ user pub_good

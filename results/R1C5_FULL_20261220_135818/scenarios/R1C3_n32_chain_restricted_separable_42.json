@@ -1,0 +1,1732 @@
+{
+  "acls": [
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00000",
+      "operation": "subscribe",
+      "principal": "bridge000",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B01",
+      "decision": "allow",
+      "id": "a00001",
+      "operation": "publish",
+      "principal": "bridge000",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B01",
+      "decision": "allow",
+      "id": "a00002",
+      "operation": "subscribe",
+      "principal": "bridge001",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B02",
+      "decision": "allow",
+      "id": "a00003",
+      "operation": "publish",
+      "principal": "bridge001",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B02",
+      "decision": "allow",
+      "id": "a00004",
+      "operation": "subscribe",
+      "principal": "bridge002",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B03",
+      "decision": "allow",
+      "id": "a00005",
+      "operation": "publish",
+      "principal": "bridge002",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B03",
+      "decision": "allow",
+      "id": "a00006",
+      "operation": "subscribe",
+      "principal": "bridge003",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B04",
+      "decision": "allow",
+      "id": "a00007",
+      "operation": "publish",
+      "principal": "bridge003",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B04",
+      "decision": "allow",
+      "id": "a00008",
+      "operation": "subscribe",
+      "principal": "bridge004",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B05",
+      "decision": "allow",
+      "id": "a00009",
+      "operation": "publish",
+      "principal": "bridge004",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B05",
+      "decision": "allow",
+      "id": "a00010",
+      "operation": "subscribe",
+      "principal": "bridge005",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B06",
+      "decision": "allow",
+      "id": "a00011",
+      "operation": "publish",
+      "principal": "bridge005",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B06",
+      "decision": "allow",
+      "id": "a00012",
+      "operation": "subscribe",
+      "principal": "bridge006",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B07",
+      "decision": "allow",
+      "id": "a00013",
+      "operation": "publish",
+      "principal": "bridge006",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B07",
+      "decision": "allow",
+      "id": "a00014",
+      "operation": "subscribe",
+      "principal": "bridge007",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B08",
+      "decision": "allow",
+      "id": "a00015",
+      "operation": "publish",
+      "principal": "bridge007",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B08",
+      "decision": "allow",
+      "id": "a00016",
+      "operation": "subscribe",
+      "principal": "bridge008",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B09",
+      "decision": "allow",
+      "id": "a00017",
+      "operation": "publish",
+      "principal": "bridge008",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B09",
+      "decision": "allow",
+      "id": "a00018",
+      "operation": "subscribe",
+      "principal": "bridge009",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B10",
+      "decision": "allow",
+      "id": "a00019",
+      "operation": "publish",
+      "principal": "bridge009",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B10",
+      "decision": "allow",
+      "id": "a00020",
+      "operation": "subscribe",
+      "principal": "bridge010",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B11",
+      "decision": "allow",
+      "id": "a00021",
+      "operation": "publish",
+      "principal": "bridge010",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B11",
+      "decision": "allow",
+      "id": "a00022",
+      "operation": "subscribe",
+      "principal": "bridge011",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B12",
+      "decision": "allow",
+      "id": "a00023",
+      "operation": "publish",
+      "principal": "bridge011",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B12",
+      "decision": "allow",
+      "id": "a00024",
+      "operation": "subscribe",
+      "principal": "bridge012",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B13",
+      "decision": "allow",
+      "id": "a00025",
+      "operation": "publish",
+      "principal": "bridge012",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B13",
+      "decision": "allow",
+      "id": "a00026",
+      "operation": "subscribe",
+      "principal": "bridge013",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B14",
+      "decision": "allow",
+      "id": "a00027",
+      "operation": "publish",
+      "principal": "bridge013",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B14",
+      "decision": "allow",
+      "id": "a00028",
+      "operation": "subscribe",
+      "principal": "bridge014",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B15",
+      "decision": "allow",
+      "id": "a00029",
+      "operation": "publish",
+      "principal": "bridge014",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B15",
+      "decision": "allow",
+      "id": "a00030",
+      "operation": "subscribe",
+      "principal": "bridge015",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B16",
+      "decision": "allow",
+      "id": "a00031",
+      "operation": "publish",
+      "principal": "bridge015",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B16",
+      "decision": "allow",
+      "id": "a00032",
+      "operation": "subscribe",
+      "principal": "bridge016",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B17",
+      "decision": "allow",
+      "id": "a00033",
+      "operation": "publish",
+      "principal": "bridge016",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B17",
+      "decision": "allow",
+      "id": "a00034",
+      "operation": "subscribe",
+      "principal": "bridge017",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B18",
+      "decision": "allow",
+      "id": "a00035",
+      "operation": "publish",
+      "principal": "bridge017",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B18",
+      "decision": "allow",
+      "id": "a00036",
+      "operation": "subscribe",
+      "principal": "bridge018",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B19",
+      "decision": "allow",
+      "id": "a00037",
+      "operation": "publish",
+      "principal": "bridge018",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B19",
+      "decision": "allow",
+      "id": "a00038",
+      "operation": "subscribe",
+      "principal": "bridge019",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B20",
+      "decision": "allow",
+      "id": "a00039",
+      "operation": "publish",
+      "principal": "bridge019",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B20",
+      "decision": "allow",
+      "id": "a00040",
+      "operation": "subscribe",
+      "principal": "bridge020",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B21",
+      "decision": "allow",
+      "id": "a00041",
+      "operation": "publish",
+      "principal": "bridge020",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B21",
+      "decision": "allow",
+      "id": "a00042",
+      "operation": "subscribe",
+      "principal": "bridge021",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B22",
+      "decision": "allow",
+      "id": "a00043",
+      "operation": "publish",
+      "principal": "bridge021",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B22",
+      "decision": "allow",
+      "id": "a00044",
+      "operation": "subscribe",
+      "principal": "bridge022",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B23",
+      "decision": "allow",
+      "id": "a00045",
+      "operation": "publish",
+      "principal": "bridge022",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B23",
+      "decision": "allow",
+      "id": "a00046",
+      "operation": "subscribe",
+      "principal": "bridge023",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B24",
+      "decision": "allow",
+      "id": "a00047",
+      "operation": "publish",
+      "principal": "bridge023",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B24",
+      "decision": "allow",
+      "id": "a00048",
+      "operation": "subscribe",
+      "principal": "bridge024",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B25",
+      "decision": "allow",
+      "id": "a00049",
+      "operation": "publish",
+      "principal": "bridge024",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B25",
+      "decision": "allow",
+      "id": "a00050",
+      "operation": "subscribe",
+      "principal": "bridge025",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B26",
+      "decision": "allow",
+      "id": "a00051",
+      "operation": "publish",
+      "principal": "bridge025",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B26",
+      "decision": "allow",
+      "id": "a00052",
+      "operation": "subscribe",
+      "principal": "bridge026",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B27",
+      "decision": "allow",
+      "id": "a00053",
+      "operation": "publish",
+      "principal": "bridge026",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B27",
+      "decision": "allow",
+      "id": "a00054",
+      "operation": "subscribe",
+      "principal": "bridge027",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B28",
+      "decision": "allow",
+      "id": "a00055",
+      "operation": "publish",
+      "principal": "bridge027",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B28",
+      "decision": "allow",
+      "id": "a00056",
+      "operation": "subscribe",
+      "principal": "bridge028",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B29",
+      "decision": "allow",
+      "id": "a00057",
+      "operation": "publish",
+      "principal": "bridge028",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B29",
+      "decision": "allow",
+      "id": "a00058",
+      "operation": "subscribe",
+      "principal": "bridge029",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B30",
+      "decision": "allow",
+      "id": "a00059",
+      "operation": "publish",
+      "principal": "bridge029",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B30",
+      "decision": "allow",
+      "id": "a00060",
+      "operation": "subscribe",
+      "principal": "bridge030",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B31",
+      "decision": "allow",
+      "id": "a00061",
+      "operation": "publish",
+      "principal": "bridge030",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B31",
+      "decision": "allow",
+      "id": "a00062",
+      "operation": "subscribe",
+      "principal": "s0",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B31",
+      "decision": "allow",
+      "id": "a00063",
+      "operation": "subscribe",
+      "principal": "s1",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00064",
+      "operation": "publish",
+      "principal": "g000",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/required/0"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00065",
+      "operation": "publish",
+      "principal": "b000",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/forbidden/0"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00066",
+      "operation": "publish",
+      "principal": "g001",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/required/1"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00067",
+      "operation": "publish",
+      "principal": "b001",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/forbidden/1"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00068",
+      "operation": "publish",
+      "principal": "g002",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/required/2"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00069",
+      "operation": "publish",
+      "principal": "b002",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/forbidden/2"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00070",
+      "operation": "publish",
+      "principal": "g003",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/required/3"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00071",
+      "operation": "publish",
+      "principal": "b003",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/forbidden/3"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00072",
+      "operation": "publish",
+      "principal": "g004",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/required/4"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00073",
+      "operation": "publish",
+      "principal": "b004",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/forbidden/4"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00074",
+      "operation": "publish",
+      "principal": "g005",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/required/5"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00075",
+      "operation": "publish",
+      "principal": "b005",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/forbidden/5"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00076",
+      "operation": "publish",
+      "principal": "g006",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/required/6"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00077",
+      "operation": "publish",
+      "principal": "b006",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/forbidden/6"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00078",
+      "operation": "publish",
+      "principal": "g007",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/required/7"
+    },
+    {
+      "broker": "B00",
+      "decision": "allow",
+      "id": "a00079",
+      "operation": "publish",
+      "principal": "b007",
+      "topic_filter": "scale/n32_chain_restricted_separable_42/forbidden/7"
+    }
+  ],
+  "bridges": [
+    {
+      "cost": 1,
+      "dst": "B01",
+      "id": "br000",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B00",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge000"
+    },
+    {
+      "cost": 1,
+      "dst": "B02",
+      "id": "br001",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B01",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge001"
+    },
+    {
+      "cost": 1,
+      "dst": "B03",
+      "id": "br002",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B02",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge002"
+    },
+    {
+      "cost": 1,
+      "dst": "B04",
+      "id": "br003",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B03",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge003"
+    },
+    {
+      "cost": 1,
+      "dst": "B05",
+      "id": "br004",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B04",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge004"
+    },
+    {
+      "cost": 1,
+      "dst": "B06",
+      "id": "br005",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B05",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge005"
+    },
+    {
+      "cost": 1,
+      "dst": "B07",
+      "id": "br006",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B06",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge006"
+    },
+    {
+      "cost": 1,
+      "dst": "B08",
+      "id": "br007",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B07",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge007"
+    },
+    {
+      "cost": 1,
+      "dst": "B09",
+      "id": "br008",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B08",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge008"
+    },
+    {
+      "cost": 1,
+      "dst": "B10",
+      "id": "br009",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B09",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge009"
+    },
+    {
+      "cost": 1,
+      "dst": "B11",
+      "id": "br010",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B10",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge010"
+    },
+    {
+      "cost": 1,
+      "dst": "B12",
+      "id": "br011",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B11",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge011"
+    },
+    {
+      "cost": 1,
+      "dst": "B13",
+      "id": "br012",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B12",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge012"
+    },
+    {
+      "cost": 1,
+      "dst": "B14",
+      "id": "br013",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B13",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge013"
+    },
+    {
+      "cost": 1,
+      "dst": "B15",
+      "id": "br014",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B14",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge014"
+    },
+    {
+      "cost": 1,
+      "dst": "B16",
+      "id": "br015",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B15",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge015"
+    },
+    {
+      "cost": 1,
+      "dst": "B17",
+      "id": "br016",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B16",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge016"
+    },
+    {
+      "cost": 1,
+      "dst": "B18",
+      "id": "br017",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B17",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge017"
+    },
+    {
+      "cost": 1,
+      "dst": "B19",
+      "id": "br018",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B18",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge018"
+    },
+    {
+      "cost": 1,
+      "dst": "B20",
+      "id": "br019",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B19",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge019"
+    },
+    {
+      "cost": 1,
+      "dst": "B21",
+      "id": "br020",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B20",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge020"
+    },
+    {
+      "cost": 1,
+      "dst": "B22",
+      "id": "br021",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B21",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge021"
+    },
+    {
+      "cost": 1,
+      "dst": "B23",
+      "id": "br022",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B22",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge022"
+    },
+    {
+      "cost": 1,
+      "dst": "B24",
+      "id": "br023",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B23",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge023"
+    },
+    {
+      "cost": 1,
+      "dst": "B25",
+      "id": "br024",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B24",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge024"
+    },
+    {
+      "cost": 1,
+      "dst": "B26",
+      "id": "br025",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B25",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge025"
+    },
+    {
+      "cost": 1,
+      "dst": "B27",
+      "id": "br026",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B26",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge026"
+    },
+    {
+      "cost": 1,
+      "dst": "B28",
+      "id": "br027",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B27",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge027"
+    },
+    {
+      "cost": 1,
+      "dst": "B29",
+      "id": "br028",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B28",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge028"
+    },
+    {
+      "cost": 1,
+      "dst": "B30",
+      "id": "br029",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B29",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge029"
+    },
+    {
+      "cost": 1,
+      "dst": "B31",
+      "id": "br030",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B30",
+      "topic_filter": "scale/#",
+      "visible_identity": "bridge030"
+    }
+  ],
+  "brokers": [
+    {
+      "default_decision": "deny",
+      "id": "B00"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B01"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B02"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B03"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B04"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B05"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B06"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B07"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B08"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B09"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B10"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B11"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B12"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B13"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B14"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B15"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B16"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B17"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B18"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B19"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B20"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B21"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B22"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B23"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B24"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B25"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B26"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B27"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B28"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B29"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B30"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B31"
+    }
+  ],
+  "clients": [
+    {
+      "domain": "untrusted",
+      "home_broker": "B00",
+      "id": "b000",
+      "role": "publisher"
+    },
+    {
+      "domain": "untrusted",
+      "home_broker": "B00",
+      "id": "b001",
+      "role": "publisher"
+    },
+    {
+      "domain": "untrusted",
+      "home_broker": "B00",
+      "id": "b002",
+      "role": "publisher"
+    },
+    {
+      "domain": "untrusted",
+      "home_broker": "B00",
+      "id": "b003",
+      "role": "publisher"
+    },
+    {
+      "domain": "untrusted",
+      "home_broker": "B00",
+      "id": "b004",
+      "role": "publisher"
+    },
+    {
+      "domain": "untrusted",
+      "home_broker": "B00",
+      "id": "b005",
+      "role": "publisher"
+    },
+    {
+      "domain": "untrusted",
+      "home_broker": "B00",
+      "id": "b006",
+      "role": "publisher"
+    },
+    {
+      "domain": "untrusted",
+      "home_broker": "B00",
+      "id": "b007",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B00",
+      "id": "g000",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B00",
+      "id": "g001",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B00",
+      "id": "g002",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B00",
+      "id": "g003",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B00",
+      "id": "g004",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B00",
+      "id": "g005",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B00",
+      "id": "g006",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B00",
+      "id": "g007",
+      "role": "publisher"
+    },
+    {
+      "domain": "protected",
+      "home_broker": "B31",
+      "id": "s0",
+      "role": "subscriber"
+    },
+    {
+      "domain": "protected",
+      "home_broker": "B31",
+      "id": "s1",
+      "role": "subscriber"
+    }
+  ],
+  "forbidden_flows": [
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/0",
+      "origin": "b000",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/0",
+      "origin": "b000",
+      "subscriber": "s1"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/1",
+      "origin": "b001",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/1",
+      "origin": "b001",
+      "subscriber": "s1"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/2",
+      "origin": "b002",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/2",
+      "origin": "b002",
+      "subscriber": "s1"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/3",
+      "origin": "b003",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/3",
+      "origin": "b003",
+      "subscriber": "s1"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/4",
+      "origin": "b004",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/4",
+      "origin": "b004",
+      "subscriber": "s1"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/5",
+      "origin": "b005",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/5",
+      "origin": "b005",
+      "subscriber": "s1"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/6",
+      "origin": "b006",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/6",
+      "origin": "b006",
+      "subscriber": "s1"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/7",
+      "origin": "b007",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/forbidden/7",
+      "origin": "b007",
+      "subscriber": "s1"
+    }
+  ],
+  "metadata": {
+    "brokers": 32,
+    "campaign": "R1C3",
+    "case_id": "n32_chain_restricted_separable_42",
+    "edges": 31,
+    "expected_status": "sat",
+    "independent_paths_per_flow": 1,
+    "mode": "restricted_separable",
+    "profile": "n32_chain",
+    "publishers": 16,
+    "seed": 42,
+    "subscribers": 2
+  },
+  "repair_costs": {
+    "bridge_acl": 5,
+    "local_acl": 1
+  },
+  "repair_sites": [
+    {
+      "broker": "B01",
+      "cost": 2,
+      "id": "B01.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B02",
+      "cost": 2,
+      "id": "B02.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B03",
+      "cost": 4,
+      "id": "B03.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B04",
+      "cost": 3,
+      "id": "B04.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B05",
+      "cost": 3,
+      "id": "B05.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B06",
+      "cost": 3,
+      "id": "B06.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B07",
+      "cost": 2,
+      "id": "B07.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B08",
+      "cost": 6,
+      "id": "B08.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B09",
+      "cost": 2,
+      "id": "B09.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B10",
+      "cost": 6,
+      "id": "B10.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B11",
+      "cost": 5,
+      "id": "B11.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B12",
+      "cost": 2,
+      "id": "B12.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B13",
+      "cost": 2,
+      "id": "B13.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B14",
+      "cost": 2,
+      "id": "B14.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B15",
+      "cost": 3,
+      "id": "B15.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B16",
+      "cost": 3,
+      "id": "B16.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B17",
+      "cost": 6,
+      "id": "B17.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B18",
+      "cost": 6,
+      "id": "B18.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B19",
+      "cost": 2,
+      "id": "B19.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B20",
+      "cost": 6,
+      "id": "B20.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B21",
+      "cost": 3,
+      "id": "B21.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B22",
+      "cost": 6,
+      "id": "B22.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B23",
+      "cost": 5,
+      "id": "B23.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B24",
+      "cost": 3,
+      "id": "B24.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B25",
+      "cost": 5,
+      "id": "B25.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B26",
+      "cost": 6,
+      "id": "B26.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B27",
+      "cost": 4,
+      "id": "B27.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B28",
+      "cost": 2,
+      "id": "B28.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B29",
+      "cost": 3,
+      "id": "B29.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B30",
+      "cost": 5,
+      "id": "B30.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    },
+    {
+      "broker": "B31",
+      "cost": 4,
+      "id": "B31.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    }
+  ],
+  "required_flows": [
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/0",
+      "origin": "g000",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/0",
+      "origin": "g000",
+      "subscriber": "s1"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/1",
+      "origin": "g001",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/1",
+      "origin": "g001",
+      "subscriber": "s1"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/2",
+      "origin": "g002",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/2",
+      "origin": "g002",
+      "subscriber": "s1"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/3",
+      "origin": "g003",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/3",
+      "origin": "g003",
+      "subscriber": "s1"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/4",
+      "origin": "g004",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/4",
+      "origin": "g004",
+      "subscriber": "s1"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/5",
+      "origin": "g005",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/5",
+      "origin": "g005",
+      "subscriber": "s1"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/6",
+      "origin": "g006",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/6",
+      "origin": "g006",
+      "subscriber": "s1"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/7",
+      "origin": "g007",
+      "subscriber": "s0"
+    },
+    {
+      "logical_topic_class": "scale/n32_chain_restricted_separable_42/required/7",
+      "origin": "g007",
+      "subscriber": "s1"
+    }
+  ],
+  "subscriptions": [
+    {
+      "broker": "B31",
+      "client": "s0",
+      "topic_filter": "scale/#"
+    },
+    {
+      "broker": "B31",
+      "client": "s1",
+      "topic_filter": "scale/#"
+    }
+  ]
+}

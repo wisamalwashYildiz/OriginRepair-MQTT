@@ -1,0 +1,29 @@
+{
+  "candidate_count": 0,
+  "candidate_ids": [],
+  "edit_count": null,
+  "encoding_hard_constraints": 3,
+  "encoding_soft_constraints": 0,
+  "encoding_variables": 1,
+  "engine": "RC2",
+  "generated_candidate_count": 1,
+  "independent_verification": false,
+  "initial_rss_mb": 33.16796875,
+  "locality_score": null,
+  "mode": "pruned",
+  "path_counts": {
+    "forbidden:bad0_constrained_unrepairable_42|sub_constrained_unrepairable_42|plant/zone1/temperature": 1,
+    "forbidden:bad1_constrained_unrepairable_42|sub_constrained_unrepairable_42|plant/zone1/temperature": 1,
+    "required:good_constrained_unrepairable_42|sub_constrained_unrepairable_42|plant/zone1/temperature": 1
+  },
+  "peak_rss_delta_mb": 0.1640625,
+  "peak_rss_mb": 33.33203125,
+  "pruned_candidate_count": 1,
+  "rss_samples": 3,
+  "runtime_ms": 1.080799999726878,
+  "scenario_hash": "9ecb70fbe8b6c733088d39d2fefedc911364841a112d043d89d8cc9b68ba2403",
+  "selected": [],
+  "status": "unsat",
+  "verification": null,
+  "weighted_cost": null
+}

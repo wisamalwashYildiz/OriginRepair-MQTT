@@ -1,0 +1,180 @@
+{
+  "backend_status": "OPTIMAL",
+  "candidate_count": 3,
+  "candidate_ids": [
+    "deny__B0_publisher_acl__B0__bad0_wildcard_multiflow_43__publish__plant_zone5_pressure",
+    "deny__B0_publisher_acl__B0__bad1_wildcard_multiflow_43__publish__plant_zone5_pressure",
+    "deny__B0_publisher_acl__B0__bad2_wildcard_multiflow_43__publish__plant_zone5_pressure"
+  ],
+  "case": "C3_wildcard_multiflow_43",
+  "edit_count": 3,
+  "encoding_hard_constraints": 23,
+  "encoding_variables": 22,
+  "engine": "CP-SAT",
+  "generated_candidate_count": 4,
+  "graph_arcs": 16,
+  "graph_nodes": 20,
+  "independent_verification": true,
+  "initial_rss_mb": 81.74609375,
+  "locality_score": 0,
+  "mode": "pruned",
+  "path_counts": {
+    "forbidden:bad0_wildcard_multiflow_43|sub_wildcard_multiflow_43|plant/zone5/pressure": 1,
+    "forbidden:bad1_wildcard_multiflow_43|sub_wildcard_multiflow_43|plant/zone5/pressure": 1,
+    "forbidden:bad2_wildcard_multiflow_43|sub_wildcard_multiflow_43|plant/zone5/pressure": 1,
+    "required:good_wildcard_multiflow_43|sub_wildcard_multiflow_43|plant/zone5/pressure": 1
+  },
+  "peak_rss_delta_mb": 3.94140625,
+  "peak_rss_mb": 85.6875,
+  "position": 2,
+  "pruned_candidate_count": 1,
+  "rep": 0,
+  "rss_samples": 3,
+  "runtime_ms": 4.490400000122463,
+  "scalar_objective": 15,
+  "scenario_hash": "f6a6e731b0a14d029d0b70c870b28e59a25fb5a0860ed362a8075cc8603ae900",
+  "selected": [
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__bad0_wildcard_multiflow_43__publish__plant_zone5_pressure",
+      "operation": "publish",
+      "principal": "bad0_wildcard_multiflow_43",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/zone5/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__bad1_wildcard_multiflow_43__publish__plant_zone5_pressure",
+      "operation": "publish",
+      "principal": "bad1_wildcard_multiflow_43",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/zone5/pressure"
+    },
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__bad2_wildcard_multiflow_43__publish__plant_zone5_pressure",
+      "operation": "publish",
+      "principal": "bad2_wildcard_multiflow_43",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/zone5/pressure"
+    }
+  ],
+  "status": "sat",
+  "valid": true,
+  "verification": {
+    "forbidden": [
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "plant/zone5/pressure",
+          "origin": "bad0_wildcard_multiflow_43",
+          "subscriber": "sub_wildcard_multiflow_43"
+        },
+        "path": []
+      },
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "plant/zone5/pressure",
+          "origin": "bad1_wildcard_multiflow_43",
+          "subscriber": "sub_wildcard_multiflow_43"
+        },
+        "path": []
+      },
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "plant/zone5/pressure",
+          "origin": "bad2_wildcard_multiflow_43",
+          "subscriber": "sub_wildcard_multiflow_43"
+        },
+        "path": []
+      }
+    ],
+    "forbidden_violations": 0,
+    "required": [
+      {
+        "delivered": true,
+        "final_topic": "plant/zone5/pressure",
+        "flow": {
+          "logical_topic_class": "plant/zone5/pressure",
+          "origin": "good_wildcard_multiflow_43",
+          "subscriber": "sub_wildcard_multiflow_43"
+        },
+        "path": [
+          {
+            "bridge_id": null,
+            "broker": "B0",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "publish",
+            "rule_id": "a_good",
+            "topic": "plant/zone5/pressure",
+            "visible_principal": "good_wildcard_multiflow_43"
+          },
+          {
+            "bridge_id": "c3_br_wildcard_multiflow_43_0_1",
+            "broker": "B0",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a_br_read_0",
+            "topic": "plant/zone5/pressure",
+            "visible_principal": "c3_bridge_wildcard_multiflow_43_0_1"
+          },
+          {
+            "bridge_id": "c3_br_wildcard_multiflow_43_0_1",
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a_br_write_0",
+            "topic": "plant/zone5/pressure",
+            "visible_principal": "c3_bridge_wildcard_multiflow_43_0_1"
+          },
+          {
+            "bridge_id": "c3_br_wildcard_multiflow_43_1_2",
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a_br_read_1",
+            "topic": "plant/zone5/pressure",
+            "visible_principal": "c3_bridge_wildcard_multiflow_43_1_2"
+          },
+          {
+            "bridge_id": "c3_br_wildcard_multiflow_43_1_2",
+            "broker": "B2",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a_br_write_1",
+            "topic": "plant/zone5/pressure",
+            "visible_principal": "c3_bridge_wildcard_multiflow_43_1_2"
+          },
+          {
+            "bridge_id": null,
+            "broker": "B2",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "deliver",
+            "rule_id": "a_sub",
+            "topic": "plant/zone5/pressure",
+            "visible_principal": "sub_wildcard_multiflow_43"
+          }
+        ]
+      }
+    ],
+    "required_violations": 0,
+    "scenario_hash": "6ed57c57e3656880a1a3057ad30d8ee101b30ad8053069e6703cd105d210118b",
+    "specification_holds": true
+  },
+  "weighted_cost": 3,
+  "worker_wall_s": 0.5
+}

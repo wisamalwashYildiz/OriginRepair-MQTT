@@ -1,0 +1,12 @@
+{
+  "campaigns": 16,
+  "mosquitto_version": "2.1.2",
+  "mqtt5_expiry_s": 120,
+  "offline_sessions": 32,
+  "probes": 144,
+  "session_modes": [
+    "persistent",
+    "clean"
+  ],
+  "timeout_s": 3.0
+}

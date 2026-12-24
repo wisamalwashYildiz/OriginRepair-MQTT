@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "allowed_sites_exist": true,
+    "certificate_hash_valid": true,
+    "certificate_version_supported": true,
+    "frontier_summary_matches": true,
+    "scenario_hash_matches": true,
+    "solver_status_claim_is_unsat": true,
+    "structural_condition_holds": true
+  },
+  "details": {
+    "certificate_type": "structural_unseparability",
+    "optimization_rerun": false,
+    "violating_sites": []
+  },
+  "passed": true
+}

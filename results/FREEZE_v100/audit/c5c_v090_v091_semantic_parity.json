@@ -1,0 +1,20 @@
+{
+  "method_rows_compared": 80,
+  "passed": true,
+  "scenario_count": 40,
+  "scenario_files_equal": true,
+  "semantic_columns": [
+    "scenario_hash",
+    "status",
+    "weighted_cost",
+    "edit_count",
+    "candidate_count",
+    "generated_candidate_count",
+    "pruned_candidate_count",
+    "z3_constraints",
+    "z3_variables"
+  ],
+  "semantic_columns_equal": true,
+  "v090_present": true,
+  "v091_present": true
+}

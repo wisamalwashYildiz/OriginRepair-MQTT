@@ -1,0 +1,21 @@
+{
+  "brokers": {
+    "B0": {
+      "acl": "results\\R1C4_D\\deployments\\exact_2broker_v50_clean\\initial\\B0\\acl.txt",
+      "config": "results\\R1C4_D\\deployments\\exact_2broker_v50_clean\\initial\\B0\\mosquitto.conf",
+      "log": "results\\R1C4_D\\deployments\\exact_2broker_v50_clean\\initial\\B0\\broker.log",
+      "password": "results\\R1C4_D\\deployments\\exact_2broker_v50_clean\\initial\\B0\\passwd.txt"
+    },
+    "B1": {
+      "acl": "results\\R1C4_D\\deployments\\exact_2broker_v50_clean\\initial\\B1\\acl.txt",
+      "config": "results\\R1C4_D\\deployments\\exact_2broker_v50_clean\\initial\\B1\\mosquitto.conf",
+      "log": "results\\R1C4_D\\deployments\\exact_2broker_v50_clean\\initial\\B1\\broker.log",
+      "password": "results\\R1C4_D\\deployments\\exact_2broker_v50_clean\\initial\\B1\\passwd.txt"
+    }
+  },
+  "mosquitto_version": "2.1.2",
+  "ports": {
+    "B0": 52885,
+    "B1": 52886
+  }
+}

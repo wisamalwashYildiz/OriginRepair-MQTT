@@ -1,0 +1,13 @@
+{
+  "archived_configurations": 200,
+  "archived_decisions": 400,
+  "archived_bundles": 10,
+  "archived_files": 30,
+  "regressions": 4,
+  "live_completed": true,
+  "mosquitto_version": "2.1.2",
+  "live_deployments": 200,
+  "live_decisions": 400,
+  "live_agreements": 400,
+  "new_bundles": 10
+}

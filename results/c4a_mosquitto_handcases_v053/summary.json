@@ -1,0 +1,19 @@
+{
+  "agreement_rate": 1.0,
+  "agreements": 20,
+  "baseline_forbidden_decisions": 5,
+  "baseline_forbidden_observed_delivered": 5,
+  "completed_utc": "2026-09-20T20:07:33.189965+00:00",
+  "decisions": 20,
+  "fresh_deployments": 10,
+  "handcases": 5,
+  "mismatches": 0,
+  "mosquitto_binary": "[LOCAL_PATH_WITHHELD]",
+  "mosquitto_version": "2.1.2",
+  "pass": true,
+  "repaired_forbidden_decisions": 5,
+  "repaired_forbidden_observed_blocked": 5,
+  "required_decisions": 10,
+  "required_observed_delivered": 10,
+  "stage": "c4a_real_mosquitto_handcases"
+}

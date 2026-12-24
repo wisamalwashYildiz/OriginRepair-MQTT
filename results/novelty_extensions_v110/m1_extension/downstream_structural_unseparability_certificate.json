@@ -1,0 +1,53 @@
+{
+  "allowed_site_ids": [
+    "B2.bridge_acl"
+  ],
+  "certificate_sha256": "abb1146c90b486d0fa76179db94fd30f7f20e421622cafcfc474b0d39d817685",
+  "certificate_type": "structural_unseparability",
+  "certificate_version": "originrepair-evidence-certificate-v1.1",
+  "checker_scope": "The checker independently validates the structural unseparability condition and certificate integrity. It does not re-run Z3 and is not a generic SMT proof certificate.",
+  "forbidden_flow": {
+    "logical_topic_class": "plant/temperature",
+    "origin": "pub_bad",
+    "subscriber": "sub_ops"
+  },
+  "origin_repairability_frontier": {
+    "first_indistinguishable_index": 1,
+    "first_indistinguishable_site": [
+      "bridge_read",
+      "B1",
+      "br_B1_B2"
+    ],
+    "indistinguishable_repair_sites": [
+      "B2.bridge_acl"
+    ],
+    "last_separable_index": 0,
+    "last_separable_site": [
+      "publish",
+      "B1",
+      ""
+    ],
+    "repairability_slack": 1,
+    "separable_repair_sites": [
+      "B1.publisher_acl"
+    ],
+    "status": "frontier_detected"
+  },
+  "required_flow": {
+    "logical_topic_class": "plant/temperature",
+    "origin": "pub_good",
+    "subscriber": "sub_ops"
+  },
+  "scenario_hash": "031189f99e52607b11d80e26c5233171c06ca1ea321341b428bb4c00aa969b32",
+  "solver_evidence": {
+    "generated_candidate_count": 1,
+    "pruned_candidate_count": 1,
+    "status": "unsat",
+    "z3_constraints": 2,
+    "z3_variables": 0
+  },
+  "structural_condition": {
+    "holds": true,
+    "statement": "Every permitted aligned local repair site is origin-indistinguishable for the paired required/forbidden flows; a deterministic rule over those observations cannot deny one while preserving the other."
+  }
+}

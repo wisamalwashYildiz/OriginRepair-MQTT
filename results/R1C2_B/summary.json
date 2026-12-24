@@ -1,0 +1,15 @@
+{
+  "configurations": 480,
+  "oracle_checks": 48,
+  "passed": 480,
+  "phases": {
+    "before": 160,
+    "shared_allow": 160,
+    "stale": 160
+  },
+  "solver_executions": 960,
+  "statuses": {
+    "sat": 320,
+    "unsat": 160
+  }
+}

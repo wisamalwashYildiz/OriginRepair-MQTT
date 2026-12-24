@@ -1,0 +1,119 @@
+{
+  "b4_runtime_ms": {
+    "bootstrap_reps": 4000,
+    "ci95_high": 716.2746999999999,
+    "ci95_low": 263.19175,
+    "estimate": 380.02475,
+    "n": 80,
+    "statistic": "median"
+  },
+  "b4_vs_proposed_candidate_count_b4_minus_proposed": {
+    "delta_mean_bootstrap": {
+      "bootstrap_reps": 4000,
+      "ci95_high": 538.75375,
+      "ci95_low": 375.823125,
+      "estimate": 458.325,
+      "n": 80,
+      "statistic": "mean"
+    },
+    "delta_median_bootstrap": {
+      "bootstrap_reps": 4000,
+      "ci95_high": 265.0,
+      "ci95_low": 245.0,
+      "estimate": 250.0,
+      "n": 80,
+      "statistic": "median"
+    },
+    "label": "B4 candidates - Proposed Z3 variables",
+    "n": 80,
+    "positive_delta_fraction": 1.0,
+    "rank_biserial_effect": 1.0,
+    "wilcoxon_p_two_sided": 7.199101736823795e-15,
+    "wilcoxon_statistic": 0.0,
+    "zero_delta_fraction": 0.0
+  },
+  "generated_utc": "2026-09-20T21:19:49.149402+00:00",
+  "proposed_runtime_ms": {
+    "bootstrap_reps": 4000,
+    "ci95_high": 441.9796887500003,
+    "ci95_low": 160.1024,
+    "estimate": 243.2615,
+    "n": 80,
+    "statistic": "median"
+  },
+  "proposed_vs_b4_runtime_ms_b4_minus_proposed": {
+    "delta_mean_bootstrap": {
+      "bootstrap_reps": 4000,
+      "ci95_high": 1270.7846159375,
+      "ci95_low": 684.5787775,
+      "estimate": 968.0183525,
+      "n": 80,
+      "statistic": "mean"
+    },
+    "delta_median_bootstrap": {
+      "bootstrap_reps": 4000,
+      "ci95_high": 255.73719999999997,
+      "ci95_low": 106.0666,
+      "estimate": 138.79559999999998,
+      "n": 80,
+      "statistic": "median"
+    },
+    "label": "B4 - Proposed runtime (ms)",
+    "n": 80,
+    "positive_delta_fraction": 1.0,
+    "rank_biserial_effect": 1.0,
+    "wilcoxon_p_two_sided": 7.849526548031477e-15,
+    "wilcoxon_statistic": 0.0,
+    "zero_delta_fraction": 0.0
+  },
+  "zero_collision_b1_vs_proposed_collateral_rate": {
+    "delta_mean_bootstrap": {
+      "bootstrap_reps": 4000,
+      "ci95_high": 1.0,
+      "ci95_low": 1.0,
+      "estimate": 1.0,
+      "n": 30,
+      "statistic": "mean"
+    },
+    "delta_median_bootstrap": {
+      "bootstrap_reps": 4000,
+      "ci95_high": 1.0,
+      "ci95_low": 1.0,
+      "estimate": 1.0,
+      "n": 30,
+      "statistic": "median"
+    },
+    "label": "B1 - Proposed collateral denial rate",
+    "n": 30,
+    "positive_delta_fraction": 1.0,
+    "rank_biserial_effect": 1.0,
+    "wilcoxon_p_two_sided": 4.320463057827488e-08,
+    "wilcoxon_statistic": 0.0,
+    "zero_delta_fraction": 0.0
+  },
+  "zero_collision_b1_vs_proposed_weighted_cost": {
+    "delta_mean_bootstrap": {
+      "bootstrap_reps": 4000,
+      "ci95_high": 106.93416666666667,
+      "ci95_low": 41.09916666666667,
+      "estimate": 71.53333333333333,
+      "n": 30,
+      "statistic": "mean"
+    },
+    "delta_median_bootstrap": {
+      "bootstrap_reps": 4000,
+      "ci95_high": 100.0,
+      "ci95_low": 12.0,
+      "estimate": 12.0,
+      "n": 30,
+      "statistic": "median"
+    },
+    "label": "B1 - Proposed weighted cost",
+    "n": 30,
+    "positive_delta_fraction": 0.7333333333333333,
+    "rank_biserial_effect": 1.0,
+    "wilcoxon_p_two_sided": 3.3484036195867064e-05,
+    "wilcoxon_statistic": 0.0,
+    "zero_delta_fraction": 0.26666666666666666
+  }
+}

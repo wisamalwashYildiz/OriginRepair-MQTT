@@ -1,0 +1,28 @@
+{
+  "brokers": {
+    "B0": {
+      "acl": "results\\R1C4_B\\deployments\\multihop_3broker_v50_q2_comp_loss_before\\B0\\acl.txt",
+      "config": "results\\R1C4_B\\deployments\\multihop_3broker_v50_q2_comp_loss_before\\B0\\mosquitto.conf",
+      "log": "results\\R1C4_B\\deployments\\multihop_3broker_v50_q2_comp_loss_before\\B0\\broker.log",
+      "password": "results\\R1C4_B\\deployments\\multihop_3broker_v50_q2_comp_loss_before\\B0\\passwd.txt"
+    },
+    "B1": {
+      "acl": "results\\R1C4_B\\deployments\\multihop_3broker_v50_q2_comp_loss_before\\B1\\acl.txt",
+      "config": "results\\R1C4_B\\deployments\\multihop_3broker_v50_q2_comp_loss_before\\B1\\mosquitto.conf",
+      "log": "results\\R1C4_B\\deployments\\multihop_3broker_v50_q2_comp_loss_before\\B1\\broker.log",
+      "password": "results\\R1C4_B\\deployments\\multihop_3broker_v50_q2_comp_loss_before\\B1\\passwd.txt"
+    },
+    "B2": {
+      "acl": "results\\R1C4_B\\deployments\\multihop_3broker_v50_q2_comp_loss_before\\B2\\acl.txt",
+      "config": "results\\R1C4_B\\deployments\\multihop_3broker_v50_q2_comp_loss_before\\B2\\mosquitto.conf",
+      "log": "results\\R1C4_B\\deployments\\multihop_3broker_v50_q2_comp_loss_before\\B2\\broker.log",
+      "password": "results\\R1C4_B\\deployments\\multihop_3broker_v50_q2_comp_loss_before\\B2\\passwd.txt"
+    }
+  },
+  "mosquitto_version": "2.1.2",
+  "ports": {
+    "B0": 62586,
+    "B1": 62587,
+    "B2": 62588
+  }
+}

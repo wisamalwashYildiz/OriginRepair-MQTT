@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "issue": "Missing json import in final console reporting",
+  "original_source_sha256": "35198cf2baa64784372a5247a1f0ea90dbbf480ec0b50fd7e26588fd68f222df",
+  "corrected_source_sha256": "eee7b136e3376eedb858aa1c2c515dc711d45684abf8ff0b941f29c6f1510133",
+  "evidence_sha256": "7d27c06b2390b882f2eb94428adc2fc75ad16dd11665c5f33cac32c33acead8f",
+  "summary_mode": "original_summary_verified",
+  "broker_experiments_rerun": false
+}

@@ -1,0 +1,146 @@
+{
+  "allowed_site_ids": null,
+  "candidates": [
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__bad_r1c4c3__publish__plant_r1c4c3_vibration",
+      "operation": "publish",
+      "principal": "bad_r1c4c3",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/r1c4c3/vibration"
+    }
+  ],
+  "edit_count": 1,
+  "generated_candidate_count": 2,
+  "locality_score": 0,
+  "mode": "pruned",
+  "path_counts": {
+    "forbidden:bad_r1c4c3|sub_r1c4c3|plant/r1c4c3/vibration": 1,
+    "required:good_r1c4c3|sub_r1c4c3|plant/r1c4c3/vibration": 1
+  },
+  "pruned_candidate_count": 1,
+  "pruned_candidates": [
+    {
+      "candidate": {
+        "broker": "B2",
+        "cost": 5,
+        "id": "deny__B2_bridge_acl__B2__bridge_r1c4c3_12__publish__plant_r1c4c3_vibration",
+        "operation": "publish",
+        "principal": "bridge_r1c4c3_12",
+        "site_id": "B2.bridge_acl",
+        "topic_filter": "plant/r1c4c3/vibration"
+      },
+      "reason": "local_observation_collision_blocks_all_required_paths",
+      "required_flows": [
+        "good_r1c4c3|sub_r1c4c3|plant/r1c4c3/vibration"
+      ]
+    }
+  ],
+  "selected": [
+    {
+      "broker": "B0",
+      "cost": 1,
+      "id": "deny__B0_publisher_acl__B0__bad_r1c4c3__publish__plant_r1c4c3_vibration",
+      "operation": "publish",
+      "principal": "bad_r1c4c3",
+      "site_id": "B0.publisher_acl",
+      "topic_filter": "plant/r1c4c3/vibration"
+    }
+  ],
+  "status": "sat",
+  "verification": {
+    "forbidden": [
+      {
+        "delivered": false,
+        "final_topic": null,
+        "flow": {
+          "logical_topic_class": "plant/r1c4c3/vibration",
+          "origin": "bad_r1c4c3",
+          "subscriber": "sub_r1c4c3"
+        },
+        "path": []
+      }
+    ],
+    "forbidden_violations": 0,
+    "required": [
+      {
+        "delivered": true,
+        "final_topic": "plant/r1c4c3/vibration",
+        "flow": {
+          "logical_topic_class": "plant/r1c4c3/vibration",
+          "origin": "good_r1c4c3",
+          "subscriber": "sub_r1c4c3"
+        },
+        "path": [
+          {
+            "bridge_id": null,
+            "broker": "B0",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "publish",
+            "rule_id": "a_good",
+            "topic": "plant/r1c4c3/vibration",
+            "visible_principal": "good_r1c4c3"
+          },
+          {
+            "bridge_id": "br_r1c4c3_01",
+            "broker": "B0",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a_br01_read",
+            "topic": "plant/r1c4c3/vibration",
+            "visible_principal": "bridge_r1c4c3_01"
+          },
+          {
+            "bridge_id": "br_r1c4c3_01",
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a_br01_write",
+            "topic": "plant/r1c4c3/vibration",
+            "visible_principal": "bridge_r1c4c3_01"
+          },
+          {
+            "bridge_id": "br_r1c4c3_12",
+            "broker": "B1",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_read",
+            "rule_id": "a_br12_read",
+            "topic": "plant/r1c4c3/vibration",
+            "visible_principal": "bridge_r1c4c3_12"
+          },
+          {
+            "bridge_id": "br_r1c4c3_12",
+            "broker": "B2",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "bridge_publish",
+            "rule_id": "a_br12_write",
+            "topic": "plant/r1c4c3/vibration",
+            "visible_principal": "bridge_r1c4c3_12"
+          },
+          {
+            "bridge_id": null,
+            "broker": "B2",
+            "decision": "allow",
+            "detail": "matching allow rule",
+            "kind": "deliver",
+            "rule_id": "a_sub",
+            "topic": "plant/r1c4c3/vibration",
+            "visible_principal": "sub_r1c4c3"
+          }
+        ]
+      }
+    ],
+    "required_violations": 0,
+    "scenario_hash": "97fe2029f4aac27006326b55dd2965431d2c5f4d59656cf1486e1ab24bccd6da",
+    "specification_holds": true
+  },
+  "weighted_cost": 1,
+  "z3_constraints": 2,
+  "z3_variables": 1
+}

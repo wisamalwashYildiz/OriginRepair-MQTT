@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "certificate_hash_valid": true,
+    "certificate_version_supported": true,
+    "edit_count_matches": true,
+    "forbidden_violations_zero": true,
+    "frontier_summary_matches": true,
+    "repaired_hash_matches": true,
+    "required_violations_zero": true,
+    "scenario_hash_matches": true,
+    "selected_edits_are_legal": true,
+    "specification_holds": true,
+    "weighted_cost_matches": true
+  },
+  "details": {
+    "certificate_type": "sat_repair",
+    "optimization_rerun": false,
+    "recomputed_repaired_scenario_hash": "0f4b672974c417db2e58fc49eaf3d777650f5b5ae1339c3e7c1f8d06acbb7653"
+  },
+  "passed": true
+}

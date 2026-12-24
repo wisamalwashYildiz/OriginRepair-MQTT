@@ -1,0 +1,10 @@
+agreement,brokers,campaign,case_id,edges,expected_status,independent_paths_per_flow,mode,profile,publishers,rep,seed,subscribers
+True,16,R1C3,n16_chain_collision_42,15,sat,1,collision,n16_chain,16,0,42,2
+True,16,R1C3,n16_chain_restricted_separable_42,15,sat,1,restricted_separable,n16_chain,16,0,42,2
+True,16,R1C3,n16_chain_restricted_collision_42,15,unsat,1,restricted_collision,n16_chain,16,0,42,2
+True,16,R1C3,n16_paths64_collision_42,26,sat,64,collision,n16_paths64,16,0,42,2
+True,16,R1C3,n16_paths64_restricted_separable_42,26,sat,64,restricted_separable,n16_paths64,16,0,42,2
+True,16,R1C3,n16_paths64_restricted_collision_42,26,unsat,64,restricted_collision,n16_paths64,16,0,42,2
+True,32,R1C3,n32_paths512_collision_42,48,sat,512,collision,n32_paths512,16,0,42,2
+True,32,R1C3,n32_paths512_restricted_separable_42,48,sat,512,restricted_separable,n32_paths512,16,0,42,2
+True,32,R1C3,n32_paths512_restricted_collision_42,48,unsat,512,restricted_collision,n32_paths512,16,0,42,2

@@ -1,0 +1,28 @@
+{
+  "b4_optimum_parity": true,
+  "baseline_forbidden_delivered": 1,
+  "baseline_required_delivered": 1,
+  "downstream_only_status": "unsat",
+  "downstream_site": "origin_indistinguishable",
+  "exhaustive_optimum_parity": true,
+  "independent_reverification_passed": true,
+  "m1_full_pilot_passed": true,
+  "origin_collapse_detected": true,
+  "proposed_edit_count": 1,
+  "proposed_selected": [
+    {
+      "broker": "B1",
+      "cost": 1,
+      "id": "deny__B1_publisher_acl__B1__pub_bad__publish__plant_temperature",
+      "operation": "publish",
+      "principal": "pub_bad",
+      "site_id": "B1.publisher_acl",
+      "topic_filter": "plant/temperature"
+    }
+  ],
+  "proposed_status": "sat",
+  "proposed_weighted_cost": 1,
+  "scenario_hash": "031189f99e52607b11d80e26c5233171c06ca1ea321341b428bb4c00aa969b32",
+  "stage": "m1_origin_repair_pilot",
+  "upstream_site": "separable"
+}

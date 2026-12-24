@@ -1,0 +1,67 @@
+[
+  {
+    "event": "CONNECT",
+    "wire_hex": null
+  },
+  {
+    "body_hex": "00000b22000a27001e8480210014",
+    "event": "CONNACK",
+    "header": 32
+  },
+  {
+    "event": "SESSION_PRESENT",
+    "value": 0
+  },
+  {
+    "event": "PUBLISH",
+    "wire_hex": "34430018706c616e742f7231633461322f74656d706572617475726500250052314334427c6631386130613639653430343430656262643038303432663662363730623337"
+  },
+  {
+    "body_hex": "0025",
+    "event": "PUBREC",
+    "header": 80
+  },
+  {
+    "event": "PUBREL",
+    "wire_hex": "62020025"
+  },
+  {
+    "body_hex": "0025",
+    "event": "PUBCOMP",
+    "header": 112
+  },
+  {
+    "event": "DISCARD_PUBCOMP"
+  },
+  {
+    "event": "CONNECT",
+    "wire_hex": null
+  },
+  {
+    "body_hex": "01000b22000a27001e8480210014",
+    "event": "CONNACK",
+    "header": 32
+  },
+  {
+    "event": "SESSION_PRESENT",
+    "value": 1
+  },
+  {
+    "event": "REPEAT_PUBREL",
+    "wire_hex": "62020025"
+  },
+  {
+    "body_hex": "0025",
+    "event": "PUBCOMP",
+    "header": 112
+  },
+  {
+    "event": "TERMINAL",
+    "negative_pubrec": false,
+    "reason": 0
+  },
+  {
+    "event": "DISCONNECT",
+    "wire_hex": "e000"
+  }
+]

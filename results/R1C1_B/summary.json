@@ -1,0 +1,79 @@
+{
+  "counts": {
+    "mqtt_agreements": 132,
+    "mqtt_sat": 112,
+    "mqtt_semantic_sat": 112,
+    "mqtt_unsat": 20,
+    "mqtt_z3_agreements": 132,
+    "stress_agreements": 16,
+    "stress_sat": 16,
+    "stress_z3_agreements": 16,
+    "synthetic_agreements": 1536,
+    "synthetic_sat": 699,
+    "synthetic_unsat": 837
+  },
+  "elimination_reasons": {
+    "mqtt": {
+      "asymmetric_dominance": 20,
+      "equivalent": 100,
+      "single_required_cut": 60
+    },
+    "stress": {
+      "equivalent": 520
+    },
+    "synthetic": {
+      "asymmetric_dominance": 135,
+      "equivalent": 93,
+      "irrelevant": 1703,
+      "single_required_cut": 888
+    }
+  },
+  "status": "PASS",
+  "totals": {
+    "mqtt": {
+      "candidates_baseline": 378,
+      "candidates_before": 438,
+      "candidates_equivalent": 278,
+      "candidates_full": 258,
+      "candidates_none": 438,
+      "improved_beyond_baseline": 42,
+      "nodes_baseline": 624,
+      "nodes_equivalent": 414,
+      "nodes_full": 404,
+      "nodes_none": 744,
+      "paths_baseline": 483,
+      "paths_before": 483,
+      "paths_equivalent": 483,
+      "paths_full": 396,
+      "paths_none": 483
+    },
+    "stress": {
+      "candidates_before": 680,
+      "candidates_equivalent": 160,
+      "candidates_full": 160,
+      "nodes_equivalent": 176,
+      "nodes_full": 176,
+      "paths_before": 176,
+      "paths_equivalent": 176,
+      "paths_full": 176
+    },
+    "synthetic": {
+      "candidates_baseline": 1442,
+      "candidates_before": 4033,
+      "candidates_equivalent": 1337,
+      "candidates_full": 1214,
+      "candidates_none": 4033,
+      "improved_beyond_baseline": 128,
+      "nodes_baseline": 2524,
+      "nodes_equivalent": 2457,
+      "nodes_full": 2403,
+      "nodes_none": 3160,
+      "paths_baseline": 8551,
+      "paths_before": 8551,
+      "paths_equivalent": 8551,
+      "paths_full": 4650,
+      "paths_none": 8551
+    }
+  },
+  "z3_version": "4.15.3"
+}

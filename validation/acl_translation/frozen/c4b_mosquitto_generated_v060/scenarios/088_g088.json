@@ -1,0 +1,178 @@
+{
+  "acls": [
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_bad",
+      "operation": "publish",
+      "principal": "b_g088",
+      "topic_filter": "untrusted/#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_br_0_read",
+      "operation": "subscribe",
+      "principal": "br_g088_01",
+      "topic_filter": "#"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_0_write",
+      "operation": "publish",
+      "principal": "br_g088_01",
+      "topic_filter": "#"
+    },
+    {
+      "broker": "B1",
+      "decision": "allow",
+      "id": "a_br_1_read",
+      "operation": "subscribe",
+      "principal": "br_g088_12",
+      "topic_filter": "#"
+    },
+    {
+      "broker": "B2",
+      "decision": "allow",
+      "id": "a_br_1_write",
+      "operation": "publish",
+      "principal": "br_g088_12",
+      "topic_filter": "#"
+    },
+    {
+      "broker": "B0",
+      "decision": "allow",
+      "id": "a_good",
+      "operation": "publish",
+      "principal": "g_g088",
+      "topic_filter": "trusted/#"
+    },
+    {
+      "broker": "B2",
+      "decision": "allow",
+      "id": "a_sub",
+      "operation": "subscribe",
+      "principal": "s_g088",
+      "topic_filter": "#"
+    }
+  ],
+  "bridges": [
+    {
+      "cost": 5,
+      "dst": "B1",
+      "id": "bridge_g088_01",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B0",
+      "topic_filter": "#",
+      "visible_identity": "br_g088_01"
+    },
+    {
+      "cost": 5,
+      "dst": "B2",
+      "id": "bridge_g088_12",
+      "local_prefix": "",
+      "remote_prefix": "",
+      "src": "B1",
+      "topic_filter": "#",
+      "visible_identity": "br_g088_12"
+    }
+  ],
+  "brokers": [
+    {
+      "default_decision": "deny",
+      "id": "B0"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B1"
+    },
+    {
+      "default_decision": "deny",
+      "id": "B2"
+    }
+  ],
+  "clients": [
+    {
+      "domain": "untrusted",
+      "home_broker": "B0",
+      "id": "b_g088",
+      "role": "publisher"
+    },
+    {
+      "domain": "trusted",
+      "home_broker": "B0",
+      "id": "g_g088",
+      "role": "publisher"
+    },
+    {
+      "domain": "protected",
+      "home_broker": "B2",
+      "id": "s_g088",
+      "role": "subscriber"
+    }
+  ],
+  "forbidden_flows": [
+    {
+      "logical_topic_class": "untrusted/z1/temperature",
+      "origin": "b_g088",
+      "subscriber": "s_g088"
+    }
+  ],
+  "metadata": {
+    "broker_count": 3,
+    "case_id": "g088",
+    "collision_expected": false,
+    "downstream_site_id": "B2.bridge_acl",
+    "family": "mosquitto_generated",
+    "generator_version": "0.6",
+    "rewrite": false,
+    "schema_version": "c4b-v1",
+    "seed": 50,
+    "variant": "separable_plain_3broker",
+    "wildcard_hash": false,
+    "wildcard_plus": false
+  },
+  "repair_costs": {
+    "bridge_acl": 5,
+    "local_acl": 1,
+    "namespace_rewrite": 10
+  },
+  "repair_sites": [
+    {
+      "broker": "B0",
+      "id": "B0.publisher_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "publish"
+      ]
+    },
+    {
+      "broker": "B2",
+      "id": "B2.bridge_acl",
+      "kinds": [
+        "acl_deny"
+      ],
+      "step_kinds": [
+        "bridge_publish"
+      ]
+    }
+  ],
+  "required_flows": [
+    {
+      "logical_topic_class": "trusted/z1/temperature",
+      "origin": "g_g088",
+      "subscriber": "s_g088"
+    }
+  ],
+  "subscriptions": [
+    {
+      "broker": "B2",
+      "client": "s_g088",
+      "topic_filter": "#"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "event": "CONNECT",
+    "wire_hex": null
+  },
+  {
+    "body_hex": "00000b22000a27001e8480210014",
+    "event": "CONNACK",
+    "header": 32
+  },
+  {
+    "event": "SESSION_PRESENT",
+    "value": 0
+  },
+  {
+    "event": "PUBLISH",
+    "wire_hex": "34430018706c616e742f7231633461322f74656d706572617475726500250052314334427c6363363065663832666365643462383362363763383235303537353638376137"
+  },
+  {
+    "body_hex": "002587",
+    "event": "PUBREC",
+    "header": 80
+  },
+  {
+    "event": "TERMINAL",
+    "negative_pubrec": true,
+    "reason": 135
+  },
+  {
+    "event": "DISCONNECT",
+    "wire_hex": "e000"
+  }
+]

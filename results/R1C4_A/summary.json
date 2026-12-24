@@ -1,0 +1,16 @@
+{
+  "agreements": 144,
+  "delivered": 120,
+  "deployments": 48,
+  "labels": {
+    "forbidden": 48,
+    "required_post": 48,
+    "required_pre": 48
+  },
+  "mosquitto_version": "2.1.2",
+  "not_observed": 24,
+  "paho_version": "2.1.0",
+  "passed": 48,
+  "probes": 144,
+  "timeout_s": 3.0
+}

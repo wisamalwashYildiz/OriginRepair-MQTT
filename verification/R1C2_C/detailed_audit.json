@@ -1,0 +1,79 @@
+{
+  "broker_artifact_files_checked": 864,
+  "mosquitto_version": "2.1.2",
+  "phases": {
+    "before": {
+      "agreements": 92,
+      "blocked": 0,
+      "delivered": 92,
+      "deployments": 16,
+      "forbidden_blocked": 0,
+      "forbidden_delivered": 60,
+      "probes": 92,
+      "required_delivered": 32
+    },
+    "refreshed": {
+      "agreements": 108,
+      "blocked": 76,
+      "delivered": 32,
+      "deployments": 16,
+      "forbidden_blocked": 76,
+      "forbidden_delivered": 0,
+      "probes": 108,
+      "required_delivered": 32
+    },
+    "repaired": {
+      "agreements": 92,
+      "blocked": 60,
+      "delivered": 32,
+      "deployments": 16,
+      "forbidden_blocked": 60,
+      "forbidden_delivered": 0,
+      "probes": 92,
+      "required_delivered": 32
+    },
+    "shared_allow": {
+      "agreements": 108,
+      "blocked": 60,
+      "delivered": 48,
+      "deployments": 16,
+      "forbidden_blocked": 60,
+      "forbidden_delivered": 16,
+      "probes": 108,
+      "required_delivered": 32
+    },
+    "shared_deny": {
+      "agreements": 92,
+      "blocked": 76,
+      "delivered": 16,
+      "deployments": 16,
+      "forbidden_blocked": 76,
+      "forbidden_delivered": 0,
+      "probes": 92,
+      "required_delivered": 16
+    },
+    "stale": {
+      "agreements": 108,
+      "blocked": 60,
+      "delivered": 48,
+      "deployments": 16,
+      "forbidden_blocked": 60,
+      "forbidden_delivered": 16,
+      "probes": 108,
+      "required_delivered": 32
+    }
+  },
+  "status": "PASS",
+  "timeout_s": 3.0,
+  "totals": {
+    "agreements": 600,
+    "blocked": 332,
+    "delivered": 268,
+    "deployments": 96,
+    "forbidden_blocked": 332,
+    "forbidden_delivered": 92,
+    "probes": 600,
+    "required_delivered": 176
+  },
+  "unique_markers": 600
+}

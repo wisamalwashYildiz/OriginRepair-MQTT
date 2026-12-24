@@ -1,0 +1,58 @@
+[
+  {
+    "event": "CONNECT",
+    "wire_hex": null
+  },
+  {
+    "body_hex": "0000",
+    "event": "CONNACK",
+    "header": 32
+  },
+  {
+    "event": "SESSION_PRESENT",
+    "value": 0
+  },
+  {
+    "event": "PUBLISH",
+    "wire_hex": "3247001d656467652f7231633461312f706c616e742f74656d7065726174757265002552314334427c3461613231353237333237323438643339633961343765613762646534633234"
+  },
+  {
+    "body_hex": "0025",
+    "event": "PUBACK",
+    "header": 64
+  },
+  {
+    "event": "DISCARD_PUBACK"
+  },
+  {
+    "event": "CONNECT",
+    "wire_hex": null
+  },
+  {
+    "body_hex": "0100",
+    "event": "CONNACK",
+    "header": 32
+  },
+  {
+    "event": "SESSION_PRESENT",
+    "value": 1
+  },
+  {
+    "event": "DUP_PUBLISH",
+    "wire_hex": "3a47001d656467652f7231633461312f706c616e742f74656d7065726174757265002552314334427c3461613231353237333237323438643339633961343765613762646534633234"
+  },
+  {
+    "body_hex": "0025",
+    "event": "PUBACK",
+    "header": 64
+  },
+  {
+    "event": "TERMINAL",
+    "negative_pubrec": false,
+    "reason": 0
+  },
+  {
+    "event": "DISCONNECT",
+    "wire_hex": "e000"
+  }
+]

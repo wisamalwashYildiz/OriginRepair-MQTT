@@ -1,0 +1,269 @@
+{
+  "mosquitto_version": "2.1.2",
+  "rows": [
+    {
+      "config": "prefix_rewrite",
+      "pattern": "#",
+      "local_prefix": "sport/",
+      "remote_prefix": "mirror/",
+      "input_topic": "sport",
+      "token": "f4eaefe30545405db1caabe51932466f",
+      "model_expected": "mirror/sport",
+      "observed": [
+        {
+          "topic": "mirror/sport",
+          "qos": 1
+        }
+      ],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "prefix_rewrite",
+      "pattern": "#",
+      "local_prefix": "sport/",
+      "remote_prefix": "mirror/",
+      "input_topic": "sport/",
+      "token": "6c0bb1d9433b4277a2ee2f94aa813c09",
+      "model_expected": "mirror/",
+      "observed": [
+        {
+          "topic": "mirror/",
+          "qos": 1
+        }
+      ],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "prefix_rewrite",
+      "pattern": "#",
+      "local_prefix": "sport/",
+      "remote_prefix": "mirror/",
+      "input_topic": "sport/tennis",
+      "token": "13311e318c58473c90a6f51420279a12",
+      "model_expected": "mirror/tennis",
+      "observed": [
+        {
+          "topic": "mirror/tennis",
+          "qos": 1
+        }
+      ],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "prefix_rewrite",
+      "pattern": "#",
+      "local_prefix": "sport/",
+      "remote_prefix": "mirror/",
+      "input_topic": "sport//tennis",
+      "token": "91e6da7ed17744069482735c3e4417be",
+      "model_expected": "mirror//tennis",
+      "observed": [
+        {
+          "topic": "mirror//tennis",
+          "qos": 1
+        }
+      ],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "prefix_rewrite",
+      "pattern": "#",
+      "local_prefix": "sport/",
+      "remote_prefix": "mirror/",
+      "input_topic": "sports",
+      "token": "62ebd374b04b48c69623bd3bbd811498",
+      "model_expected": null,
+      "observed": [],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "remove_only",
+      "pattern": "#",
+      "local_prefix": "sport/",
+      "remote_prefix": "",
+      "input_topic": "sport",
+      "token": "9042b34fbd3d42c88f3a399a1116d149",
+      "model_expected": "sport",
+      "observed": [
+        {
+          "topic": "sport",
+          "qos": 1
+        }
+      ],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "remove_only",
+      "pattern": "#",
+      "local_prefix": "sport/",
+      "remote_prefix": "",
+      "input_topic": "sport/tennis",
+      "token": "2cc9315346a84b9798bb77e977f8bb17",
+      "model_expected": "tennis",
+      "observed": [
+        {
+          "topic": "tennis",
+          "qos": 1
+        }
+      ],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "remove_only",
+      "pattern": "#",
+      "local_prefix": "sport/",
+      "remote_prefix": "",
+      "input_topic": "sport//tennis",
+      "token": "f52c2e58673446348404a708100ef1c1",
+      "model_expected": "/tennis",
+      "observed": [
+        {
+          "topic": "/tennis",
+          "qos": 1
+        }
+      ],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "remove_only",
+      "pattern": "#",
+      "local_prefix": "sport/",
+      "remote_prefix": "",
+      "input_topic": "sports",
+      "token": "c70d80cd2c984f80a3e89998dc2295d0",
+      "model_expected": null,
+      "observed": [],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "filter_only",
+      "pattern": "sport/#",
+      "local_prefix": "",
+      "remote_prefix": "mirror/",
+      "input_topic": "sport",
+      "token": "7dc501c22a2e4f84be1fac54dc7126c4",
+      "model_expected": "mirror/sport",
+      "observed": [
+        {
+          "topic": "mirror/sport",
+          "qos": 1
+        }
+      ],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "filter_only",
+      "pattern": "sport/#",
+      "local_prefix": "",
+      "remote_prefix": "mirror/",
+      "input_topic": "sport/",
+      "token": "3f8956afbf8b4461a23cd2294ca8024e",
+      "model_expected": "mirror/sport/",
+      "observed": [
+        {
+          "topic": "mirror/sport/",
+          "qos": 1
+        }
+      ],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "filter_only",
+      "pattern": "sport/#",
+      "local_prefix": "",
+      "remote_prefix": "mirror/",
+      "input_topic": "sport/tennis",
+      "token": "24118b40c30b41b8998cbe1af8e18513",
+      "model_expected": "mirror/sport/tennis",
+      "observed": [
+        {
+          "topic": "mirror/sport/tennis",
+          "qos": 1
+        }
+      ],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "filter_only",
+      "pattern": "sport/#",
+      "local_prefix": "",
+      "remote_prefix": "mirror/",
+      "input_topic": "sports",
+      "token": "9057975dd88d422c8142317c699cd1c4",
+      "model_expected": null,
+      "observed": [],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "single_level",
+      "pattern": "+",
+      "local_prefix": "sport/",
+      "remote_prefix": "mirror/",
+      "input_topic": "sport",
+      "token": "f1d1b6af297743508da414930ccc7f9e",
+      "model_expected": null,
+      "observed": [],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "single_level",
+      "pattern": "+",
+      "local_prefix": "sport/",
+      "remote_prefix": "mirror/",
+      "input_topic": "sport/",
+      "token": "161c5fbc8ccd499193e58e5cefb4b85a",
+      "model_expected": "mirror/",
+      "observed": [
+        {
+          "topic": "mirror/",
+          "qos": 1
+        }
+      ],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "single_level",
+      "pattern": "+",
+      "local_prefix": "sport/",
+      "remote_prefix": "mirror/",
+      "input_topic": "sport/tennis",
+      "token": "d9d9b80a7dc74de8b542c350f79832eb",
+      "model_expected": "mirror/tennis",
+      "observed": [
+        {
+          "topic": "mirror/tennis",
+          "qos": 1
+        }
+      ],
+      "post_control_ok": true,
+      "passed": true
+    },
+    {
+      "config": "single_level",
+      "pattern": "+",
+      "local_prefix": "sport/",
+      "remote_prefix": "mirror/",
+      "input_topic": "sport/a/b",
+      "token": "34636c824adb4bec93fd2cce65a7fe6c",
+      "model_expected": null,
+      "observed": [],
+      "post_control_ok": true,
+      "passed": true
+    }
+  ]
+}

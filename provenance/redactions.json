@@ -1,0 +1,178 @@
+[
+  {
+    "path": "validation/acl_translation/frozen/c4b_mosquitto_generated_v060/summary.json",
+    "original_sha256": "cacd1a259039bfc975beb7c474e395daf3dafa82db569b104ab74452cca79bf9",
+    "derived_sha256": "7eee9db57e9bb2d389ab1cacb5a7771889f68b95efeefb9a417a9ff28189d548",
+    "fields": [
+      "mosquitto_binary"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "STAGE11_NOVELTY_EXTENSIONS_README.md",
+    "original_sha256": "7c238ff53a2bdcc66677bcd11b53c5d5357612ecc597d2cfc335528a7fb102dc",
+    "derived_sha256": "9960f6bf4eb0ef920908f0d02fadd647fdffd1fc0ad886d9b5722b232b478f4e",
+    "transformation": "REDACT_LEGACY_DOC"
+  },
+  {
+    "path": "results/FREEZE_v100/environment.json",
+    "original_sha256": "5e5e8d495d10a7d3a5e358a5e12449408be8c558eaa3a7c0c96c4242aace1c91",
+    "derived_sha256": "0354ac358346b7eee4010d703064e477e929279279b7183de7de37b8d0dc9f5a",
+    "fields": [
+      "python_executable"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/FREEZE_v100/evidence/c5c/environment.json",
+    "original_sha256": "b2fe26465149345784f0d4d60d84976b6e715b258f318eb6bd356c2277a50cd7",
+    "derived_sha256": "a134a3857ae75e22b4aa5b70e4f8236cbb62f9d43933a432d0850c2a1eefbbc6",
+    "fields": [
+      "python_executable"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/FREEZE_v100/evidence/c5b/environment.json",
+    "original_sha256": "fabfa77f4147d23ecb353440bb8b52222231041be3b757dbb8eec862aacd8253",
+    "derived_sha256": "ad3948d3b5bb33998fadfed859a48074f62ba240805bcb3cf12bed73622ac790",
+    "fields": [
+      "python_executable"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/FREEZE_v100/evidence/c5a/environment.json",
+    "original_sha256": "c0f04834ad8ba074fa086dc95a2b704c1ea0ea654728ac1f3cf8441a64e68c49",
+    "derived_sha256": "e2f433baece321421c419e6318486855ef5e792ae8b131e2a2a58fea10826bd7",
+    "fields": [
+      "python_executable"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/FREEZE_v100/evidence/c4b/environment.json",
+    "original_sha256": "8556d3df3be9f2806ea4a3754d28a3a510661ff2003c9937c023da62d41c85c0",
+    "derived_sha256": "e027e1890d2a9ad257aded1a0c2f9657133563599f9f3f53a78b27f1da3208eb",
+    "fields": [
+      "mosquitto_binary",
+      "python_executable"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/FREEZE_v100/evidence/c4b/summary.json",
+    "original_sha256": "cacd1a259039bfc975beb7c474e395daf3dafa82db569b104ab74452cca79bf9",
+    "derived_sha256": "7eee9db57e9bb2d389ab1cacb5a7771889f68b95efeefb9a417a9ff28189d548",
+    "fields": [
+      "mosquitto_binary"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/FREEZE_v100/evidence/c4a/summary.json",
+    "original_sha256": "da7b4aa97fde90a0d6c1696c7a1dbece579b4020e89b264b2148fb3f587d63cd",
+    "derived_sha256": "8236fa11e8a6de81d165fc199d4b5b3d4657e144dd3c7b4ad4791afe5d03c7da",
+    "fields": [
+      "mosquitto_binary"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/FREEZE_v100/audit/source_checksum_audits.json",
+    "original_sha256": "5db6c65ee3537e2ef497f9784407cadad5c6dea270cfe7548f6f19827cd9fef0",
+    "derived_sha256": "0f347f2c846191c8721394a97010dfdd47cb0e54be6a1c8974adc4e97ef53e28",
+    "fields": [
+      "manifest",
+      "manifest",
+      "manifest",
+      "manifest",
+      "manifest"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/c5c_scale_stress_v091/environment.json",
+    "original_sha256": "b2fe26465149345784f0d4d60d84976b6e715b258f318eb6bd356c2277a50cd7",
+    "derived_sha256": "a134a3857ae75e22b4aa5b70e4f8236cbb62f9d43933a432d0850c2a1eefbbc6",
+    "fields": [
+      "python_executable"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/c5c_scale_stress_v090/environment.json",
+    "original_sha256": "0e20c6debcf0ecae6c0198e4eaea4c8f8b9043347a8d21f560357936d3ddb310",
+    "derived_sha256": "b4cb96777c7665056245baadc6338e523942c0edd321e09558a74ccbd02dfe58",
+    "fields": [
+      "python_executable"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/c5b_heterogeneous_main_v080/environment.json",
+    "original_sha256": "fabfa77f4147d23ecb353440bb8b52222231041be3b757dbb8eec862aacd8253",
+    "derived_sha256": "ad3948d3b5bb33998fadfed859a48074f62ba240805bcb3cf12bed73622ac790",
+    "fields": [
+      "python_executable"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/c5a_medium_main_v070/environment.json",
+    "original_sha256": "c0f04834ad8ba074fa086dc95a2b704c1ea0ea654728ac1f3cf8441a64e68c49",
+    "derived_sha256": "e2f433baece321421c419e6318486855ef5e792ae8b131e2a2a58fea10826bd7",
+    "fields": [
+      "python_executable"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/c4b_mosquitto_generated_v060/environment.json",
+    "original_sha256": "8556d3df3be9f2806ea4a3754d28a3a510661ff2003c9937c023da62d41c85c0",
+    "derived_sha256": "e027e1890d2a9ad257aded1a0c2f9657133563599f9f3f53a78b27f1da3208eb",
+    "fields": [
+      "mosquitto_binary",
+      "python_executable"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/c4b_mosquitto_generated_v060/summary.json",
+    "original_sha256": "cacd1a259039bfc975beb7c474e395daf3dafa82db569b104ab74452cca79bf9",
+    "derived_sha256": "7eee9db57e9bb2d389ab1cacb5a7771889f68b95efeefb9a417a9ff28189d548",
+    "fields": [
+      "mosquitto_binary"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/c4a_mosquitto_handcases_v053/summary.json",
+    "original_sha256": "da7b4aa97fde90a0d6c1696c7a1dbece579b4020e89b264b2148fb3f587d63cd",
+    "derived_sha256": "8236fa11e8a6de81d165fc199d4b5b3d4657e144dd3c7b4ad4791afe5d03c7da",
+    "fields": [
+      "mosquitto_binary"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/R1C3_PILOT_20261219_233559/environment.json",
+    "original_sha256": "b7c3359ba8afef6171bc9c7d6e1edea2b9c1b8dee6fae0427eb08cfda91c4ad2",
+    "derived_sha256": "946f8a134b36a69d97fd089539649cf547497411a02a4488c05f076ef8ee02ff",
+    "fields": [
+      "out",
+      "python_executable"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  },
+  {
+    "path": "results/R1C3_FULL_20261219_234624/environment.json",
+    "original_sha256": "89105714ed568d94ea5c10eb9e0e2343ea947babeb55abfe696879265ad3f62f",
+    "derived_sha256": "b04892b4654dc67881235bda1ee394368f1a162e16bb8f7fd9ee3a36a263414a",
+    "fields": [
+      "out",
+      "python_executable"
+    ],
+    "transformation": "REDACT_JSON_PATHS"
+  }
+]

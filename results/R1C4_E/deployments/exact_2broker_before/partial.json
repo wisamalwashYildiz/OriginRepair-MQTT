@@ -1,0 +1,1184 @@
+{
+  "deployment": "exact_2broker_before",
+  "features": [
+    {
+      "checks": [
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "shared_required",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ef87a295fcca94a29",
+              "expiry": null,
+              "payload": "R1C4E|cfad863b27a148efbd44cf98bc5da06d",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "shared_required_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "shared_forbidden",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4eb661bcf0cc24490a",
+              "expiry": null,
+              "payload": "R1C4E|7267a93c138b4b79b0d4bb5e9f9e3a08",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "shared_forbidden_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "shared",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|cfad863b27a148efbd44cf98bc5da06d",
+          "options": {},
+          "origin": "good_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|7267a93c138b4b79b0d4bb5e9f9e3a08",
+          "options": {},
+          "origin": "bad_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "alias_registration_good_r1c4c0",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e63b84a2df615498d",
+              "expiry": null,
+              "payload": "R1C4E|5eaca8c6c5b1476883318031a2046778",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "alias_registration_good_r1c4c0_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "alias_reuse_good_r1c4c0",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e63b84a2df615498d",
+              "expiry": null,
+              "payload": "R1C4E|302166a6821a489d9e0231e81a9c3869",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "alias_reuse_good_r1c4c0_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "alias_registration_bad_r1c4c0",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e63b84a2df615498d",
+              "expiry": null,
+              "payload": "R1C4E|942df9131b504c41a3f32e97405e5847",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "alias_registration_bad_r1c4c0_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "alias_reuse_bad_r1c4c0",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e63b84a2df615498d",
+              "expiry": null,
+              "payload": "R1C4E|117184c644254af7bc6c0b7c0cd6bc42",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "alias_reuse_bad_r1c4c0_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "alias",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|5eaca8c6c5b1476883318031a2046778",
+          "options": {
+            "alias": 1
+          },
+          "origin": "good_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        },
+        {
+          "ack": {
+            "mid": 2,
+            "reason": 0
+          },
+          "marker": "R1C4E|302166a6821a489d9e0231e81a9c3869",
+          "options": {
+            "alias": 1
+          },
+          "origin": "good_r1c4c0",
+          "wire_topic": ""
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|942df9131b504c41a3f32e97405e5847",
+          "options": {
+            "alias": 1
+          },
+          "origin": "bad_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        },
+        {
+          "ack": {
+            "mid": 2,
+            "reason": 0
+          },
+          "marker": "R1C4E|117184c644254af7bc6c0b7c0cd6bc42",
+          "options": {
+            "alias": 1
+          },
+          "origin": "bad_r1c4c0",
+          "wire_topic": ""
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "id_required",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ebb7e934a5c214316",
+              "expiry": null,
+              "payload": "R1C4E|c1d607f4939847d281f9cad92d5f5412",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [
+                17
+              ],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "id_required_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "id_forbidden",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ebb7e934a5c214316",
+              "expiry": null,
+              "payload": "R1C4E|f7ea555504b54686ab78be999819ac1c",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [
+                17
+              ],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "id_forbidden_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "subscription_id",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|c1d607f4939847d281f9cad92d5f5412",
+          "options": {},
+          "origin": "good_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|f7ea555504b54686ab78be999819ac1c",
+          "options": {},
+          "origin": "bad_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "no_local_self",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "no_local_self_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "monitor_self",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e285e0e3a5da148d0",
+              "expiry": null,
+              "payload": "R1C4E|b973780a8a0f4912ade271d05470557c",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "monitor_self_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "no_local_same_principal_other_connection",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ec2b2f86ab21144b9",
+              "expiry": null,
+              "payload": "R1C4E|26709bfc728f4a7198f9d0127941cea6",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "no_local_same_principal_other_connection_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "monitor_same_principal_other_connection",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e285e0e3a5da148d0",
+              "expiry": null,
+              "payload": "R1C4E|26709bfc728f4a7198f9d0127941cea6",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "monitor_same_principal_other_connection_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "no_local_forbidden_other_connection",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ec2b2f86ab21144b9",
+              "expiry": null,
+              "payload": "R1C4E|cc60e6bd15b94f0287df1de6c1dd34da",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "no_local_forbidden_other_connection_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "monitor_forbidden_other_connection",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e285e0e3a5da148d0",
+              "expiry": null,
+              "payload": "R1C4E|cc60e6bd15b94f0287df1de6c1dd34da",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "monitor_forbidden_other_connection_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "no_local",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 2,
+            "reason": 0
+          },
+          "marker": "R1C4E|b973780a8a0f4912ade271d05470557c",
+          "options": {},
+          "origin": "good_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|26709bfc728f4a7198f9d0127941cea6",
+          "options": {},
+          "origin": "good_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|cc60e6bd15b94f0287df1de6c1dd34da",
+          "options": {},
+          "origin": "bad_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "rh0_new",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e5fec4ba2a9254fcf",
+              "expiry": null,
+              "payload": "R1C4E|51f3b439e3de450bab64ef9e04463bee",
+              "qos": 1,
+              "retain": true,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rh0_new_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "rh1_new",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ece5a69b3c147473b",
+              "expiry": null,
+              "payload": "R1C4E|51f3b439e3de450bab64ef9e04463bee",
+              "qos": 1,
+              "retain": true,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rh1_new_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "rh1_existing",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rh1_existing_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "rh2_new",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rh2_new_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "rh_after_forbidden_attempt_good",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rh_after_forbidden_attempt_good_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "rh_after_forbidden_attempt_bad",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e4e5d7e334d234b39",
+              "expiry": null,
+              "payload": "R1C4E|5f70b3ca57c74c1b93727f325d6495da",
+              "qos": 1,
+              "retain": true,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rh_after_forbidden_attempt_bad_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "retain_handling",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|51f3b439e3de450bab64ef9e04463bee",
+          "options": {
+            "retain": true
+          },
+          "origin": "good_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|5f70b3ca57c74c1b93727f325d6495da",
+          "options": {
+            "retain": true
+          },
+          "origin": "bad_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        },
+        {
+          "ack": {
+            "mid": 2,
+            "reason": 0
+          },
+          "marker": "",
+          "options": {
+            "retain": true
+          },
+          "origin": "good_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "rap0_good_r1c4c0",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4eee35f1abe3924692",
+              "expiry": null,
+              "payload": "R1C4E|96742577e8bf49fab13d00c7d8da9d18",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rap0_good_r1c4c0_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "rap1_good_r1c4c0",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ed37467dc9d3a4eb4",
+              "expiry": null,
+              "payload": "R1C4E|96742577e8bf49fab13d00c7d8da9d18",
+              "qos": 1,
+              "retain": true,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rap1_good_r1c4c0_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "rap0_bad_r1c4c0",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4eee35f1abe3924692",
+              "expiry": null,
+              "payload": "R1C4E|1939c4f6b6ab4e5ba9ac9f269f47f7ae",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rap0_bad_r1c4c0_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "rap1_bad_r1c4c0",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ed37467dc9d3a4eb4",
+              "expiry": null,
+              "payload": "R1C4E|1939c4f6b6ab4e5ba9ac9f269f47f7ae",
+              "qos": 1,
+              "retain": true,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rap1_bad_r1c4c0_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "retain_as_published",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|96742577e8bf49fab13d00c7d8da9d18",
+          "options": {
+            "retain": true
+          },
+          "origin": "good_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|1939c4f6b6ab4e5ba9ac9f269f47f7ae",
+          "options": {
+            "retain": true
+          },
+          "origin": "bad_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        },
+        {
+          "ack": {
+            "mid": 2,
+            "reason": 0
+          },
+          "marker": "",
+          "options": {
+            "retain": true
+          },
+          "origin": "good_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "expiry_live_short",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e2a63714f78144bf0",
+              "expiry": 2,
+              "payload": "R1C4E|2996806814ba44789f83c2c9947f0e5b",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "expiry_live_short_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "expiry_live_long",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e2a63714f78144bf0",
+              "expiry": 60,
+              "payload": "R1C4E|1f67e0b9c08b4a4c95c05497404b96b7",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "expiry_live_long_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "expiry_live_forbidden",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e2a63714f78144bf0",
+              "expiry": 60,
+              "payload": "R1C4E|0487fc3ee8cc41d2b38daf2890302bc6",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "expiry_live_forbidden_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "message_expiry_session_present",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": [
+            "R1C4E|0487fc3ee8cc41d2b38daf2890302bc6",
+            "R1C4E|1f67e0b9c08b4a4c95c05497404b96b7"
+          ],
+          "expected": [
+            "R1C4E|0487fc3ee8cc41d2b38daf2890302bc6",
+            "R1C4E|1f67e0b9c08b4a4c95c05497404b96b7"
+          ],
+          "label": "message_expiry_queue",
+          "passed": true,
+          "records": [
+            {
+              "expiry": 56,
+              "payload": "R1C4E|1f67e0b9c08b4a4c95c05497404b96b7",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            },
+            {
+              "expiry": 56,
+              "payload": "R1C4E|0487fc3ee8cc41d2b38daf2890302bc6",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "expired_short",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "expired_short_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "unexpired_long",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e394923ea14814790",
+              "expiry": 56,
+              "payload": "R1C4E|1f67e0b9c08b4a4c95c05497404b96b7",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "unexpired_long_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "unexpired_forbidden",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e394923ea14814790",
+              "expiry": 56,
+              "payload": "R1C4E|0487fc3ee8cc41d2b38daf2890302bc6",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "unexpired_forbidden_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "message_expiry",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|2996806814ba44789f83c2c9947f0e5b",
+          "options": {
+            "expiry": 2
+          },
+          "origin": "good_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        },
+        {
+          "ack": {
+            "mid": 2,
+            "reason": 0
+          },
+          "marker": "R1C4E|1f67e0b9c08b4a4c95c05497404b96b7",
+          "options": {
+            "expiry": 60
+          },
+          "origin": "good_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|0487fc3ee8cc41d2b38daf2890302bc6",
+          "options": {
+            "expiry": 60
+          },
+          "origin": "bad_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "actual": true,
+          "expected": true,
+          "label": "publication_completed_before_short_expiry",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "session_expiry_live_required",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ec856b87a9b3f4bcb",
+              "expiry": null,
+              "payload": "R1C4E|3243ea2a198a4f8baaa4900492ced2bd",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "session_expiry_live_required_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "session_expiry_live_forbidden",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ec856b87a9b3f4bcb",
+              "expiry": null,
+              "payload": "R1C4E|83b7403ef6bd4612a2c52f78ef140822",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "session_expiry_live_forbidden_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": false,
+          "expected": false,
+          "label": "expired_session_present",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "surviving_session_present",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": [],
+          "expected": [],
+          "label": "expired_session_queue",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": [
+            "R1C4E|3243ea2a198a4f8baaa4900492ced2bd",
+            "R1C4E|83b7403ef6bd4612a2c52f78ef140822"
+          ],
+          "expected": [
+            "R1C4E|3243ea2a198a4f8baaa4900492ced2bd",
+            "R1C4E|83b7403ef6bd4612a2c52f78ef140822"
+          ],
+          "label": "surviving_session_queue",
+          "passed": true,
+          "records": [
+            {
+              "expiry": null,
+              "payload": "R1C4E|3243ea2a198a4f8baaa4900492ced2bd",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            },
+            {
+              "expiry": null,
+              "payload": "R1C4E|83b7403ef6bd4612a2c52f78ef140822",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "surviving_session_required",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e6c4fa2ac7392465d",
+              "expiry": null,
+              "payload": "R1C4E|3243ea2a198a4f8baaa4900492ced2bd",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "surviving_session_required_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "surviving_session_forbidden",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e6c4fa2ac7392465d",
+              "expiry": null,
+              "payload": "R1C4E|83b7403ef6bd4612a2c52f78ef140822",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c0/temperature"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "surviving_session_forbidden_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "session_expiry",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|3243ea2a198a4f8baaa4900492ced2bd",
+          "options": {},
+          "origin": "good_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|83b7403ef6bd4612a2c52f78ef140822",
+          "options": {},
+          "origin": "bad_r1c4c0",
+          "wire_topic": "plant/r1c4c0/temperature"
+        }
+      ]
+    }
+  ],
+  "original_hash": "09995b992f574930be506c4917e0cbe2bc6114aa4466b01fe87c2bbbf8f0e859",
+  "phase": "before",
+  "scenario_hash": "1aef8fb58e629d504fb6f885f225f302efdf0bb2050d810d407ccbe2b6b44a76",
+  "variant": "exact_2broker"
+}

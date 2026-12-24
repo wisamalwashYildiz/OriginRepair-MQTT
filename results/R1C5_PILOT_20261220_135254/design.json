@@ -1,0 +1,205 @@
+{
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "design": "R1C5-v1",
+  "engine_versions": {
+    "ortools": "9.14.6206",
+    "python-sat": "1.9.dev4",
+    "z3": "4.15.3"
+  },
+  "installed_distributions": [
+    [
+      "PyYAML",
+      "6.0.3"
+    ],
+    [
+      "Pygments",
+      "2.21.0"
+    ],
+    [
+      "absl-py",
+      "2.5.1"
+    ],
+    [
+      "colorama",
+      "0.4.6"
+    ],
+    [
+      "contourpy",
+      "1.4.0"
+    ],
+    [
+      "cycler",
+      "0.12.1"
+    ],
+    [
+      "fonttools",
+      "4.65.0"
+    ],
+    [
+      "immutabledict",
+      "4.3.1"
+    ],
+    [
+      "iniconfig",
+      "2.3.0"
+    ],
+    [
+      "kiwisolver",
+      "1.5.1"
+    ],
+    [
+      "matplotlib",
+      "3.11.1"
+    ],
+    [
+      "networkx",
+      "3.5"
+    ],
+    [
+      "numpy",
+      "2.5.2"
+    ],
+    [
+      "numpy",
+      "2.5.5"
+    ],
+    [
+      "ortools",
+      "9.14.6206"
+    ],
+    [
+      "packaging",
+      "26.3"
+    ],
+    [
+      "paho-mqtt",
+      "2.1.0"
+    ],
+    [
+      "pandas",
+      "3.0.5"
+    ],
+    [
+      "pandas",
+      "3.1.2"
+    ],
+    [
+      "patsy",
+      "1.0.3"
+    ],
+    [
+      "pillow",
+      "12.3.0"
+    ],
+    [
+      "pip",
+      "26.2.1"
+    ],
+    [
+      "pluggy",
+      "1.6.0"
+    ],
+    [
+      "protobuf",
+      "6.31.1"
+    ],
+    [
+      "psutil",
+      "7.0.0"
+    ],
+    [
+      "pyparsing",
+      "3.3.2"
+    ],
+    [
+      "pytest",
+      "8.4.2"
+    ],
+    [
+      "python-dateutil",
+      "2.9.0.post0"
+    ],
+    [
+      "python-dateutil",
+      "4.0.0"
+    ],
+    [
+      "python-sat",
+      "1.9.dev4"
+    ],
+    [
+      "scipy",
+      "1.18.1"
+    ],
+    [
+      "six",
+      "1.17.0"
+    ],
+    [
+      "six",
+      "1.17.0"
+    ],
+    [
+      "statsmodels",
+      "0.14.6"
+    ],
+    [
+      "typing_extensions",
+      "4.16.0"
+    ],
+    [
+      "tzdata",
+      "2026.4"
+    ],
+    [
+      "tzdata",
+      "2026.6"
+    ],
+    [
+      "z3-solver",
+      "4.15.3.0"
+    ]
+  ],
+  "logical_cpu": 20,
+  "pilot": true,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "ram_bytes": 68479717376,
+  "repetitions": 1,
+  "scenario_hashes": {
+    "C3_constrained_unrepairable_42": "9ecb70fbe8b6c733088d39d2fefedc911364841a112d043d89d8cc9b68ba2403",
+    "C3_cycle_stress_42": "946a7db0657f71f45e95bbbea3f5ef29521b2f60199775760a01db22fe9ec3ba",
+    "C3_parallel_paths_42": "b27a62734611dd4f0c56169a7d9a55600f220e22315a1ee9490ee1cd076d7068",
+    "C3_rewrite_multiflow_42": "7ed7ce481d806a2ae4b7f68834e4baea24ded710288d686c7646532756ce50e4",
+    "C5B_h1_b4_p25_sparse_exact_c0_uniform_42": "ad5e51424f74865fdf5eec53abe39db3f2e7196b8980adcd033b633fec86a544",
+    "R1C3_n16_chain_restricted_collision_42": "a1b7f2bf50f5826286fa0598cdf9d3b69139e241145e00d32c56c7b82ad3179c",
+    "R1C3_n32_paths512_restricted_separable_42": "479cef2441ac2be23a4cb08694be47b5f7ca4153d86f628b66a710db9fb0d391"
+  },
+  "source_hashes": {
+    "experiments\\r1c3_cases.py": "da4bca0470f88e6afd06ad805f6a014a062695e3bab522bd6f973234ee66da98",
+    "experiments\\r1c5_external.py": "b2658dc3d396a84cfe87a02d1dcbd1611d11af0fc0ba6e89e3eaf6fe7cd074f2",
+    "experiments\\r1c5_worker.py": "e95d6359ef20cdb27cc6a08a5ca6de58bae044688975b2a2b0f6d1060c6987c3",
+    "experiments\\run_r1c5.py": "cafbd09c6bd8540838de00cfb48b3ecd7bc77c2bdead96ad4ab580b499691b19",
+    "originrepair\\__init__.py": "dfeac55268f44c2fc81c6bedd3ab1188e93985fee28799ac75c4e20e2401cec7",
+    "originrepair\\baselines.py": "3ced3285247d8c3bced6afea048831a9dd59d08251e2f1a4e6a511482b53fc86",
+    "originrepair\\certificates.py": "d5a1cd658d9d2d7202872649dfc4c5561c29947dd673d6d54cd6c1b65fd781a1",
+    "originrepair\\distinguish.py": "820dcf0917607132f521af020dcdeb76f7ab3ba41cee7aa65927ee5f5fee817e",
+    "originrepair\\evidence.py": "7059059580e72674a3b3c4897247320ffc92c0b0a42ed4bacc727ed5114da89f",
+    "originrepair\\finalize.py": "5de5ad4b24bd6248d59c19ca9dc1cf2a967bd066b8be28f9b778b6642b4a000f",
+    "originrepair\\frontier.py": "403f06a8744dae1645733e25611208f94a1b87c3fb20ce9144ec22a1d3183ff5",
+    "originrepair\\generate.py": "ae4a7a0031b1329955cedb2f75504d36311529099f078337e822bf844bed1ee3",
+    "originrepair\\heterogeneous_benchmark.py": "a6945cb7a0ad9ffe433c1f25d72eb0af00f7ccacbbd465b03ca212c3a4daefc0",
+    "originrepair\\main_benchmark.py": "da539b6dd1b580768c66ec40e5b183644573d8479829fc2ddbbc3dbdefcbc229",
+    "originrepair\\model.py": "da6cb0b4451f71b1cce39a15c79df410b1d859143db6608ca38c12d05c27e914",
+    "originrepair\\mosquitto_adapter.py": "cbe99a9e066929bd2d0f90a4d2cee1ab76b1a151210d0ea93f0c019e5e1d2a4a",
+    "originrepair\\mqtt_semantics.py": "b7710c2f0a3dd4f34d003c787995560163dc14dc1761d805f3bd67d29c1f27f3",
+    "originrepair\\repair_patch.py": "238f25ba5444db7d959be6df7ba613196abe8176118d1ab0d24c102c66789624",
+    "originrepair\\replay_cases.py": "71e33ae5dbf39a85fc75058d034f35d0ed41966bb2e876bf75a2083d25f6b176",
+    "originrepair\\resource_monitor.py": "4f5d3ee31f25c4e736c7ee18ebb54b358f65fb99a66207fe383c85cb88c375e2",
+    "originrepair\\scale_benchmark.py": "44e9c1f68bae2dbd7f7e10e9dfe057a496f8bb25ed41678be3951378c30866ff",
+    "originrepair\\synthesize.py": "6a96196b51877198e8d67820671d078d5b2d6894d2891f98b8baa8aa6bcb7349",
+    "originrepair\\verify.py": "1bb87d3543aa1ce9d2d55b580eec671bcea3e0e8bf690c0ac27cccf9ae1db4ce",
+    "tests\\test_r1c5.py": "1d583939948661509bc575d216805fd46e2e220f840155baa7992356825bdb11"
+  },
+  "timeout_s": 180
+}

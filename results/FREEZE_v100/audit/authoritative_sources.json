@@ -1,0 +1,12 @@
+{
+  "c2": "results\\c2_hypothesis_v04",
+  "c3": "results\\c3_solver_correctness",
+  "c4a": "results\\c4a_mosquitto_handcases_v053",
+  "c4b": "results\\c4b_mosquitto_generated_v060",
+  "c5a": "results\\c5a_medium_main_v070",
+  "c5b": "results\\c5b_heterogeneous_main_v080",
+  "c5c": "results\\c5c_scale_stress_v091",
+  "c5c_v090": "results\\c5c_scale_stress_v090",
+  "m1": "results\\m1_repair_v04",
+  "stage1": "results\\stage1_status.json"
+}

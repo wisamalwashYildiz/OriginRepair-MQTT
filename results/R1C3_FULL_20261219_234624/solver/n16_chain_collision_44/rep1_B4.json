@@ -1,0 +1,103 @@
+{
+  "candidate_count": 136,
+  "completed_utc": "2026-12-19T20:46:28.640402+00:00",
+  "design_version": "c5c-v1.1-rss-self",
+  "edit_count": 8,
+  "forbidden_violations": 0,
+  "generated_candidate_count": 136,
+  "independent_verification": true,
+  "initial_rss_mb": 32.328125,
+  "locality_score": 0,
+  "method": "B4",
+  "mode": "unpruned",
+  "path_count_entries": 32,
+  "path_count_max": 1,
+  "path_count_total": 32,
+  "peak_rss_delta_mb": 20.93359375,
+  "peak_rss_mb": 53.26171875,
+  "pruned_candidate_count": 0,
+  "required_violations": 0,
+  "rss_measurement": "self-process RSS sampled inside the solver worker",
+  "rss_sample_count": 5,
+  "scenario_hash": "502df0b64fa1f344b368e4870e4e79745a22ee9a8f460757a8fd69179c34ceee",
+  "selected": [
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b000__publish__scale_n16_chain_collision_44_required_0",
+      "operation": "publish",
+      "principal": "b000",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_collision_44/required/0"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b001__publish__scale_n16_chain_collision_44_required_1",
+      "operation": "publish",
+      "principal": "b001",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_collision_44/required/1"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b002__publish__scale_n16_chain_collision_44_required_2",
+      "operation": "publish",
+      "principal": "b002",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_collision_44/required/2"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b003__publish__scale_n16_chain_collision_44_required_3",
+      "operation": "publish",
+      "principal": "b003",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_collision_44/required/3"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b004__publish__scale_n16_chain_collision_44_required_4",
+      "operation": "publish",
+      "principal": "b004",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_collision_44/required/4"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b005__publish__scale_n16_chain_collision_44_required_5",
+      "operation": "publish",
+      "principal": "b005",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_collision_44/required/5"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b006__publish__scale_n16_chain_collision_44_required_6",
+      "operation": "publish",
+      "principal": "b006",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_collision_44/required/6"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b007__publish__scale_n16_chain_collision_44_required_7",
+      "operation": "publish",
+      "principal": "b007",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n16_chain_collision_44/required/7"
+    }
+  ],
+  "solver_runtime_ms": 52.09130000002915,
+  "stage": "c5c_scale_stress",
+  "status": "sat",
+  "weighted_cost": 8,
+  "z3_constraints": 32,
+  "z3_variables": 136
+}

@@ -1,0 +1,64 @@
+{
+  "authoritative_freeze": "results\\FREEZE_v100",
+  "c4b_patch_examples": {
+    "frozen_real_broker_agreements": 40,
+    "frozen_real_broker_decisions": 40,
+    "patch_bundles_verified": 10,
+    "variants": 10
+  },
+  "claim_discipline": {
+    "acl_patch_scope": "Mosquitto replay subset already supported by OriginRepair-MQTT",
+    "certificates_are_generic_smt_proofs": false,
+    "orf_analysis_kind": "derived analysis over frozen scenarios; not a new independent deployment corpus",
+    "unsat_certificate_scope": "structural origin-indistinguishability condition under frozen local-rule repair language"
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+  },
+  "frontier_dataset": {
+    "already_indistinguishable": 0,
+    "c2": {
+      "frontier_detected": 40,
+      "no_collapse_on_aligned_path": 10,
+      "pairs": 50
+    },
+    "c3": {
+      "frontier_detected": 110,
+      "no_collapse_on_aligned_path": 10,
+      "pairs": 120
+    },
+    "c5b": {
+      "expected_collision_pairs": 540,
+      "frontier_detected": 540,
+      "pairs": 540
+    },
+    "frontier_detected": 690,
+    "no_collapse_on_aligned_path": 20,
+    "pairs_analyzed": 710,
+    "repairability_slack_distribution": {
+      "0": 25,
+      "1": 675,
+      "2": 10
+    }
+  },
+  "frozen_evidence_modified": false,
+  "m1": {
+    "downstream_status": "unsat",
+    "frontier_status": "frontier_detected",
+    "indistinguishable_repair_sites": [
+      "B2.bridge_acl"
+    ],
+    "mosquitto_patch_bundle": "results\\novelty_extensions_v110\\m1_extension\\mosquitto_acl_patch",
+    "proposed_cost": 1,
+    "proposed_status": "sat",
+    "repairability_slack": 1,
+    "sat_certificate_check": true,
+    "separable_repair_sites": [
+      "B1.publisher_acl"
+    ],
+    "structural_unsat_certificate_check": true
+  },
+  "pass": true,
+  "stage": "post_freeze_novelty_extensions_v110"
+}

@@ -1,0 +1,175 @@
+{
+  "candidate_count": 752,
+  "completed_utc": "2026-12-19T22:27:54.402922+00:00",
+  "design_version": "c5c-v1.1-rss-self",
+  "edit_count": 16,
+  "forbidden_violations": 0,
+  "generated_candidate_count": 752,
+  "independent_verification": true,
+  "initial_rss_mb": 32.6484375,
+  "locality_score": 0,
+  "method": "Proposed",
+  "mode": "pruned",
+  "path_count_entries": 64,
+  "path_count_max": 256,
+  "path_count_total": 16384,
+  "peak_rss_delta_mb": 140.453125,
+  "peak_rss_mb": 173.1015625,
+  "pruned_candidate_count": 0,
+  "required_violations": 0,
+  "rss_measurement": "self-process RSS sampled inside the solver worker",
+  "rss_sample_count": 1952,
+  "scenario_hash": "278db1bcc055abb1d1ccb37907d75ee3ef069073665f646e31de81886fe37719",
+  "selected": [
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b000__publish__scale_n32_paths256_more_policy_separable_44_forbidden_0",
+      "operation": "publish",
+      "principal": "b000",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/0"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b001__publish__scale_n32_paths256_more_policy_separable_44_forbidden_1",
+      "operation": "publish",
+      "principal": "b001",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/1"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b002__publish__scale_n32_paths256_more_policy_separable_44_forbidden_2",
+      "operation": "publish",
+      "principal": "b002",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/2"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b003__publish__scale_n32_paths256_more_policy_separable_44_forbidden_3",
+      "operation": "publish",
+      "principal": "b003",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/3"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b004__publish__scale_n32_paths256_more_policy_separable_44_forbidden_4",
+      "operation": "publish",
+      "principal": "b004",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/4"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b005__publish__scale_n32_paths256_more_policy_separable_44_forbidden_5",
+      "operation": "publish",
+      "principal": "b005",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/5"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b006__publish__scale_n32_paths256_more_policy_separable_44_forbidden_6",
+      "operation": "publish",
+      "principal": "b006",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/6"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b007__publish__scale_n32_paths256_more_policy_separable_44_forbidden_7",
+      "operation": "publish",
+      "principal": "b007",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/7"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b008__publish__scale_n32_paths256_more_policy_separable_44_forbidden_8",
+      "operation": "publish",
+      "principal": "b008",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/8"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b009__publish__scale_n32_paths256_more_policy_separable_44_forbidden_9",
+      "operation": "publish",
+      "principal": "b009",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/9"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b010__publish__scale_n32_paths256_more_policy_separable_44_forbidden_10",
+      "operation": "publish",
+      "principal": "b010",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/10"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b011__publish__scale_n32_paths256_more_policy_separable_44_forbidden_11",
+      "operation": "publish",
+      "principal": "b011",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/11"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b012__publish__scale_n32_paths256_more_policy_separable_44_forbidden_12",
+      "operation": "publish",
+      "principal": "b012",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/12"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b013__publish__scale_n32_paths256_more_policy_separable_44_forbidden_13",
+      "operation": "publish",
+      "principal": "b013",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/13"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b014__publish__scale_n32_paths256_more_policy_separable_44_forbidden_14",
+      "operation": "publish",
+      "principal": "b014",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/14"
+    },
+    {
+      "broker": "B00",
+      "cost": 1,
+      "id": "deny__B00_publisher_acl__B00__b015__publish__scale_n32_paths256_more_policy_separable_44_forbidden_15",
+      "operation": "publish",
+      "principal": "b015",
+      "site_id": "B00.publisher_acl",
+      "topic_filter": "scale/n32_paths256_more_policy_separable_44/forbidden/15"
+    }
+  ],
+  "solver_runtime_ms": 45184.82110000332,
+  "stage": "c5c_scale_stress",
+  "status": "sat",
+  "weighted_cost": 16,
+  "z3_constraints": 8224,
+  "z3_variables": 752
+}

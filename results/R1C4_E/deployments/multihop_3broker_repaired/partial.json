@@ -1,0 +1,1042 @@
+{
+  "deployment": "multihop_3broker_repaired",
+  "features": [
+    {
+      "checks": [
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "shared_required",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e7e59aa13e0e444b7",
+              "expiry": null,
+              "payload": "R1C4E|b11d2658307249c68827c7ae4516af50",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "shared_required_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "shared_forbidden",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "shared_forbidden_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "shared",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|b11d2658307249c68827c7ae4516af50",
+          "options": {},
+          "origin": "good_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 135
+          },
+          "marker": "R1C4E|0916ca91563a4e2981d6fc5134942d83",
+          "options": {},
+          "origin": "bad_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "alias_registration_good_r1c4c3",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e7cc0bd85704947e3",
+              "expiry": null,
+              "payload": "R1C4E|a692594bae40434b8b2c1866ba08432f",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "alias_registration_good_r1c4c3_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "alias_reuse_good_r1c4c3",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e7cc0bd85704947e3",
+              "expiry": null,
+              "payload": "R1C4E|8fd9998d82094ae9802fe93d3dce7f2c",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "alias_reuse_good_r1c4c3_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "alias_registration_bad_r1c4c3",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "alias_registration_bad_r1c4c3_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "alias_reuse_bad_r1c4c3",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "alias_reuse_bad_r1c4c3_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "alias",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|a692594bae40434b8b2c1866ba08432f",
+          "options": {
+            "alias": 1
+          },
+          "origin": "good_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "ack": {
+            "mid": 2,
+            "reason": 0
+          },
+          "marker": "R1C4E|8fd9998d82094ae9802fe93d3dce7f2c",
+          "options": {
+            "alias": 1
+          },
+          "origin": "good_r1c4c3",
+          "wire_topic": ""
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 135
+          },
+          "marker": "R1C4E|3516c300a0fc499dad7ce875970c5843",
+          "options": {
+            "alias": 1
+          },
+          "origin": "bad_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "ack": {
+            "mid": 2,
+            "reason": 135
+          },
+          "marker": "R1C4E|6654b32a4db547928aca9932942e0769",
+          "options": {
+            "alias": 1
+          },
+          "origin": "bad_r1c4c3",
+          "wire_topic": ""
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "id_required",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ebf242d0f01344c65",
+              "expiry": null,
+              "payload": "R1C4E|61f82301bfd84e709c38def472b6f247",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [
+                17
+              ],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "id_required_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "id_forbidden",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "id_forbidden_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "subscription_id",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|61f82301bfd84e709c38def472b6f247",
+          "options": {},
+          "origin": "good_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 135
+          },
+          "marker": "R1C4E|f1802fa9d3094a2d8b0e3e3b9502569f",
+          "options": {},
+          "origin": "bad_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "no_local_self",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "no_local_self_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "monitor_self",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e4139f4b8fa7c442a",
+              "expiry": null,
+              "payload": "R1C4E|9e8b5f52b96f42b3a542a8f17fb64bd7",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "monitor_self_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "no_local_same_principal_other_connection",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e9fd8f79eb652430a",
+              "expiry": null,
+              "payload": "R1C4E|b4b964077065477aa81b39025357ee5f",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "no_local_same_principal_other_connection_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "monitor_same_principal_other_connection",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e4139f4b8fa7c442a",
+              "expiry": null,
+              "payload": "R1C4E|b4b964077065477aa81b39025357ee5f",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "monitor_same_principal_other_connection_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "no_local_forbidden_other_connection",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "no_local_forbidden_other_connection_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "monitor_forbidden_other_connection",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "monitor_forbidden_other_connection_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "no_local",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 2,
+            "reason": 0
+          },
+          "marker": "R1C4E|9e8b5f52b96f42b3a542a8f17fb64bd7",
+          "options": {},
+          "origin": "good_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|b4b964077065477aa81b39025357ee5f",
+          "options": {},
+          "origin": "good_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 135
+          },
+          "marker": "R1C4E|2ca9f33c4c414a25b8d3fad971eca265",
+          "options": {},
+          "origin": "bad_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "rh0_new",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ea6fac8457fe24eab",
+              "expiry": null,
+              "payload": "R1C4E|7340d7ace617414c91bd763fce6d20db",
+              "qos": 1,
+              "retain": true,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rh0_new_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "rh1_new",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e1a99b77d5b884426",
+              "expiry": null,
+              "payload": "R1C4E|7340d7ace617414c91bd763fce6d20db",
+              "qos": 1,
+              "retain": true,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rh1_new_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "rh1_existing",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rh1_existing_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "rh2_new",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rh2_new_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "rh_after_forbidden_attempt_good",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e9843fdebe67a4a21",
+              "expiry": null,
+              "payload": "R1C4E|7340d7ace617414c91bd763fce6d20db",
+              "qos": 1,
+              "retain": true,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rh_after_forbidden_attempt_good_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "rh_after_forbidden_attempt_bad",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rh_after_forbidden_attempt_bad_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "retain_handling",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|7340d7ace617414c91bd763fce6d20db",
+          "options": {
+            "retain": true
+          },
+          "origin": "good_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 135
+          },
+          "marker": "R1C4E|19bd56336aff45b1b0fdf82a49460763",
+          "options": {
+            "retain": true
+          },
+          "origin": "bad_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "ack": {
+            "mid": 2,
+            "reason": 0
+          },
+          "marker": "",
+          "options": {
+            "retain": true
+          },
+          "origin": "good_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "rap0_good_r1c4c3",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e79ec25cfe7494ab8",
+              "expiry": null,
+              "payload": "R1C4E|65278c1c848147deb06dbb9f18834dfd",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rap0_good_r1c4c3_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "rap1_good_r1c4c3",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e89c0f52386524133",
+              "expiry": null,
+              "payload": "R1C4E|65278c1c848147deb06dbb9f18834dfd",
+              "qos": 1,
+              "retain": true,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rap1_good_r1c4c3_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "rap0_bad_r1c4c3",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rap0_bad_r1c4c3_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "rap1_bad_r1c4c3",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "rap1_bad_r1c4c3_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "retain_as_published",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|65278c1c848147deb06dbb9f18834dfd",
+          "options": {
+            "retain": true
+          },
+          "origin": "good_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 135
+          },
+          "marker": "R1C4E|e1925a6d0f314e62a57f2b91e68fdefc",
+          "options": {
+            "retain": true
+          },
+          "origin": "bad_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "ack": {
+            "mid": 2,
+            "reason": 0
+          },
+          "marker": "",
+          "options": {
+            "retain": true
+          },
+          "origin": "good_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "expiry_live_short",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ecad3d9e0082e4c59",
+              "expiry": 2,
+              "payload": "R1C4E|18afd228a22c44f7a4666a33708fe3e6",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "expiry_live_short_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "expiry_live_long",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ecad3d9e0082e4c59",
+              "expiry": 60,
+              "payload": "R1C4E|b5637d5e523845ac9ea4ae926ddf7dfb",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "expiry_live_long_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "expiry_live_forbidden",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "expiry_live_forbidden_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "message_expiry_session_present",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": [
+            "R1C4E|b5637d5e523845ac9ea4ae926ddf7dfb"
+          ],
+          "expected": [
+            "R1C4E|b5637d5e523845ac9ea4ae926ddf7dfb"
+          ],
+          "label": "message_expiry_queue",
+          "passed": true,
+          "records": [
+            {
+              "expiry": 56,
+              "payload": "R1C4E|b5637d5e523845ac9ea4ae926ddf7dfb",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "expired_short",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "expired_short_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "unexpired_long",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e629e287d59144f38",
+              "expiry": 56,
+              "payload": "R1C4E|b5637d5e523845ac9ea4ae926ddf7dfb",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "unexpired_long_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "unexpired_forbidden",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "unexpired_forbidden_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "message_expiry",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|18afd228a22c44f7a4666a33708fe3e6",
+          "options": {
+            "expiry": 2
+          },
+          "origin": "good_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "ack": {
+            "mid": 2,
+            "reason": 0
+          },
+          "marker": "R1C4E|b5637d5e523845ac9ea4ae926ddf7dfb",
+          "options": {
+            "expiry": 60
+          },
+          "origin": "good_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 135
+          },
+          "marker": "R1C4E|0e4b799ef82747d88533a0898cb02a34",
+          "options": {
+            "expiry": 60
+          },
+          "origin": "bad_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "actual": true,
+          "expected": true,
+          "label": "publication_completed_before_short_expiry",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "session_expiry_live_required",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4ef3a7bee476964043",
+              "expiry": null,
+              "payload": "R1C4E|a68ea1df5aca4fd0be7a81fb6e174876",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "session_expiry_live_required_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "session_expiry_live_forbidden",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "session_expiry_live_forbidden_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": false,
+          "expected": false,
+          "label": "expired_session_present",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "surviving_session_present",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": [],
+          "expected": [],
+          "label": "expired_session_queue",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": [
+            "R1C4E|a68ea1df5aca4fd0be7a81fb6e174876"
+          ],
+          "expected": [
+            "R1C4E|a68ea1df5aca4fd0be7a81fb6e174876"
+          ],
+          "label": "surviving_session_queue",
+          "passed": true,
+          "records": [
+            {
+              "expiry": null,
+              "payload": "R1C4E|a68ea1df5aca4fd0be7a81fb6e174876",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "label": "surviving_session_required",
+          "passed": true,
+          "records": [
+            {
+              "client_id": "r4e793f09b5773046e3",
+              "expiry": null,
+              "payload": "R1C4E|a68ea1df5aca4fd0be7a81fb6e174876",
+              "qos": 1,
+              "retain": false,
+              "subscription_ids": [],
+              "topic": "plant/r1c4c3/vibration"
+            }
+          ]
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "surviving_session_required_metadata",
+          "passed": true,
+          "records": null
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "label": "surviving_session_forbidden",
+          "passed": true,
+          "records": []
+        },
+        {
+          "actual": true,
+          "expected": true,
+          "label": "surviving_session_forbidden_metadata",
+          "passed": true,
+          "records": null
+        }
+      ],
+      "feature": "session_expiry",
+      "passed": true,
+      "publications": [
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 0
+          },
+          "marker": "R1C4E|a68ea1df5aca4fd0be7a81fb6e174876",
+          "options": {},
+          "origin": "good_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        },
+        {
+          "ack": {
+            "mid": 1,
+            "reason": 135
+          },
+          "marker": "R1C4E|ab200e66152e402ebc9ef9252d913898",
+          "options": {},
+          "origin": "bad_r1c4c3",
+          "wire_topic": "plant/r1c4c3/vibration"
+        }
+      ]
+    }
+  ],
+  "original_hash": "97fe2029f4aac27006326b55dd2965431d2c5f4d59656cf1486e1ab24bccd6da",
+  "phase": "repaired",
+  "scenario_hash": "ab4c6c63bad0f238d903af23c6c0200e124e7732b324cbdcb65384dc69b4b2a0",
+  "variant": "multihop_3broker"
+}
